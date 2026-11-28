@@ -1,0 +1,11 @@
+ent-DebugBatteryDischarger = battery discharger
+    .suffix = DEBUG
+ent-DebugBatteryStorage = battery storage
+    .suffix = DEBUG
+ent-DebugConsumer = consumer
+    .suffix = DEBUG
+ent-DebugGenerator = генератор
+    .desc = Высокоэффективный термоэлектрический генератор.
+    .suffix = DEBUG
+ent-DebugPowerReceiver = power receiver
+    .suffix = DEBUG

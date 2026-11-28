@@ -1,0 +1,11 @@
+ent-FloorTrapExplosion = напольная ловушка взрывная
+ent-SpawnFloorTrapBear = спавнер напольная ловушка
+    .suffix = Медведь
+ent-SpawnFloorTrapCarp = спавнер напольная ловушка
+    .suffix = Карп
+ent-SpawnFloorTrapKangaroo = спавнер напольная ловушка
+    .suffix = Кенгуру
+ent-SpawnFloorTrapXenoBurrower = спавнер напольная ловушка
+    .suffix = Ксено. Бурильщик
+ent-SpawnFloorTrapXenoDrone = спавнер напольная ловушка
+    .suffix = Ксено. Дрон

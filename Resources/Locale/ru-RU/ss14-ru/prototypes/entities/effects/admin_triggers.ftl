@@ -1,0 +1,16 @@
+ent-AdminInstantEffectBluespace = моментальный эффект
+    .suffix = БлюспейсВспышка
+ent-AdminInstantEffectEMP = моментальный эффект
+    .suffix = ЭМИ
+ent-AdminInstantEffectFlash = моментальный эффект
+    .suffix = Вспышка
+ent-AdminInstantEffectGravityWell = моментальный эффект
+    .suffix = Гравитационный колодец
+ent-AdminInstantEffectSmoke10 = моментальный эффект
+    .suffix = Дым (10 сек)
+ent-AdminInstantEffectSmoke3 = моментальный эффект
+    .suffix = Дым (03 сек)
+ent-AdminInstantEffectSmoke30 = моментальный эффект
+    .suffix = Дым (30 сек)
+ent-AdminInstantEffectTearGas = моментальный эффект
+    .suffix = Слезоточивый газ

@@ -1,0 +1,12 @@
+ent-MobHuman = Урист МакЧеловек
+ent-MobHumanLoneNuclearOperative = Одинокий оперативник
+ent-MobHumanNukeOp = Ядерный оперативник
+ent-MobHumanSyndicateAgent = агент Синдиката
+    .suffix = Человек, Предатель
+ent-MobHumanSyndicateAgentBase = агент Синдиката
+    .suffix = Человек, Базовый
+ent-MobHumanSyndicateAgentNukeops = агент Синдиката
+    .suffix = Человек, Ядерный оперативник
+ent-MobHumanSyndicateAgentSpy = шпион Синдиката
+ent-MobHumanSyndicateAgentThief = вор Синдиката
+ent-MobHumanWizard = Волшебник

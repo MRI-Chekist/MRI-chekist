@@ -1,0 +1,14 @@
+ent-DecalSpawnerBasaltRock = спавнер декаль
+    .suffix = Базальтовый камень
+ent-DecalSpawnerBushesAC = спавнер декаль
+    .suffix = Кусты (а-в)
+ent-DecalSpawnerFlowers = спавнер декаль
+    .suffix = Цветы
+ent-DecalSpawnerGrassAB = спавнер декаль
+    .suffix = Трава (а-б)
+ent-DecalSpawnerGrassC = спавнер декаль
+    .suffix = Трава (в)
+ent-DecalSpawnerGrassDE = спавнер декаль
+    .suffix = Трава (г-д)
+ent-DecalSpawnerGrassyRock = спавнер декаль
+    .suffix = Травянистый камень

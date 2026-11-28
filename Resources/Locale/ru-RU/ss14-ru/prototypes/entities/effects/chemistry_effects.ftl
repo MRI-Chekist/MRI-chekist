@@ -1,0 +1,12 @@
+ent-AluminiumMetalFoam = алюминиевая пена
+ent-Foam = пена
+ent-FoamedAluminiumMetal = вспененный алюминий
+    .desc = Остатки пены от алюминиевой пенной гранаты. Легко разрушается.
+ent-FoamedIronMetal = вспененное железо
+    .desc = Для заделывания пробоин в корпусе.
+ent-IronMetalFoam = железная пена
+ent-MetalFoam = металлическая пена
+ent-Smoke = дым
+ent-TearGasSmoke = слезоточивый газ
+ent-TearGasSmokeWhite = слезоточивый газ
+ent-WizardSmoke = дым
