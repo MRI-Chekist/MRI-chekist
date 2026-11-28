@@ -30,6 +30,10 @@ LOCALE = os.path.join(ROOT, "Resources", "Locale")
 PROTOS = os.path.join(ROOT, "Resources", "Prototypes")
 EN = os.path.join(LOCALE, "en-US")
 RU = os.path.join(LOCALE, "ru-RU")
+# Engine strings (zzzz-the and other grammar helpers, controls, commands) live in the engine,
+# their Russian goes to ru-RU/robust-toolbox like in Corvax.
+ENGINE_EN = os.path.join(ROOT, "RobustToolbox", "Resources", "Locale", "en-US")
+ENGINE_DIR = "robust-toolbox"
 ENT_DIR = os.path.join("ss14-ru", "prototypes")
 TERMS_FILE = os.path.join("_MRI", "terms.ftl")
 
@@ -232,6 +236,12 @@ class Store:
 
     def __init__(self):
         self.en, self.en_order = load_locale(EN)
+        engine, engine_order = load_locale(ENGINE_EN, warn=False)
+        for rel, keys in engine_order.items():
+            rel = os.path.join(ENGINE_DIR, rel)
+            self.en_order[rel] = [k for k in keys if k not in self.en]
+            for k in self.en_order[rel]:
+                self.en[k] = (rel, engine[k][1])
         self.ru = {}
         existing, _ = load_locale(RU)
         for k, (_, e) in existing.items():
@@ -295,8 +305,12 @@ def cmd_import_corvax(args):
     print(f"en-US keys: {len(store.en)}, corvax en/ru: {len(c_en)}/{len(c_ru)}")
 
     cand, changed = {}, 0
-    for k, (_, e) in store.en.items():
+    for k, (rel, e) in store.en.items():
         if k in store.ru or k not in c_ru:
+            continue
+        # Corvax keeps no English copy of engine strings, those are taken by key
+        if rel.startswith(ENGINE_DIR + os.sep) and k not in c_en:
+            cand[k] = c_ru[k][1]
             continue
         if k not in c_en or norm(c_en[k][1]) != norm(e):
             changed += 1

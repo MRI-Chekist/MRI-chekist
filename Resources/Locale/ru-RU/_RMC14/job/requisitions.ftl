@@ -1,0 +1,12 @@
+cm-job-name-quartermaster = Офицер логистики
+cm-job-description-quartermaster = Вы отвечаете за логистику корабля, включая снабжение и питание.
+cm-job-prefix-quartermaster = LO
+CMJobQuartermaster = Офицер логистики
+cm-job-name-cargotech = Техник снабжения
+cm-job-description-cargotech = Вы выдаёте морпехам снаряжение, включая насадки на оружие.
+cm-job-prefix-cargotech = RT
+CMJobCargoTech = Техник снабжения
+cm-job-name-messtech = Повар
+cm-job-description-messtech = Кормите морпехов отличной едой и напитками и при случае развлекайте экипаж корабля.
+cm-job-prefix-messtech = MST
+CMJobMessTech = Повар
