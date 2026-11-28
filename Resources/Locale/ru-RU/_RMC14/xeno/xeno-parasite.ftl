@@ -1,0 +1,19 @@
+rmc-xeno-failed-cant-infect = Мы не можем заразить: { THE($target) }!
+rmc-xeno-failed-cant-reach = Не дотянуться до { $target }, цель должна лежать!
+rmc-xeno-failed-target-dead = Мёртвых заразить нельзя!
+rmc-xeno-infect-success = Крошечный ксенонид врезается в { $clothing } { $target } и срывает!
+rmc-xeno-infect-fail = Крошечный ксенонид врезается в { $clothing } { $target }!
+rmc-xeno-failed-parasite-dead = Мёртвым дитя не заразить!
+rmc-xeno-cant-throw = Мы не можем бросить: { THE($target) }!
+rmc-xeno-parasite-dead = { CAPITALIZE(THE($parasite)) } не шевелится.
+rmc-xeno-parasite-announce-infect = Мы чувствуем, что { $xeno } заразил носителя — { $location }!
+rmc-xeno-parasite-player-pickup = { CAPITALIZE($parasite) } справится сам!
+rmc-xeno-parasite-nonplayer-pull = Если тащить { $parasite }, можно ему навредить!
+rmc-xeno-parasite-ai-active = { CAPITALIZE(THE($parasite)) }, похоже, бодрствует.
+rmc-xeno-parasite-ai-idle = { CAPITALIZE(THE($parasite)) } отдыхает.
+rmc-xeno-parasite-ai-dying = [color=red]{ CAPITALIZE(THE($parasite)) } нужно вернуться в безопасное место![/color]
+rmc-xeno-parasite-ai-eaten = { CAPITALIZE($parasite) } яростно пожирают другие дети рядом!
+rmc-xeno-parasite-ghost-carrier-none = { CAPITALIZE(THE($xeno)) }: нет укрытых детей!
+rmc-xeno-parasite-ghost-carrier-reserved = { CAPITALIZE(THE($xeno)) } оставляет оставшихся детей себе.
+rmc-xeno-parasite-ghost-carrier-dead = { CAPITALIZE(THE($xeno)) } мертва, и все её дети погибли вместе с ней.
+rmc-xeno-parasite-carrier-death = Стрекочущая масса крошечных чужих пытается выбраться: { THE($xeno) }!
