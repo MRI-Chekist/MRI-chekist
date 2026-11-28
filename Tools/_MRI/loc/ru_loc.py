@@ -401,9 +401,16 @@ def keep_english():
     return [l for l in lines if l and not l.startswith("#")]
 
 
-def is_kept_english(rel, patterns):
+def is_kept_english(rel, patterns, key=None):
+    """Patterns match the en-US file path; patterns starting with key: match the message key."""
     rel = rel.replace(os.sep, "/")
-    return any(fnmatch.fnmatch(rel, p) for p in patterns)
+    for p in patterns:
+        if p.startswith("key:"):
+            if key is not None and fnmatch.fnmatch(key, p[4:]):
+                return True
+        elif fnmatch.fnmatch(rel, p):
+            return True
+    return False
 
 
 def todo_entries(store):
@@ -411,10 +418,8 @@ def todo_entries(store):
     out = []
     keep = keep_english()
     for rel, keys in store.en_order.items():
-        if is_kept_english(rel, keep):
-            continue
         for k in keys:
-            if k not in store.ru:
+            if k not in store.ru and not is_kept_english(rel, keep, k):
                 out.append((rel, k, store.en[k][1]))
     by_text = OrderedDict()
     for eid, ent in sorted(store.ents.items(), key=lambda x: x[1]["rel"]):
@@ -529,7 +534,7 @@ def cmd_check(args):
 def cmd_stats(args):
     store = Store()
     keep = keep_english()
-    kept = {k for k, (rel, _) in store.en.items() if is_kept_english(rel, keep)}
+    kept = {k for k, (rel, _) in store.en.items() if is_kept_english(rel, keep, k)}
     msg_total = len(store.en) - len(kept)
     msg_done = sum(1 for k in store.en if k in store.ru and k not in kept)
     print(f"kept English on purpose (keep-english.txt): {len(kept)} messages")
@@ -553,7 +558,7 @@ def untranslated_plain(store, key_re):
     keep = keep_english()
     rx = re.compile(key_re)
     for k, (rel, e) in store.en.items():
-        if k in store.ru or not rx.search(k) or is_kept_english(rel, keep):
+        if k in store.ru or not rx.search(k) or is_kept_english(rel, keep, k):
             continue
         text = plain_text(e)
         if text:

@@ -7,3 +7,9 @@ _RMC14/avali/last_names.ftl
 _RMC14/avali/first_names.ftl
 # English slang filter for IC chat: it matches English words players type.
 _RMC14/cm-chatsan.ftl
+# Name lists inside species files.
+key:rmc-name-*
+# Accent and liar word swaps: they replace English words in English speech.
+# A Russian accent needs its own Russian word pairs, not a translation of these.
+accent/*
+speech/speech-liar.ftl
