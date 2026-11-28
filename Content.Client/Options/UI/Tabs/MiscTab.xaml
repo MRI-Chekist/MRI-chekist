@@ -6,6 +6,14 @@
     <BoxContainer Orientation="Vertical">
         <ScrollContainer VerticalExpand="True" HorizontalExpand="True">
             <BoxContainer Orientation="Vertical" Margin="8 8 8 8" VerticalExpand="True">
+                <!-- MRI-Start -->
+                <Label Text="{Loc 'mri-ui-language-header'}"
+                       StyleClasses="LabelKeyText"/>
+                <ui:OptionDropDown Name="MRILanguage" Title="{Loc 'mri-ui-language'}" />
+                <Label Text="{Loc 'mri-ui-language-restart'}"
+                       StyleClasses="LabelSubText"
+                       Margin="0 0 0 8"/>
+                <!-- MRI-End -->
                 <Label Text="{Loc 'cm-ui-rmc14'}"
                        FontColorOverride="{x:Static s:StyleNano.NanoGold}"
                        StyleClasses="LabelKeyText"/>

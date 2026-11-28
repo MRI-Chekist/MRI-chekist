@@ -1,7 +1,10 @@
 using System.Globalization;
 using System.Linq;
 using System.Text.RegularExpressions;
+using Content.Shared._MRI.CCVar; // MRI
+using Content.Shared._MRI.Localizations; // MRI
 using Content.Shared._RMC14.Localizations;
+using Robust.Shared.Configuration; // MRI
 using Robust.Shared.Utility;
 
 namespace Content.Shared.Localizations
@@ -9,6 +12,8 @@ namespace Content.Shared.Localizations
     public sealed class ContentLocalizationManager
     {
         [Dependency] private readonly ILocalizationManager _loc = default!;
+        [Dependency] private readonly IConfigurationManager _cfg = default!; // MRI
+        [Dependency] private readonly ILogManager _log = default!; // MRI
 
         // If you want to change your codebase's language, do it here.
         private const string Culture = "en-US";
@@ -26,9 +31,35 @@ namespace Content.Shared.Localizations
 
         public void Initialize()
         {
-            var culture = new CultureInfo(Culture);
+            // MRI-Start: language from the mri.culture CVar, English fills in missing strings
+            var culture = MRICulture.Pick(_cfg.GetCVar(MRICVars.Culture), Culture, _loc, _log.GetSawmill("loc"));
 
             _loc.LoadCulture(culture);
+            AddCultureFunctions(culture);
+
+            if (culture.Name != Culture)
+            {
+                var fallback = new CultureInfo(Culture);
+                _loc.LoadCulture(fallback);
+                AddCultureFunctions(fallback);
+                _loc.SetFallbackCluture(fallback);
+            }
+            // MRI-End
+
+            /*
+             * The following language functions are specific to the english localization. When working on your own
+             * localization you should NOT modify these, instead add new functions specific to your language/culture.
+             * This ensures the english translations continue to work as expected when fallbacks are needed.
+             */
+            var cultureEn = new CultureInfo("en-US");
+
+            _loc.AddFunction(cultureEn, "MAKEPLURAL", FormatMakePlural);
+            _loc.AddFunction(cultureEn, "MANY", FormatMany);
+        }
+
+        // MRI: moved out of Initialize so the fallback culture gets the same functions
+        private void AddCultureFunctions(CultureInfo culture)
+        {
             _loc.AddFunction(culture, "PRESSURE", FormatPressure);
             _loc.AddFunction(culture, "POWERWATTS", FormatPowerWatts);
             _loc.AddFunction(culture, "POWERJOULES", FormatPowerJoules);
@@ -43,16 +74,6 @@ namespace Content.Shared.Localizations
 
             // RMC14
             IoCManager.Resolve<RMCLocalizationManager>().Initialize(culture);
-
-            /*
-             * The following language functions are specific to the english localization. When working on your own
-             * localization you should NOT modify these, instead add new functions specific to your language/culture.
-             * This ensures the english translations continue to work as expected when fallbacks are needed.
-             */
-            var cultureEn = new CultureInfo("en-US");
-
-            _loc.AddFunction(cultureEn, "MAKEPLURAL", FormatMakePlural);
-            _loc.AddFunction(cultureEn, "MANY", FormatMany);
         }
 
         private ILocValue FormatMany(LocArgs args)

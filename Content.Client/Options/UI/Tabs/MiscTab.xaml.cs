@@ -1,6 +1,8 @@
 ﻿using System.Linq;
 using Content.Client._RMC14.LinkAccount;
 using Content.Client.UserInterface.Screens;
+using Content.Shared._MRI.CCVar; // MRI
+using Content.Shared._MRI.Localizations; // MRI
 using Content.Shared._RMC14.CCVar;
 using Content.Shared._RMC14.NightVision;
 using Content.Shared._RMC14.Weapons.Ranged;
@@ -11,6 +13,7 @@ using Robust.Client.Player;
 using Robust.Client.UserInterface;
 using Robust.Client.UserInterface.XAML;
 using Robust.Shared;
+using Robust.Shared.ContentPack; // MRI
 using Robust.Shared.Prototypes;
 
 namespace Content.Client.Options.UI.Tabs;
@@ -21,6 +24,8 @@ public sealed partial class MiscTab : Control
     [Dependency] private readonly IPlayerManager _playerManager = default!;
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
     [Dependency] private readonly LinkAccountManager _linkAccount = default!;
+    [Dependency] private readonly ILocalizationManager _loc = default!; // MRI
+    [Dependency] private readonly IResourceManager _res = default!; // MRI
 
     public MiscTab()
     {
@@ -83,6 +88,16 @@ public sealed partial class MiscTab : Control
         Control.AddOptionCheckBox(RMCCVars.RMCShowNewPlayerIcons, RMCShowNewPlayerIcons);
         Control.AddOptionCheckBox(RMCCVars.RMCLarvaQueueVictimPriorityEnabled, RMCLarvaQueueVictimPriority);
         Control.AddOptionDropDown(RMCCVars.RMCXenoDefaultNightVision, RMCXenoNightVisionDefault, xenoNightVisionEntries);
+
+        // MRI-Start
+        var languageEntries = new List<OptionDropDownCVar<string>.ValueOption>();
+        foreach (var (name, label) in MRICulture.ListLanguages(_loc, _res, "en-US"))
+        {
+            languageEntries.Add(new OptionDropDownCVar<string>.ValueOption(name, label));
+        }
+
+        Control.AddOptionDropDown(MRICVars.Culture, MRILanguage, languageEntries);
+        // MRI-End
 
         Control.Initialize();
     }
