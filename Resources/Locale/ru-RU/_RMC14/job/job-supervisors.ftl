@@ -1,4 +1,4 @@
-cm-job-supervisors-we-ya = корпоративному офису Вейланд-Ютани
+cm-job-supervisors-we-ya = корпоративному офису Вестон-Ямада
 cm-job-supervisors-aso = офицеру вспомогательной поддержки
 cm-job-supervisors-co = командиру корабля
 rmc-job-supervisors-commander = действующему командиру

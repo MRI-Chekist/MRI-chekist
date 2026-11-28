@@ -5,7 +5,8 @@
 ## Мир
 | EN | RU |
 |---|---|
-| USCM | ККМП (Колониальный корпус морской пехоты) |
+| UNMC (USCM) | КМП ООН (Корпус морской пехоты ООН) |
+| UNS Almayer | корабль ООН «Алмайер» |
 | marine | морпех |
 | xenonid / xeno | ксенонид / ксено |
 | hive | улей |
@@ -16,10 +17,14 @@
 | dropship | десантный корабль |
 | colony / colonist | колония / колонист |
 | survivor | выживший |
-| SPP (Soviet-style faction) | СПН (Союз Прогрессивных Народов) |
+| SPP | СПН (Социалистические Прогрессивные Народы) |
 | PMC | ЧВК |
 | CLF | ФОК (Фронт освобождения колоний) |
-| Weyland-Yutani / W-Y | Вейланд-Ютани / В-Ю |
+| Weston-Yamada / We-Ya | Вестон-Ямада |
+| TSE | ИТС (Империя Трёх Солнц) |
+| CMB | колониальные маршалы |
+| talls (xeno slang for humans) | высокие |
+| children (xeno slang for parasites) | дети |
 | fax responder | факс-ответчик |
 | overwatch | наблюдение |
 | requisitions (req) | снабжение |
@@ -43,7 +48,7 @@
 | Executive Officer | старший помощник |
 | Staff Officer | штабной офицер |
 | Military Police | военная полиция |
-| Quartermaster | квартирмейстер |
+| Logistics Officer (Quartermaster) | офицер логистики |
 | Synthetic | синтетик |
 | mentor | наставник |
 
