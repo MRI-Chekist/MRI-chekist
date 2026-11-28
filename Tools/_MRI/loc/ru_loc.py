@@ -15,6 +15,7 @@ Needs: pip install fluent.syntax pyyaml
 """
 
 import argparse
+import fnmatch
 import json
 import os
 import re
@@ -312,6 +313,10 @@ def cmd_import_corvax(args):
         if rel.startswith(ENGINE_DIR + os.sep) and k not in c_en:
             cand[k] = c_ru[k][1]
             continue
+        # accent word lists are Russian replacement pairs, not translations of the English pairs
+        if k.startswith("accent-"):
+            cand[k] = c_ru[k][1]
+            continue
         if k not in c_en or norm(c_en[k][1]) != norm(e):
             changed += 1
             continue
@@ -387,10 +392,27 @@ def cmd_import_corvax(args):
     print(f"wrote {store.write()} files into {os.path.relpath(RU, ROOT)}")
 
 
+def keep_english():
+    """en-US file patterns that stay English on purpose (names, English-only word filters)."""
+    path = os.path.join(os.path.dirname(__file__), "keep-english.txt")
+    if not os.path.exists(path):
+        return []
+    lines = [l.strip() for l in read_text(path).splitlines()]
+    return [l for l in lines if l and not l.startswith("#")]
+
+
+def is_kept_english(rel, patterns):
+    rel = rel.replace(os.sep, "/")
+    return any(fnmatch.fnmatch(rel, p) for p in patterns)
+
+
 def todo_entries(store):
     """(group, key, english entry) for everything untranslated; entities deduplicated by English text."""
     out = []
+    keep = keep_english()
     for rel, keys in store.en_order.items():
+        if is_kept_english(rel, keep):
+            continue
         for k in keys:
             if k not in store.ru:
                 out.append((rel, k, store.en[k][1]))
@@ -506,12 +528,65 @@ def cmd_check(args):
 
 def cmd_stats(args):
     store = Store()
-    msg_total = len(store.en)
-    msg_done = sum(1 for k in store.en if k in store.ru)
+    keep = keep_english()
+    kept = {k for k, (rel, _) in store.en.items() if is_kept_english(rel, keep)}
+    msg_total = len(store.en) - len(kept)
+    msg_done = sum(1 for k in store.en if k in store.ru and k not in kept)
+    print(f"kept English on purpose (keep-english.txt): {len(kept)} messages")
     ents = [eid for eid, e in store.ents.items() if not e["abstract"] and any(english_pair(store.ents, eid))]
     ent_done = sum(1 for eid in ents if "ent-" + eid in store.ru)
     print(f"messages: {msg_done}/{msg_total} ({100 * msg_done // max(msg_total, 1)}%)")
     print(f"entities: {ent_done}/{len(ents)} ({100 * ent_done // max(len(ents), 1)}%)")
+
+
+def plain_text(entry):
+    """Text of a message that is a single line of plain text without attributes, else None."""
+    if not isinstance(entry, ast.Message) or entry.attributes or entry.value is None:
+        return None
+    els = entry.value.elements
+    if len(els) != 1 or not isinstance(els[0], ast.TextElement) or "\n" in els[0].value:
+        return None
+    return els[0].value.strip()
+
+
+def untranslated_plain(store, key_re):
+    keep = keep_english()
+    rx = re.compile(key_re)
+    for k, (rel, e) in store.en.items():
+        if k in store.ru or not rx.search(k) or is_kept_english(rel, keep):
+            continue
+        text = plain_text(e)
+        if text:
+            yield k, text
+
+
+def cmd_unique(args):
+    store = Store()
+    counts = defaultdict(int)
+    for _, text in untranslated_plain(store, args.keys):
+        counts[text] += 1
+    with open(args.out, "w", encoding="utf-8", newline="\n") as f:
+        for text in sorted(counts):
+            f.write(f"{text}\t\n")
+    print(f"{sum(counts.values())} messages, {len(counts)} unique texts -> {args.out}")
+
+
+def cmd_apply_tsv(args):
+    store = Store()
+    table = {}
+    for path in args.files:
+        for line in read_text(path).splitlines():
+            if "\t" not in line:
+                continue
+            en, ru = line.split("\t", 1)
+            if en.strip() and ru.strip():
+                table[en.strip()] = ru.strip()
+    added = 0
+    for k, text in list(untranslated_plain(store, args.keys)):
+        if text in table:
+            store.ru[k] = ast.Message(ast.Identifier(k), text_pattern(table[text]))
+            added += 1
+    print(f"applied {added} messages from {len(table)} texts, wrote {store.write()} files")
 
 
 def main():
@@ -530,6 +605,14 @@ def main():
     p.set_defaults(fn=cmd_check)
     p = sub.add_parser("stats")
     p.set_defaults(fn=cmd_stats)
+    p = sub.add_parser("unique", help="unique plain-text English strings of untranslated keys -> TSV to fill in")
+    p.add_argument("--keys", default=".", help="regex on message keys, e.g. ^marking-")
+    p.add_argument("--out", default="unique.tsv")
+    p.set_defaults(fn=cmd_unique)
+    p = sub.add_parser("apply-tsv", help="English<TAB>Russian lines -> every untranslated key with that English text")
+    p.add_argument("files", nargs="+")
+    p.add_argument("--keys", default=".")
+    p.set_defaults(fn=cmd_apply_tsv)
     args = ap.parse_args()
     sys.exit(args.fn(args) or 0)
 

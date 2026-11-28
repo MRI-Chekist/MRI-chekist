@@ -21,3 +21,4 @@ marking-VoxHairSurf = Вокс, Сёрфер
 marking-VoxHairTielQuills = Вокс, Тилские перья
 marking-VoxHairYasu = Вокс, Ясухиро
 marking-VoxHairWiseBraid = Вокс, Мудрые косы
+marking-VoxHairSpotty = Пятнистые волосы вокса

@@ -61,6 +61,7 @@ marking-GauzeMothUpperArmRight = Инсектоид, Бинт, Перевязь 
 marking-GauzeMothUpperArmLeft-gauze_moth_upperarm_l = Инсектоид, Бинт, Перевязь предплечья (Левый)
 marking-GauzeMothUpperArmLeft = Инсектоид, Бинт, Перевязь предплечья (Левый)
 marking-GauzeMothUpperLegRight-gauze_moth_upperleg_r = Инсектоид, Бинт, Перевязь бедра (Правый)
+marking-GauzeMothUpperLegRight = Марлевая повязка на бедро инсектоида (правая)
 marking-GauzeMothUpperLegLeft-gauze_moth_upperleg_l = Инсектоид, Бинт, Перевязь бедра (Левый)
 marking-GauzeMothUpperLegLeft = Инсектоид, Бинт, Перевязь бедра (Левый)
 marking-GauzeMothLowerLegRight-gauze_moth_lowerleg_r = Инсектоид, Бинт, Перевязь голени (Правый)
