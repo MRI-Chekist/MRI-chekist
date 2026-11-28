@@ -17,7 +17,15 @@ python Tools/_MRI/loc/ru_loc.py todo                   # непереведён�
 python Tools/_MRI/loc/ru_loc.py apply перевод.ftl      # влить переведённый файл
 python Tools/_MRI/loc/ru_loc.py check                  # проверка, перед каждым коммитом
 python Tools/_MRI/loc/ru_loc.py import-corvax ПУТЬ     # повторный перенос из свежего Corvax
+python Tools/_MRI/loc/ru_loc.py unique --keys '^marking-' --out m.tsv   # уникальные короткие тексты -> TSV
+python Tools/_MRI/loc/ru_loc.py apply-tsv m.tsv --keys '^marking-'      # «English<TAB>Русский» -> все ключи с этим текстом
 ```
+
+## Что остаётся на английском
+
+`keep-english.txt` — файлы и ключи (строки с `key:`), которые не переводим и не считаем в прогрессе:
+- наборы имён персонажей: имена остаются именами;
+- словари акцентов и фильтр сленга: они меняют английские слова в английской речи. Русскому акценту нужны свои пары русских слов, это отдельная работа.
 
 ## Как переводить
 
