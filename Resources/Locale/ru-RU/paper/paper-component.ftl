@@ -10,4 +10,12 @@ paper-component-action-stamp-paper-self = Вы ставите печать на 
 # Indicator to show how full a paper is
 paper-ui-fill-level = { $currentLength }/{ $maxLength }
 paper-ui-save-button = Сохранить ({ $keybind })
+paper-form-fill-button = Заполнить
+paper-signature-sign-button = Подписать
+paper-date-button = Дата
+paper-time-button = Время
+paper-form-dialog-ok = ОК
+paper-form-dialog-cancel = Отмена
+paper-signature-unknown = Неизвестно
 paper-tamper-proof-modified-message = Текст на странице был написан с использованием нефальсицицируемых чернил.
+paper-component-someone-editing = На этом сейчас пишет кто-то другой.

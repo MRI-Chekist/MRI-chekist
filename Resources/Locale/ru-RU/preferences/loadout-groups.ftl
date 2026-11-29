@@ -7,6 +7,7 @@ loadout-group-backpack = Рюкзак
 loadout-group-instruments = Инструменты
 loadout-group-survival-basic = Аварийный запас
 loadout-group-survival-extended = Расширенный аварийный запас
+loadout-group-survival-clown = Клоунский аварийный запас
 loadout-group-survival-medical = Медицинский аварийный запас
 loadout-group-survival-security = Аварийный запас охраны
 loadout-group-survival-syndicate = Github заставил меня перевести текст, который игрок вообще никогда не сможет увидеть, спасите
@@ -15,6 +16,7 @@ loadout-group-tank-harness = Видовое снаряжение для выжи
 loadout-group-EVA-tank = Видовой газовый баллон
 loadout-group-vox-tank = Газовый баллон для воксов
 loadout-group-pocket-tank-double = Видовой двойной аварийный газовый баллон в кармане
+loadout-group-survival-mime = Мимский аварийный запас
 # Command
 loadout-group-captain-head = Капитан, голова
 loadout-group-captain-jumpsuit = Капитан, комбинезон
@@ -137,6 +139,7 @@ loadout-group-detective-jumpsuit = Детектив, комбинезон
 loadout-group-detective-outerclothing = Детектив, верхняя одежда
 loadout-group-security-cadet-jumpsuit = Кадет СБ, комбинезон
 loadout-group-security-star = СБ, Звёздочка
+loadout-group-medical-gloves = Медицинские перчатки
 # Medical
 loadout-group-medical-mask = Медицинский отдел, маска
 loadout-group-chief-medical-officer-head = Главный врач, голова
@@ -158,6 +161,9 @@ loadout-group-paramedic-head = Парамедик, голова
 loadout-group-paramedic-jumpsuit = Парамедик, комбинезон
 loadout-group-paramedic-outerclothing = Парамедик, верхняя одежда
 loadout-group-paramedic-shoes = Парамедик, обувь
+loadout-group-medical-glasses = Медицинские очки
 # Wildcards
 loadout-group-reporter-jumpsuit = Репортёр, комбинезон
 loadout-group-psychologist-jumpsuit = Психолог, комбинезон
+loadout-group-boxer-jumpsuit = Комбинезон боксёра
+loadout-group-boxer-gloves = Перчатки боксёра

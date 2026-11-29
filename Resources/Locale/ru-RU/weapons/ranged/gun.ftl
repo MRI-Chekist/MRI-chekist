@@ -3,6 +3,7 @@ gun-fire-rate-examine = Скорострельность [color={ $color }]{ $fi
 gun-selector-verb = Изменить на { $mode }
 gun-selected-mode = Выбран { $mode }
 gun-disabled = Вы не можете использовать оружие!
+gun-set-fire-mode = Режим: { $mode }
 gun-magazine-whitelist-fail = Это не помещается в оружие!
 gun-magazine-fired-empty = Нет патронов!
 # SelectiveFire
@@ -13,8 +14,14 @@ gun-FullAuto = авто
 gun-ballistic-cycle = Перезарядка
 gun-ballistic-cycled = Перезаряжено
 gun-ballistic-cycled-empty = Разряжено
+gun-ballistic-cycle-delayed = Вы начинаете разряжать { $entity }. Не двигайтесь...
+gun-ballistic-cycle-delayed-cancelled = Вы перестаёте разряжать { $entity }.
+gun-ballistic-cycle-delayed-empty = { CAPITALIZE($entity) } уже разряжен.
 gun-ballistic-transfer-invalid = { CAPITALIZE($ammoEntity) } нельзя поместить в { $targetEntity }!
+gun-ballistic-transfer-empty = В { CAPITALIZE($entity) } пусто.
 gun-ballistic-transfer-target-full = { CAPITALIZE($entity) } уже полностью заряжен.
+gun-ballistic-transfer-cancelled = Перезарядка прервана!
+gun-ballistic-transfer-primed = Нельзя зарядить взведённый { $ammoEntity }!
 # CartridgeAmmo
 gun-cartridge-spent = Он [color=red]израсходован[/color].
 gun-cartridge-unspent = Он [color=lime]не израсходован[/color].

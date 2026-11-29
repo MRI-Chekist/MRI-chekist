@@ -26,6 +26,7 @@ cmd-roleban-severity-parse = Недопустимая тяжесть.\n{ $help }
 cmd-roleban-arg-count = Недопустимое количество аргументов.
 cmd-roleban-job-parse = Работа { $job } не существует.
 cmd-roleban-name-parse = Невозможно найти игрока с таким именем.
+cmd-roleban-existing = У { $target } уже есть бан на роль { $role }.
 cmd-roleban-success = { $target } запрещено играть на роли { $role } по причине { $reason } { $length }.
 cmd-roleban-inf = навсегда
 cmd-roleban-until = до { $expires }

@@ -38,6 +38,7 @@ device-address-prefix-turret = ТРЛ-
 device-address-prefix-console = Конс-
 device-address-prefix-fire-alarm = Пож-
 device-address-prefix-air-alarm = Возд-
+device-address-prefix-sensor-monitor = SEM-
 device-address-examine-message = Адрес устройства: { $address }.
 # Device net ID names
 device-net-id-private = Частные

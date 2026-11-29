@@ -20,4 +20,5 @@ fax-machine-ui-from = Отправитель:
 fax-machine-ui-paper = Бумага:
 fax-machine-ui-paper-inserted = Бумага в лотке
 fax-machine-ui-paper-not-inserted = Нет бумаги
+fax-machine-chat-notify = «{ $faxReceiver }» получил новое сообщение с факса «{ $fax }»
 fax-machine-printed-paper-name = распечатанная бумага

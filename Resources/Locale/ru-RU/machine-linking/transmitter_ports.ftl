@@ -16,6 +16,7 @@ signal-port-name-dockstatus = Статус дока
 signal-port-description-dockstatus = Этот порт задействуется с высоким уровнем когда устройство состыковано, и низким уровнем когда отстыковано.
 signal-port-name-middle = Середина
 signal-port-description-middle = Этот порт задействуется всякий раз, когда рычаг перемещается в нейтральное положение.
+signal-port-name-timer-trigger = Таймер-триггер
 signal-port-description-timer-trigger = Этот порт задействуется всякий раз, когда срабатывает таймер.
 signal-port-name-timer-start = Таймер-старт
 signal-port-description-timer-start = Этот порт задействуется всякий раз, когда запускается таймер.

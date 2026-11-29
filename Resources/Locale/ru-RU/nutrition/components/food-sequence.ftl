@@ -74,6 +74,7 @@ food-sequence-content-spacemans-trumpet = космической трубкой
 food-sequence-content-cherry = вишней
 food-sequence-content-snail = улиткой
 food-sequence-content-anomaly-berry = аномальной ягодой
+food-sequence-content-friedegg = яичница
 food-sequence-burger-gen = { $content }бургер
 food-sequence-burger-content-raw-meat = сыро
 food-sequence-burger-content-meat = мясо

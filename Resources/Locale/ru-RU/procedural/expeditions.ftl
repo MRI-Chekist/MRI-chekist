@@ -1,3 +1,10 @@
+salvage-expedition-structure-examine = Это цель на [color=#B02E26]уничтожение[/color]
+salvage-expedition-structure-remaining =
+    { $count ->
+        [one] Осталась { $count } постройка.
+        [few] Осталось { $count } постройки.
+       *[other] Осталось { $count } построек.
+    }
 salvage-expedition-type = Миссии
 salvage-expedition-window-title = Утилизаторские экспедиции
 salvage-expedition-window-difficulty = Сложность:

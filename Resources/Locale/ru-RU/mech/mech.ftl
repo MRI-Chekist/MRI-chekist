@@ -1,3 +1,5 @@
+mech-verb-enter = Сесть
+mech-verb-exit = Вытащить пилота
 mech-equipment-begin-install = { CAPITALIZE($item) } устанавливается...
 mech-equipment-finish-install = Установка { $item } завершена
 mech-equipment-select-popup = Выбрано следующее: { $item }
@@ -8,3 +10,5 @@ mech-integrity-display = Целостность: { $amount }%
 mech-energy-display = Энергия: { $amount }%
 mech-energy-missing = Энергия: ОТСУТСТВУЕТ
 mech-slot-display = Доступно слотов: { $amount }
+mech-no-enter = Вы не можете этим управлять.
+mech-eject-pilot-alert = { $user } вытаскивает пилота из { $item }!

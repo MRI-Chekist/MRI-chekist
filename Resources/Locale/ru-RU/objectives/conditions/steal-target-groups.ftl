@@ -11,6 +11,7 @@ steal-target-groups-captain-id-card = ID-карта капитана
 steal-target-groups-jetpack-captain-filled = джетпак капитана
 steal-target-groups-weapon-antique-laser = антикварный лазерный пистолет
 steal-target-groups-nuke-disk = диск ядерной аутентификации
+steal-target-groups-weapon-energy-shot-gun = энергодробовик
 # Thief Collection
 steal-target-groups-figurines = фигурки
 steal-target-groups-heads-cloaks = плащи глав
@@ -35,6 +36,7 @@ steal-target-groups-fire-axe = пожарный топор
 steal-target-groups-ame-part-flatpack = упаковка ДАМ
 steal-target-groups-salvage-expeditions-computer-circuitboard = плата консоли утилизаторских экспедиций
 steal-target-groups-cargo-shuttle-console-circuitboard = плата консоли управления грузовым шаттлом
+steal-target-groups-clothing-eyes-hud-beer = пивные очки
 steal-target-groups-bible = библия
 steal-target-groups-clothing-neck-goldmedal = золотая медаль мастерства экипажа
 steal-target-groups-clothing-neck-clownmedal = медаль клоуна

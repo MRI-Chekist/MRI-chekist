@@ -11,6 +11,11 @@ thief-backpack-window-approve-button = Принять
 thief-backpack-button-select = Выбрано [ ]
 thief-backpack-button-deselect = Выбрано [X]
 thief-backpack-category-chameleon-name = Набор хамелеона
+thief-backpack-category-chameleon-description =
+    Вы — никто и кто угодно, вы — мастер маскировки.
+    В комплект входят: комплект хамелеон-одежды с ID картой агента,
+    маскировочный проектор и имплант "Фальшивый щит разума"
+    Маскируйтесь под кого угодно и под что угодно.
 thief-backpack-category-tools-name = Набор вломщика
 thief-backpack-category-tools-description =
     Что это за звук? Малышка C4 стучится в дверь.

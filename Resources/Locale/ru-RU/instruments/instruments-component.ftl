@@ -8,8 +8,21 @@ instruments-component-menu-no-midi-support =
     Если вы на Linux, вам может потребоваться установить
     FluidSynth или пакет разработки
     для FluidSynth.
+instruments-component-menu-input-button = MIDI-вход
+instruments-component-menu-band-button = В группу
+instruments-component-menu-play-button = Играть MIDI
 instruments-component-menu-loop-button = Повтор
+instruments-component-menu-channels-button = Каналы
+instruments-component-menu-stop-button = Стоп
+instruments-component-band-menu = Выберите лидера группы
+instrument-component-band-refresh = Обновить
 instruments-component-channels-menu = Выбор MIDI-канала
+instrument-component-channel-name = MIDI-канал { $number }
+instruments-component-channels-all-button = Вкл
+instruments-component-channels-clear-button = Выкл
+instruments-component-channels-track-names-toggle = Названия дорожек
+instruments-component-channels-single = { $channel } { $name }
+instruments-component-channels-multi = { $channel } { $name } ({ $other })
 # SwappableInstrumentComponent
 swappable-instrument-component-style-set = Установить стиль "{ $style }"
 instruments-component-menu-midi-channel-acoustic-grand-piano = Акустический рояль

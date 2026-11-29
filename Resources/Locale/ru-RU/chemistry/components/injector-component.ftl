@@ -1,3 +1,11 @@
+injector-draw-text = Забор
+injector-inject-text = Вливание
+injector-invalid-injector-toggle-mode = Неверно
+injector-volume-label =
+    Объём: [color=white]{ $currentVolume }/{ $totalVolume }[/color]
+    Режим: [color=white]{ $modeString }[/color] ([color=white]{ $transferVolume } ед.[/color])
+injector-component-drawing-text = Теперь набираем
+injector-component-injecting-text = Теперь вводим
 injector-component-cannot-transfer-message = Вы не можете перелить в { $target }!
 injector-component-cannot-draw-message = Вы не можете набрать из { $target }!
 injector-component-cannot-inject-message = Вы не можете сделать инъекцию { $target }!
@@ -8,3 +16,7 @@ injector-component-target-already-full-message = { CAPITALIZE($target) } уже 
 injector-component-target-is-empty-message = { CAPITALIZE($target) } пуст!
 injector-component-cannot-toggle-draw-message = Больше не набрать!
 injector-component-cannot-toggle-inject-message = Нечего вводить!
+injector-component-drawing-user = Вы начинаете набирать шприцем.
+injector-component-injecting-user = Вы начинаете вводить шприцем.
+injector-component-drawing-target = { CAPITALIZE($user) } пытается взять у вас шприцем!
+injector-component-injecting-target = { CAPITALIZE($user) } пытается сделать вам укол!

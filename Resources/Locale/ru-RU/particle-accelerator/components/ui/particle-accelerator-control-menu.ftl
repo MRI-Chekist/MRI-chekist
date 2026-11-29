@@ -1,3 +1,5 @@
+particle-accelerator-control-menu-on-button = Вкл.
+particle-accelerator-control-menu-off-button = Выкл.
 particle-accelerator-control-menu-service-manual-reference = См. стр. 132 руководства по обслуживанию
 particle-accelerator-control-menu-device-version-label = Ускоритель частиц Mark 2
 particle-accelerator-control-menu-power-label = [bold]Питание:[/bold]

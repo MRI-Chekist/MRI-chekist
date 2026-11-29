@@ -1,0 +1,10 @@
+verb-trigger-timer-set = { $time } с
+verb-trigger-timer-set-current = { $time } с (сейчас)
+verb-trigger-timer-cycle = Сменить задержку
+examine-trigger-timer = Таймер установлен на { $time } с.
+popup-trigger-timer-set = Таймер: { $time } с.
+verb-start-detonation = Начать подрыв
+verb-toggle-start-on-stick = Автоактивация
+popup-start-on-stick-off = Устройство больше не будет само активироваться после установки
+popup-start-on-stick-on = Теперь устройство само активируется после установки
+trigger-activated = Вы активируете { $device }.

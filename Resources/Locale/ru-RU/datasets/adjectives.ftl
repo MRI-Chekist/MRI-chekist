@@ -124,6 +124,7 @@ adjectives-dataset-123 = неуклюжий
 adjectives-dataset-124 = задиристый
 adjectives-dataset-125 = осуждённый
 adjectives-dataset-126 = растерянный
+adjectives-dataset-127 = обезумевший
 adjectives-dataset-128 = жуткий
 adjectives-dataset-129 = жестокий
 adjectives-dataset-130 = опасный

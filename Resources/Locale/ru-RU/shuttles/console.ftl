@@ -17,6 +17,7 @@ shuttle-console-iff-label = { $name } ({ $distance } м)
 shuttle-console-exclusion = Зона отчуждения
 shuttle-console-nav-settings = Настройки
 shuttle-console-iff-toggle = Показ системы опознавания
+shuttle-console-dock-toggle = Показать стыковки
 shuttle-console-ftl-label = Статус БСС
 shuttle-console-ftl-state-Available = Доступно
 shuttle-console-ftl-state-Starting = Запуск

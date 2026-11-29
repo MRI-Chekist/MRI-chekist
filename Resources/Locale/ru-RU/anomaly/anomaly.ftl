@@ -73,6 +73,7 @@ anomaly-command-supercritical = Целевая аномалия переходи
 anomaly-generator-flavor-left = Аномалия может возникнуть внутри оператора.
 anomaly-generator-flavor-right = v1.1
 anomaly-behavior-unknown = [color=red]ОШИБКА. Невозможно считать.[/color]
+anomaly-behavior-title = Анализ отклонений поведения:
 anomaly-behavior-point = [color=gold]Аномалия генерирует { $mod }% очков[/color]
 anomaly-behavior-safe = [color=forestgreen]Аномалия чрезвычайно стабильна. Крайне редкие импульсы.[/color]
 anomaly-behavior-slow = [color=forestgreen]Частота импульсов значительно снижена.[/color]

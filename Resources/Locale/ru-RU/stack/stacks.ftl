@@ -1,9 +1,32 @@
+stack-steel = сталь
+stack-bananium = бананиум
+stack-glass = стекло
+stack-plasteel = пласталь
+stack-brass = латунь
+stack-plastic = пластик
+stack-silver = серебро
+stack-gold = золото
+stack-reinforced-glass = укреплённое стекло
+stack-plasma-glass = плазменное стекло
+stack-uranium = уран
+stack-uranium-glass = урановое стекло
+stack-clockwork-glass = заводное стекло
+stack-reinforced-plasma-glass = укреплённое плазменное стекло
+stack-reinforced-uranium-glass = укреплённое урановое стекло
+stack-gunpowder = порох
+stack-cardboard = картон
 stack-bones =
     { $amount ->
         [1] кость
         [few] кости
        *[other] костей
     }
+stack-cloth =
+    { $amount ->
+        [1] рулон
+        [few] рулона
+       *[other] рулонов
+    } ткани
 stack-lv-cable =
     НВ { $amount ->
         [1] кабель
@@ -28,6 +51,12 @@ stack-wood-plank =
         [few] доски
        *[other] досок
     }
+stack-durathread =
+    { $amount ->
+        [1] рулон
+        [few] рулона
+       *[other] рулонов
+    }  дюраткани
 stack-rods =
     { $amount ->
         [1] стержень
@@ -58,12 +87,29 @@ stack-diamond =
         [few] алмаза
        *[other] алмазов
     }
+stack-silk =
+    { $amount ->
+        [1] шёлк
+       *[other] шёлка
+    }
+stack-cotton =
+    { $amount ->
+        [1] шарик
+        [few] шарика
+       *[other] шариков
+    } хлопка
 stack-artifact-fragment =
     { $amount ->
         [1] фрагмент
         [few] фрагмента
        *[other] фрагментов
     } артефакта
+stack-ground-tobacco = молотый табак
+stack-ground-cannabis = молотая конопля
+stack-ground-rainbow-cannabis = молотая радужная конопля
+stack-dried-tobacco-leaves = сушёные листья табака
+stack-dried-cannabis-leaves = сушёные листья конопли
+stack-dried-rainbow-cannabis-leaves = сушёные листья радужной конопли
 stack-cigarette-filter =
     { $amount ->
         [1] сигаретный фильтр
@@ -78,8 +124,11 @@ stack-rolling-paper =
     }
 stack-fulton = фултон
 stack-credit = кредиты
+stack-plasma = плазма
 stack-biomass = биомасса
 stack-pyrotton = пирохлопок
+stack-sharkminnow-tooth = зуб акульего пескаря
+stack-goliath-hide = шкура голиафа
 stack-telecrystal = телекристалл
 stack-gold-ore = золотая руда
 stack-rough-diamond = сырой алмаз
@@ -210,3 +259,8 @@ stack-astro-snow-floor = астро-снег
 stack-large-wood-floor = большой деревянный пол
 stack-red-circuit-floor = плитка красных микросхем
 stack-asteroid-astro-sand-floor = астро-песок астероида
+stack-xeno-floor = ксенопол
+stack-xeno-steel = стальной ксенопол
+stack-xeno-steel-corner = стальной угловой ксенопол
+stack-xeno-maint = технический ксенопол
+stack-dark-squiggly = тёмная волнистая стальная плитка

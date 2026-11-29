@@ -23,4 +23,5 @@ forensic-scanner-verb-message = Выполняется криминалисти�
 forensics-dna-unknown = неизвестная ДНК
 forensics-verb-text = Счистить улики
 forensics-verb-message = Счистить отпечатки пальцев и остатки ДНК с объекта!
+forensics-cleaning = Вы начинаете стирать улики с { $target }...
 forensics-cleaning-cannot-clean = Ничего нельзя счистить с { $target }!

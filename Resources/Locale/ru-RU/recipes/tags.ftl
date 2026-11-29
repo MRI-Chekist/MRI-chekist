@@ -41,8 +41,10 @@ construction-graph-tag-payload = заряд
 construction-graph-tag-empty-can = пустая жестяная банка
 construction-graph-tag-igniter = воспламенитель
 construction-graph-tag-modular-receiver = модульная ствольная коробка
+construction-graph-tag-power-cell-small = маленькая батарея
 construction-graph-tag-power-cell = батарея
 construction-graph-tag-potato-battery = картофельная батарея
+construction-graph-tag-super-compact-ai-chip = сверхкомпактный чип
 # other
 construction-graph-tag-light-bulb = лампочка
 construction-graph-tag-radio = радио

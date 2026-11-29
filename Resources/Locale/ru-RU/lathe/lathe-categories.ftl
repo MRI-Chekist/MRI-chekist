@@ -21,6 +21,12 @@ lathe-category-research = Исследования
 lathe-category-security = Безопасность
 lathe-category-service = Сервис
 lathe-category-supply = Снабжение
+lathe-category-concrete = Бетон
+lathe-category-dark = Тёмное
+lathe-category-maints = Техпроходы
+lathe-category-steel = Сталь
+lathe-category-white = Белое
+lathe-category-wood = Дерево
 # Science
 lathe-category-mechs = Мехи
 lathe-category-modules = Модули

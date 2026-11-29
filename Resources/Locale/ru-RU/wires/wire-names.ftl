@@ -61,6 +61,7 @@ wire-name-vending-eject = ТОРГ
 wire-name-pa-keyboard = КЛВТ
 wire-name-pa-limiter = ОГРН
 wire-name-pa-power = ПИТН
+wire-name-pa-strength = СИЛА
 wire-name-bomb-live = АКТВ
 wire-name-bomb-delay = ЗДРЖ
 wire-name-bomb-proceed = ПРДЛ
