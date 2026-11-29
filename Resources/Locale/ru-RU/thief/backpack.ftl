@@ -36,6 +36,11 @@ thief-backpack-category-sleeper-description =
     В комплект входят: баллон с оксидом азота,
     два бутылочки ноктюрина и гипоручка.
 thief-backpack-category-communicator-name = Набор переговорщика
+thief-backpack-category-communicator-description =
+    Богатство — это власть, а секреты — это богатство.
+    Используйте своё красноречие и богатство, чтобы покорить станцию.
+    В комплект входят: мастер-ключ шифрования от всех каналов станции, ручка CyberSun,
+    голосовая маска-хамелеон, а также 20 тысяч космокредитов в чемоданчике.
 thief-backpack-category-smuggler-name = Набор контрабандиста
 thief-backpack-category-smuggler-description =
     Всем ворам нужно где-то прятать свои вещи.

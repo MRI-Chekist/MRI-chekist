@@ -70,6 +70,7 @@ food-sequence-content-hamster = хомяком
 food-sequence-content-suppermatter = суперматерией
 food-sequence-content-capfruit = пистофруктом
 food-sequence-content-berries = ягодами
+food-sequence-content-spacemans-trumpet = космической трубкой
 food-sequence-content-cherry = вишней
 food-sequence-content-snail = улиткой
 food-sequence-content-anomaly-berry = аномальной ягодой

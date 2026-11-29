@@ -1,0 +1,27 @@
+rmc-evacuation-pod-max-occupants = [color=red]Капсула рассчитана максимум на { $max } чел.! Если больше, она может разбиться и сгореть.[/color]
+rmc-evacuation-not-started = Эвакуация не началась.
+rmc-evacuation-pod-already-launched = Спасательная капсула уже запущена!
+rmc-evacuation-pod-crashed = Эта спасательная капсула разбилась!
+rmc-evacuation-pump-examine-empty = Похоже, топлива почти нет.
+rmc-evacuation-pump-examine-low = Похоже, немного топлива уже набралось.
+rmc-evacuation-pump-examine-half = Похоже, бак заполнен чуть больше чем наполовину.
+rmc-evacuation-pump-examine-almost-full = Похоже, бак почти полон.
+rmc-evacuation-pump-examine-full = Похоже, бак полон.
+rmc-evacuation-not-authorized = Эвакуация не разрешена.
+rmc-evacuation-pod-overloaded = Эвакуационная капсула перегружена, внутри слишком много людей!
+rmc-evacuation-started = Внимание. Чрезвычайная ситуация. Всему персоналу немедленно эвакуироваться.
+rmc-evacuation-cancelled = Эвакуация отменена.
+rmc-evacuation-area-status = [{ $area }] - [{ $status }]
+rmc-evacuation-area-status-online = В сети
+rmc-evacuation-area-status-offline = Не в сети
+rmc-evacuation-fuel-start = Из-за низкой орбиты для эвакуации не на поверхность нужно дополнительное топливо. Поддерживайте работу заправки для оптимальных условий эвакуации.
+rmc-evacuation-fuel-progress-operational = Аварийная заправка: { $percentage }%. Все зоны заправки работают.
+rmc-evacuation-fuel-progress-restore = Аварийная заправка: { $percentage }%. Чтобы ускорить её, восстановите питание в зонах: { $areas }
+rmc-evacuation-fuel-progress-25-operational = Аварийная заправка: 25%. Доступен досрочный аварийный запуск спасательных шлюпок. Все зоны заправки работают.
+rmc-evacuation-fuel-progress-25-restore = Аварийная заправка: 25%. Доступен досрочный аварийный запуск спасательных шлюпок. Чтобы ускорить заправку, восстановите питание в зонах: { $areas }
+rmc-evacuation-fuel-progress-complete = Аварийная заправка: 100%. Спасательные шлюпки и капсулы можно безопасно использовать.
+rmc-evacuation-xeno-progress-complete = Высокие достигли своих целей!
+rmc-evacuation-xeno-progress-75 = Высокие на три четверти пути к своим целям.
+rmc-evacuation-xeno-progress-50 = Высокие на полпути к своим целям.
+rmc-evacuation-xeno-progress-25 = Высокие на четверти пути к своим целям.
+rmc-evacuation-xeno-progress-disable = { $message } Обесточьте зоны: { $areas }

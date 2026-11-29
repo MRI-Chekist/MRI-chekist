@@ -1,3 +1,4 @@
+spray-painter-window-title = Краскопульт
 spray-painter-selected-style = Выбранный стиль:
 spray-painter-selected-color = Выбранный цвет:
 spray-painter-color-red = красный

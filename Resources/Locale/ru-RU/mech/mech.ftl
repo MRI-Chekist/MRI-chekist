@@ -1,3 +1,5 @@
+mech-equipment-begin-install = { CAPITALIZE($item) } устанавливается...
+mech-equipment-finish-install = Установка { $item } завершена
 mech-equipment-select-popup = Выбрано следующее: { $item }
 mech-equipment-select-none-popup = Ничего не выбрано
 mech-ui-open-verb = Открыть панель управления

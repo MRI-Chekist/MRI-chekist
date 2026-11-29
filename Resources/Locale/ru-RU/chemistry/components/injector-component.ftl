@@ -1,4 +1,6 @@
+injector-component-cannot-transfer-message = Вы не можете перелить в { $target }!
 injector-component-cannot-draw-message = Вы не можете набрать из { $target }!
+injector-component-cannot-inject-message = Вы не можете сделать инъекцию { $target }!
 injector-component-inject-success-message = Вы ввели { $amount }ед. в { $target }!
 injector-component-transfer-success-message = Вы переливаете { $amount }ед. в { $target }.
 injector-component-draw-success-message = Вы набираете { $amount }ед. из { $target }.

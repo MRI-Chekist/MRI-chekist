@@ -1,6 +1,10 @@
 roles-antag-survivor-name = Выживший
 # It's a Halo reference
 roles-antag-survivor-objective = Текущая задача: Выжить
+survivor-role-greeting =
+    Вы — выживший. Ваша главная задача — остаться в живых и вернуться на ЦК.
+    Накопите столько огневой мощи, сколько необходимо для гарантии вашего выживания.
+    Никому не доверяйте.
 survivor-round-end-dead-count =
     { $deadCount ->
         [one] [color=red]{ $deadCount }[/color] выживший умер.
@@ -18,5 +22,6 @@ survivor-round-end-alive-on-shuttle-count =
     }
 objective-issuer-swf = [color=turquoise]Федерация космических волшебников[/color]
 wizard-title = Волшебник
+wizard-description = На станции присутствует волшебник! Никогда не знаешь, что они могут натворить.
 roles-antag-wizard-name = Волшебник
 wizard-round-end-name = волшебник
