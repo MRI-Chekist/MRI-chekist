@@ -1,3 +1,4 @@
+species-name-rodentia = Родентия
 marking-RodentiaHeadBlaze = Голова — проточина
 marking-RodentiaHeadBlaze-head_m = Голова
 marking-RodentiaHeadBlaze-blaze = Узор

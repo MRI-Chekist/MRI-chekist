@@ -1,0 +1,12 @@
+rmc-cryo-recovery-window-title = Консоль возврата из гиперсна
+rmc-cryo-recovery-header = Сданное снаряжение
+rmc-cryo-recovery-summary = Человек: { $players } / предметов: { $items }
+rmc-cryo-recovery-search-placeholder = Поиск по человеку, роли или предмету...
+rmc-cryo-recovery-no-items = Снаряжения из гиперсна для возврата нет.
+rmc-cryo-recovery-recover = Вернуть
+rmc-cryo-recovery-recover-all = Вернуть всё
+rmc-cryo-recovery-item-count = Предметов: { $count }
+rmc-cryo-recovery-unknown-assignment = Должность неизвестна
+rmc-cryo-recovery-location-slot = { $slot }
+rmc-cryo-recovery-location-hand = Рука: { $hand }
+rmc-cryo-recovery-location-attached-webbing = На разгрузке: { $location }

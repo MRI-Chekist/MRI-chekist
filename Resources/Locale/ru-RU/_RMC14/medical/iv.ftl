@@ -1,0 +1,22 @@
+cm-iv-attach-self-injecting = Вы подключаете { $iv } к { $target } на вливание.
+cm-iv-attach-others-injecting = { $user } подключает { $iv } к { $target } на вливание.
+cm-iv-attach-self-drawing = Вы подключаете { $iv } к { $target } на забор крови.
+cm-iv-attach-others-drawing = { $user } подключает { $iv } к { $target } на забор крови.
+cm-iv-attach-no-skill = Вы не умеете это подключать!
+cm-iv-detach-self = Вы отключаете { $iv } от { $target }.
+cm-iv-detach-others = { $user } отключает { $iv } от { $target }.
+cm-iv-detach-no-skill = Вы не умеете это отключать!
+cm-iv-rip = Игла вырывается из { $target } — больно ведь?
+cm-iv-now-injecting = Капельница переключена на вливание.
+cm-iv-now-taking = Капельница переключена на забор крови.
+cm-iv-verb-toggle-inject = Вливание/забор
+cm-iv-examine-injecting = { CAPITALIZE($iv) } на вливании.
+cm-iv-examine-drawing = { CAPITALIZE($iv) } на заборе крови.
+cm-iv-examine-chemicals = Подключено: { $attached }, жидкости { $units } ед.
+cm-iv-examine-chemicals-none = Ничего не подключено.
+cm-iv-examine-attached = Подключён: { $attached }.
+cm-iv-examine-attached-none = Никто не подключён.
+cm-blood-pack-cannot-self = К себе это подключить нельзя.
+cm-blood-pack-poke-self = Вы тыкаете { $target }: { $pack }.
+cm-blood-pack-poke-others = { $user } тыкает { $target }: { $pack }.
+cm-blood-pack-contains = Внутри: [color=#BB0000FF]{ $units } ед.[/color] жидкости.

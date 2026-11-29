@@ -1,0 +1,10 @@
+rmc-access-spp-general = СПН: общий
+rmc-access-spp-medical = СПН: медицина
+rmc-access-spp-engineering = СПН: инженерия
+rmc-access-spp-security = СПН: охрана
+rmc-access-spp-armory = СПН: оружейная
+rmc-access-spp-flight = СПН: полёты
+rmc-access-spp-research = СПН: исследования
+rmc-access-spp-commando = СПН: коммандос
+rmc-access-spp-leadership = СПН: руководство
+rmc-access-spp-senior-lead = СПН: старшее руководство

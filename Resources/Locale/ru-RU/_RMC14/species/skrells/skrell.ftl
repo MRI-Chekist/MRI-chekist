@@ -1,3 +1,4 @@
+species-name-skrell = Скрелл
 marking-RMCHairSkrellLong = Длинные волосы скрелла
 marking-RMCHairSkrellShort = Короткие волосы скрелла
 marking-RMCHairSkrellLonger = Удлинённые волосы скрелла

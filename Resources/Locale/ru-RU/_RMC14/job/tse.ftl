@@ -1,0 +1,15 @@
+rmc-job-name-tsepa-constable = Констебль TSEPA
+rmc-job-description-tsepa-constable = Помогайте следить за соблюдением законов ИТС.
+rmc-job-prefix-tsepa-constable = TSEPA CST
+rmc-job-name-tsepa-senior-constable = Старший констебль TSEPA
+rmc-job-description-tsepa-senior-constable = Блюститель законов ИТС.
+rmc-job-prefix-tsepa-senior-constable = TSEPA SR CST
+rmc-job-name-tsepa-inspector = Инспектор TSEPA
+rmc-job-description-tsepa-inspector = Руководите соблюдением законов ИТС.
+rmc-job-prefix-tsepa-inspector = TSEPA INSP
+rmc-job-name-tsepa-synth = Синтетик поддержки TSEPA
+rmc-job-description-tsepa-synth = Поддерживайте и помогайте персоналу TSEPA.
+rmc-job-prefix-tsepa-synth = SYN
+rmc-job-name-tsepa-marksman = Меткий стрелок TSEPA
+rmc-job-description-tsepa-marksman = Высматривайте врагов. При необходимости ведите прицельный огонь.
+rmc-job-prefix-tsepa-marksman = TSEPA MARK.

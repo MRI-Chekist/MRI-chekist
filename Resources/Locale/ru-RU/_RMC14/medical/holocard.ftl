@@ -1,0 +1,17 @@
+hc-none-description = У пациента нет активной голокарты.
+hc-urgent-description = Пациенту нужна несрочная операция.
+hc-emergency-description = Пациенту нужно лечение, спасающее жизнь.
+hc-permadead-description = Пациент окончательно мёртв.
+hc-xeno-description = Пациент заражён эмбрионом ксено.
+hc-none-name = Нет
+hc-urgent-name = Операция
+hc-emergency-name = Срочно
+hc-permadead-name = Окончательно мёртв
+hc-xeno-name = Эмбрион ксено
+scannable-holocard-verb-text = Сменить голокарту
+scannable-holocard-verb-message = Сменить голокарту
+ui-holocard-change-title = Смена голокарты
+ui-holocard-change-searchbar-placeholder = Голокарта
+ui-health-scanner-holocard-change = Сменить
+ui-holocard-change-insufficient-skill = Не хватает медицинского навыка, чтобы ставить голокарту
+ui-holocard-change-synth-invalid = Голокарты сортировки работают только на людях.

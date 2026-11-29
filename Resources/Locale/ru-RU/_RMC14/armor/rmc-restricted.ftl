@@ -1,0 +1,10 @@
+rmc-armor-not-intel-jumpsuit = Это нельзя надеть без формы офицера разведки морской пехоты.
+rmc-armor-not-marine-jumpsuit = Это нельзя надеть без формы КМП ООН.
+rmc-armor-not-un-security-jumpsuit = Это нельзя надеть без формы охраны ООН.
+rmc-armor-not-mp-jumpsuit = Это нельзя надеть без комбинезона военной полиции.
+rmc-armor-not-warden-jumpsuit = Это нельзя надеть без формы военного надзирателя.
+rmc-armor-not-cmp-jumpsuit = Это нельзя надеть без формы начальника военной полиции.
+rmc-armor-not-pmc-jumpsuit = Это нельзя надеть без полевой формы ЧВК.
+rmc-armor-not-spp-jumpsuit = Это нельзя надеть без полевой формы СПН.
+rmc-armor-not-cmb-jumpsuit = Это нельзя надеть без формы колониальных маршалов.
+rmc-armor-not-tse-jumpsuit = Это нельзя надеть без формы ИТС.

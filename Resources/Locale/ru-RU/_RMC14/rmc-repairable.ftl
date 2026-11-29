@@ -1,0 +1,9 @@
+rmc-repairable-need-blowtorch = Нужна горелка помощнее!
+rmc-repairable-not-damaged = { CAPITALIZE($target) } не нуждается в ремонте.
+rmc-repairable-too-damaged = У { $target } слишком сильные повреждения конструкции, ремонт невозможен.
+rmc-repairable-not-trained = Вас не учили чинить { $target }...
+rmc-repairable-start-self = Вы начинаете чинить { $target }
+rmc-repairable-start-others = { $user } начинает чинить { $target }
+rmc-repairable-finish-self = Вы чините { $target }
+rmc-repairable-finish-others = { $user } чинит { $target }
+rmc-repairable-alt-repair = Починить

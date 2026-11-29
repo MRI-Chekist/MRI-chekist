@@ -1,3 +1,4 @@
+species-name-avali = Авали
 marking-AvaliHairBigPonytail = Большой хвостик
 marking-AvaliHairBigPonytail-avali_crest_bigponytail_primary = Основной
 marking-AvaliHairBigPonytail-avali_crest_bigponytail_secondary = Вторичный
@@ -126,3 +127,4 @@ marking-AvaliTailTrimTwo-tail_avalibase = Основание хвоста
 marking-AvaliTailTrimTwo-tail_avali_primary = Основной
 marking-AvaliTailTrimTwo-tail_avali_secondary = Вторичный
 marking-AvaliTailAnimated = Хвост авали (основа, виляет)
+rmc-namepreset-firstlastcombined = { $first }{ $last }

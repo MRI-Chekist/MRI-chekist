@@ -1,3 +1,4 @@
+species-name-felinid = Фелинид
 marking-FelinidEarsBasic = Простые уши
 marking-FelinidEarsBasic-basic_outer = Внешнее ухо
 marking-FelinidEarsBasic-basic_inner = Внутреннее ухо

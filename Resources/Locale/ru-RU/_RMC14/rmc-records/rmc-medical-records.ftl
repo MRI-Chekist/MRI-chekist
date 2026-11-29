@@ -1,0 +1,10 @@
+rmc-records-examine-verb-text = Посмотреть отчёт сканирования
+rmc-records-examine-no-scan = Отчётов сканирования нет
+rmc-records-examine-scan-time = Сканирование от { $time }
+rmc-records-autodoc-brute = Обнаружены физические повреждения
+rmc-records-autodoc-burn = Обнаружены ожоги
+rmc-records-autodoc-toxin = Обнаружено отравление
+rmc-records-autodoc-blood = Низкий уровень крови
+rmc-records-autodoc-dialysis = Обнаружена передозировка реагентов
+rmc-records-autodoc-incision = Открытый хирургический разрез
+rmc-records-autodoc-larva = Обнаружен паразитический организм

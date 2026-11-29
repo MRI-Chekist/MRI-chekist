@@ -1,0 +1,13 @@
+cm-refillable-solution-full = { CAPITALIZE($target) } полон!
+cm-refillable-solution-cannot-refill = { CAPITALIZE($user) } не может заправить { $target }.
+cm-refillable-solution-whirring-noise = { CAPITALIZE($user) } жужжит, заправляя ваш { $target }.
+rmc-bottle-open = Без крышки.
+rmc-bottle-put-lid = Закрыть крышкой
+rmc-bottle-remove-lid = Снять крышку
+rmc-refillsolution-flush = Промыть ёмкость
+rmc-refillsolution-flush-start = Вы зажимаете кнопку аварийной промывки. Подождите { $time } с...
+rmc-reagent-pouch-no-canister = В { $target } нет ёмкости!
+rmc-reagent-pouch-unskilled = Вы не знаете, что внутри.
+rmc-reagent-pouch-examine-contains = В { $target }: { $reagents }
+rmc-reagent-pouch-examine-empty = В { $target }: никаких реагентов
+rmc-smart-refill-not-enough = В { $tank } нет нужных веществ.

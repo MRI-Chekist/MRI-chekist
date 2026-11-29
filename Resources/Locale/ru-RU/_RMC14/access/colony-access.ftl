@@ -1,0 +1,11 @@
+cm-access-colony-public = Колония: общий
+cm-access-colony-logistics = Колония: логистика
+cm-access-colony-engineering = Колония: инженерия
+cm-access-colony-research = Колония: исследования
+cm-access-colony-brig = Колония: бриг
+cm-access-colony-medbay = Колония: медотсек
+cm-access-colony-command = Колония: командование
+rmc-access-colony-armory = Колония: оружейная
+rmc-access-tsepa = TSEPA
+rmc-access-tsepa-brig = TSEPA: бриг
+rmc-access-tsepa-inspector = TSEPA: инспектор

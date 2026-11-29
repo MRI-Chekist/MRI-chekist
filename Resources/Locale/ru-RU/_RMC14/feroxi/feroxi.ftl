@@ -1,3 +1,4 @@
+species-name-feroxi = Ферокси
 marking-FeroxiEars = Уши
 marking-FeroxiEars-feroxi-ears = Основные уши
 marking-FeroxiEars-feroxi-ears-inner = Внутреннее ухо
