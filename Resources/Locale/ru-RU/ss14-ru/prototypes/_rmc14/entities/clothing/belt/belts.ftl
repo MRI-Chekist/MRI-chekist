@@ -1,0 +1,12 @@
+ent-CMBeltInflatable = надувная уточка
+ent-CMBeltMortar = ремень миномётчика M276
+ent-RMCBeltBrowne = служебный ремень M276 «Сэм Браун»
+ent-RMCBeltConstruction = строительная разгрузка M277
+ent-RMCBeltHolsterM13 = кобура-разгрузка для M13 M276
+ent-RMCBeltL49 = разгрузка для патронов дробовика L28
+ent-RMCBeltMachineGunner = разгрузка тяжёлого пулемётчика M804
+ent-RMCBeltPMC = разгрузка для боеприпасов M305
+ent-RMCBeltUtilityGeneral = универсальный подсумок M276 G8-A
+ent-RMCBeltXM51 = кобура-разгрузка для XM51 M276
+ent-RMCM276ShotgunShellLoadingRigNV = патронташ для дробовика M276-B
+ent-RMCM300SOCOMBelt = разгрузка для зарядки .458 SOCOM M300

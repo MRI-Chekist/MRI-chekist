@@ -1,0 +1,10 @@
+ent-RMCHandsVeteran = бронированные перчатки
+ent-RMCHandsVeteranCBRN = перчатки M3 MOPP
+ent-RMCHandsVeteranCBRNLessArmored = перчатки M3 MOPP
+ent-RMCHandsVeteranExecutiveBodyguard = перчатки телохранителя руководства
+ent-RMCHandsVeteranInsulated = изолирующие бронированные перчатки
+ent-RMCHandsVeteranPMC = перчатки ЧВК Вестон-Ямада
+ent-RMCHandsVeteranPMCCommando = латные рукавицы M5X
+ent-RMCHandsVeteranPMCCommandoSurvivor = перчатки коммандос Вестон-Ямада
+ent-RMCHandsVeteranRoyalMarine = боевые перчатки L6
+ent-RMCHandsVeteranSPP = бронированные перчатки

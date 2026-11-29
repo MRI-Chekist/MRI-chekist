@@ -1,0 +1,11 @@
+ent-CMShellShotgunBeanbag = горсть травматических патронов
+ent-CMShellShotgunBuckshot = горсть патронов с картечью
+ent-CMShellShotgunBuckshot1 = горсть патронов с картечью
+ent-CMShellShotgunFlechette = горсть патронов с флешеттами
+ent-CMShellShotgunIncendiary = горсть зажигательных пулевых патронов
+ent-CMShellShotgunIncendiaryBuckshot = горсть зажигательной картечи
+ent-CMShellShotgunSlugs = горсть пулевых патронов
+ent-RMCShellShotgunBreaching = горсть пробивных патронов
+ent-RMCShellShotgunBreaching1 = горсть пробивных патронов
+ent-RMCShellShotgunL49B = горсть патронов L49B
+ent-RMCShellShotgunL49B1 = горсть патронов L49B

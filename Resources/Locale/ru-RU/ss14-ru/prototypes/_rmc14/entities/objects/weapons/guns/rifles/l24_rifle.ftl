@@ -1,0 +1,11 @@
+ent-RMCCartridgeRifleL24 = патрон (8.88x51mm)
+ent-RMCCartridgeRifleL24AP = бронебойный патрон AP (8.88x51mm)
+ent-RMCCartridgeRifleL24HEAP = патрон HEAP (8.88x51mm)
+ent-RMCCartridgeRifleL24Incendiary = зажигательный патрон (8.88x51mm)
+ent-RMCMagazineRifleL24 = магазин L24 (8.88x51mm)
+ent-RMCMagazineRifleL24AP = бронебойный магазин L24 AP (8.88x51mm)
+ent-RMCMagazineRifleL24Extended = увеличенный магазин L24 (8.88x51mm)
+ent-RMCMagazineRifleL24HEAP = магазин L24 HEAP (8.88x51mm)
+ent-RMCMagazineRifleL24Incendiary = зажигательный магазин L24 (8.88x51mm)
+ent-RMCWeaponRifleL24 = винтовка L24
+ent-RMCWeaponRifleL24Stripped = винтовка L24

@@ -1,0 +1,14 @@
+ent-CMM11Knife = метательный нож M11
+ent-CMM2132Machete = мачете M2132
+ent-RMCCeremonialSword = церемониальная сабля
+ent-RMCCombatUtilityKnifeA = боевой нож «Дружина»
+ent-RMCCombatUtilityKnifeB = боевой нож «Дружина»
+ent-RMCFSKnife = боевой нож Ферберна-Сайкса
+ent-RMCM2100Machete = мачете M2100 «Нгайхе»
+ent-RMCM5Bayonet = штык M5 «Ночной рейдер»
+ent-RMCRoyalMachete = кукри L225
+ent-RMCSawtoothDaggerA = окопный кинжал Фиоре
+ent-RMCSawtoothDaggerB = окопный кинжал Фиоре
+ent-RMCStraightRazor = опасная бритва
+ent-RMCTantoA = пехотный танто MK3
+ent-RMCTantoB = пехотный танто MK3

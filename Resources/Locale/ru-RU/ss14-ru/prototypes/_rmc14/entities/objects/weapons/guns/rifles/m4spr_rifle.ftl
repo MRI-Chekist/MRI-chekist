@@ -1,0 +1,17 @@
+ent-CMMagazineRifleM4SPR = магазин M4SPR (10x24mm)
+ent-CMMagazineRifleM4SPRAP = бронебойный магазин M4SPR (10x24mm)
+ent-CMMagazineRifleM4SPRExt = увеличенный магазин M4SPR (10x24mm)
+ent-RMCCartridgeRifleM5SPRHVHIP = патрон (HVHI-Piercing)
+ent-RMCCartridgeRifleM5SPRHVP = патрон (HV-Piercing)
+ent-RMCMagazineRifleM4SPRAPEmpty = бронебойный магазин M4SPR (10x24mm)
+ent-RMCMagazineRifleM4SPRHEAP = магазин M4SPR HEAP (10x24mm)
+ent-RMCMagazineRifleM4SPRHEAPEmpty = магазин M4SPR HEAP (10x24mm)
+ent-RMCMagazineRifleM4SPRIncendiary = зажигательный магазин M4SPR (10x24mm)
+ent-RMCMagazineRifleM4SPRWP = магазин M4SPR WP (10x24mm)
+ent-RMCMagazineRifleM5SPRHVHIP = ударный бронебойный магазин M5SPR HVHI (10x24mm)
+ent-RMCMagazineRifleM5SPRHVP = бронебойный магазин M5SPR HV (10x24mm)
+ent-WeaponRifleM4SPR = боевая винтовка M4SPR
+ent-WeaponRifleM4SPRFilled = боевая винтовка M4SPR
+ent-WeaponRifleM4SPRSurvivor = боевая винтовка M4SPR
+ent-WeaponRifleM5SPR = боевая винтовка M5SPR
+ent-WeaponRifleM5SPR2 = боевая винтовка M5SPR/2

@@ -1,0 +1,16 @@
+ent-CMBulletSmartGun10x30mm = пуля (10x30mm)
+ent-CMCartridgeSmartGun10x30mm = патрон (10x30mm)
+ent-RMCBulletSmartGun10x30mmHT = пуля HT (10x30mm)
+ent-RMCBulletSmartGun10x30mmirradiated = облучённая пуля (10x30mm)
+ent-RMCCartridgeSmartGun10x30mmHT = патрон HT (10x30mm)
+ent-RMCCartridgeSmartGun10x30mmirradiated = облучённый патрон (10x30mm)
+ent-RMCMagazineSmartGun = барабанный магазин ML66A (10x30mm)
+ent-RMCMagazineSmartGunHT = голонаводящий барабан смартгана (10x30mm)
+ent-RMCMagazineSmartGunirradiated = облучённый барабанный магазин ML79A (10x30mm)
+ent-RMCSmartGun = смартган ML66A
+ent-RMCSmartGunCLF = смартган ML66B «Свобода»
+ent-RMCSmartGunCO = смартган ML66B «Кавалер»
+ent-RMCSmartGunPMC = смартган ML79A
+ent-RMCSmartGunRoyal = смартган ML66C «Королевский»
+ent-RMCSmartGunUNMC = смартган ML66A
+ent-RMCSmartGunWhiteOut = смартган ML79A «Брейкер»

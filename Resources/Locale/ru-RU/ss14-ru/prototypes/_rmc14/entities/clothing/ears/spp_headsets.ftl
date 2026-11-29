@@ -1,0 +1,15 @@
+ent-RMCEncryptionKeyHalcyon = ключ шифрования «Халциона»
+ent-RMCEncryptionKeySPP = ключ шифрования СПН
+ent-RMCEncryptionKeySPPCommand = командный ключ шифрования СПН
+ent-RMCEncryptionKeySPPEngineer = инженерный ключ шифрования СПН
+ent-RMCEncryptionKeySPPMedic = медицинский ключ шифрования СПН
+ent-RMCHeadsetDistressHalcyon = корпоративная гарнитура «Халциона»
+ent-RMCHeadsetDistressSPP = колониальная гарнитура СПН
+ent-RMCHeadsetSPP = гарнитура СПН
+ent-RMCHeadsetSPPCommand = гарнитура SPP-CMD
+ent-RMCHeadsetSPPCommando = гарнитура SPP-KdoC
+ent-RMCHeadsetSPPEngineer = гарнитура SPP-CCT
+ent-RMCHeadsetSPPLeaderPVE = гарнитура СПН
+ent-RMCHeadsetSPPMedic = гарнитура SPP-MED
+ent-RMCHeadsetSPPPCG = гарнитура SPP PCG
+ent-RMCHeadsetSPPPVE = гарнитура СПН

@@ -1,0 +1,14 @@
+ent-RMCBulletPistolHandcannon = пуля (.50)
+ent-RMCBulletPistolHandcannonHI = пуля (ударная .50)
+ent-RMCBulletPistolHandcannonHIAP = пуля (ударная Armor Piercing .50)
+ent-RMCCartridgePistolHandcannon = патрон (.50)
+ent-RMCCartridgePistolHandcannonHI = патрон (ударная .50)
+ent-RMCCartridgePistolHandcannonHIAP = патрон (ударная Armor Piercing .50)
+ent-RMCMagazinePistolHandcannon = магазин ручной пушки «Сапсан» (.50)
+ent-RMCMagazinePistolHandcannonHI = ударный магазин ручной пушки «Сапсан» (.50)
+ent-RMCMagazinePistolHandcannonHIAP = ударный бронебойный магазин ручной пушки «Сапсан» (.50)
+ent-RMCWeaponPistolHandcannon = ручная пушка «Сапсан»
+ent-RMCWeaponPistolHandcannonCustom = именная ручная пушка «Сапсан»
+ent-RMCWeaponPistolHandcannonGold = золотая ручная пушка «Сапсан»
+ent-RMCWeaponPistolHandcannonPolished = полированная ручная пушка «Сапсан»
+ent-RMCWeaponPistolHandcannonProvost = ручная пушка прокуратуры

@@ -1,0 +1,15 @@
+ent-RMCArmorHelmetBear = шлем «Железного медведя»
+ent-RMCArmorHelmetCBRN = маска РХБЗ M3 MOPP
+ent-RMCArmorHelmetDutch = шлем «Дюжины Датча»
+ent-RMCArmorHelmetDutchBand = повязка «Дюжины Датча»
+ent-RMCArmorHelmetDutchCap = кепка «Дюжины Датча»
+ent-RMCArmorHelmetHEFA = шлем ХЕФА
+ent-RMCArmorHelmetHEFAFilled = шлем ХЕФА
+ent-RMCArmorHelmetMARSOC = шлем оперативника ССО
+ent-RMCArmorHelmetMercenary = керамический шлем наёмника K12
+ent-RMCArmorHelmetMercenaryEngineer = шлем инженера-наёмника Z7
+ent-RMCArmorHelmetMercenaryMiner = шахтёрский шлем наёмника Y8
+ent-RMCArmorHelmetMercenaryReinforced = модифицированный керамический шлем наёмника K12
+ent-RMCArmorHelmetMercenarySupport = шлем поддержки наёмника Z7
+ent-RMCArmorHelmetSkullcap = шапочка
+ent-RMCArmorHelmetSkullcapCowl = капюшон меткого стрелка M8

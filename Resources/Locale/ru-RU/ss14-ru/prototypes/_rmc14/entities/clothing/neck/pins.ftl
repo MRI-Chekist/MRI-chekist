@@ -1,0 +1,14 @@
+ent-RMCClothingNeckAllyPin = значок союзника
+ent-RMCClothingNeckAromanticPin = значок аромантиков
+ent-RMCClothingNeckAsexualPin = значок асексуалов
+ent-RMCClothingNeckAutismPin = значок нейроотличных людей
+ent-RMCClothingNeckBisexualPin = значок бисексуалов
+ent-RMCClothingNeckGayPin = значок геев
+ent-RMCClothingNeckGoldAutismPin = значок аутизма
+ent-RMCClothingNeckIntersexPin = значок интерсекс-людей
+ent-RMCClothingNeckLGBTPin = значок ЛГБТ
+ent-RMCClothingNeckLesbianPin = значок лесбиянок
+ent-RMCClothingNeckNonBinaryPin = значок небинарных людей
+ent-RMCClothingNeckOmnisexualPin = значок омнисексуалов
+ent-RMCClothingNeckPansexualPin = значок пансексуалов
+ent-RMCClothingNeckTransPin = значок трансгендеров

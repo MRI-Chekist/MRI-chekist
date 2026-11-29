@@ -19,6 +19,7 @@ ent-ClothingShoesCluwne = клувеньские туфли
     .suffix = Неснимаемый
 ent-ClothingShoesCult = ботинки культа
     .desc = Пара ботинок, которые носят последователи Нар'Си.
+ent-ClothingShoesGaloshes = галоши
 ent-ClothingShoesJester = шутовские туфли
     .desc = Туфли придворного шута, усовершенствованные с помощью современной технологии скрипа.
 ent-ClothingShoesSkates = роликовые коньки

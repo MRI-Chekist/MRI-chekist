@@ -1,0 +1,15 @@
+ent-RMCArmorParaSynthVest = десантный жилет синтетика «Ястреб»
+ent-RMCArmorParaSynthVestFill = десантный жилет синтетика «Ястреб»
+ent-RMCArmorParaVest = десантный жилет «Ястреб»
+ent-RMCArmorRoyal = бронежилет «Кестрел»
+ent-RMCArmorRoyalHarness = бронированная обвязка смартгана «Кестрел»
+ent-RMCArmorRoyalHarnessFilled = бронированная обвязка смартгана «Кестрел»
+ent-RMCArmorRoyalLight = лёгкий бронежилет «Кестрел»
+ent-RMCArmorRoyalLightFilled = лёгкий бронежилет «Кестрел»
+ent-RMCArmorRoyalLightFilledMedic = лёгкий бронежилет «Кестрел»
+ent-RMCArmorRoyalPadded = бронированный жилет-носитель «Кестрел»
+ent-RMCArmorRoyalPaddedFilled = бронированный жилет-носитель «Кестрел»
+ent-RMCArmorRoyalPaddedFilledCO = бронированный жилет-носитель «Кестрел»
+ent-RMCArmorRoyalPointman = броня головного дозорного «Кестрел»
+ent-RMCArmorRoyalPointmanFilled = броня головного дозорного «Кестрел»
+ent-RMCOuterClothingExternalWebbingRoyal = подтяжки MOLS

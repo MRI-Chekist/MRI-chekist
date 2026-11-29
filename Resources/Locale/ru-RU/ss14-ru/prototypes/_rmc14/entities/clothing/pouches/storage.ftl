@@ -1,0 +1,13 @@
+ent-RMCPouchCassette = подсумок для кассет
+ent-RMCPouchCommand = командирский подсумок
+ent-RMCPouchCommandFill = командирский подсумок
+ent-RMCPouchDocument = большой подсумок для документов
+ent-RMCPouchDocumentSmall = малый подсумок для документов
+ent-RMCPouchEngineerKit = подсумок для инженерного набора
+ent-RMCPouchGeneral = лёгкий универсальный подсумок
+ent-RMCPouchGeneralMedium = средний универсальный подсумок
+ent-RMCPouchMagazinePistolLarge = большой подсумок для пистолетных магазинов
+ent-RMCPouchMagazinePistolLargeFilledHighCommand = большой подсумок для пистолетных магазинов
+ent-RMCPouchRadio = подсумок для рации
+ent-RMCPouchSecurityTools = тактический подсумок охраны
+ent-RMCPouchSling = ремень для переноски

@@ -1,0 +1,15 @@
+ent-RMCScabbardCeremonial = ножны церемониальной сабли
+ent-RMCScabbardCeremonialFilled = ножны церемониальной сабли
+ent-RMCScabbardKatana = ножны катаны
+ent-RMCScabbardKatanaFilled = ножны катаны
+ent-RMCScabbardKatanaSharpFilled = ножны катаны
+ent-RMCScabbardMachete = ножны для мачете M2132 H5
+ent-RMCScabbardMacheteFilled = ножны для мачете M2132 H5
+ent-RMCScabbardMacheteM2100 = ножны для именного мачете M2100 QH20
+ent-RMCScabbardMacheteM2100Filled = ножны для именного мачете M2100 QH20
+ent-RMCScabbardMacheteSG = ножны для мачете на обвязке ML66A
+ent-RMCScabbardMacheteSGFilled = ножны для мачете на обвязке ML66A
+ent-RMCScabbardRoyalMachete = ножны для кукри L225
+ent-RMCScabbardRoyalMacheteFilled = ножны для кукри L225
+ent-RMCScabbardShotgun = чехол для дробовика M42A2 L44
+ent-RMCScabbardShotgunWaist = поясной чехол для дробовика M42A2 L44

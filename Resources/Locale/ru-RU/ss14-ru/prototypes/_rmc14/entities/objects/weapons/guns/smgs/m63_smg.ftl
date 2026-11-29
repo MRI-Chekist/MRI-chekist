@@ -1,0 +1,17 @@
+ent-CMCartridge10x20mm = патрон (10x20mm)
+ent-CMCartridge10x20mmAP = бронебойный патрон AP (10x20mm)
+ent-CMMagazineSMGM63 = магазин M63 HV (10x20mm)
+ent-CMMagazineSMGM63AP = бронебойный магазин M63 (10x20mm)
+ent-CMMagazineSMGM63Ext = увеличенный магазин M63 (10x20mm)
+ent-RMCCartridge10x20mmHEAP = патрон HEAP (10x20mm)
+ent-RMCCartridge10x20mmIncendiary = зажигательный патрон (10x20mm)
+ent-RMCCartridge10x20mmWP = патрон WP (10x20mm)
+ent-RMCMagazineSMGM63HEAP = магазин M63 HEAP (10x20mm)
+ent-RMCMagazineSMGM63HEAPEmpty = магазин M63 HEAP (10x20mm)
+ent-RMCMagazineSMGM63Incendiary = зажигательный магазин M63 (10x20mm)
+ent-RMCMagazineSMGM63WP = магазин M63 WP (10x20mm)
+ent-RMCWeaponSMGM63ExtendedFilled = пистолет-пулемёт M63
+ent-RMCWeaponSMGM63FilledSurvivor = пистолет-пулемёт M63
+ent-RMCWeaponSMGM63White = пистолет-пулемёт M63
+ent-RMCWeaponSMGM63WhiteNoLock = пистолет-пулемёт M63
+ent-WeaponSMGM63 = пистолет-пулемёт M63

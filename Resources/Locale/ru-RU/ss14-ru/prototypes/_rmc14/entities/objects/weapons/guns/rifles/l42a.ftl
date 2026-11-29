@@ -1,0 +1,9 @@
+ent-RMCMagazineRifleL42A = магазин L42A (10x24mm)
+ent-RMCMagazineRifleL42AAP = бронебойный магазин L42A (10x24mm)
+ent-RMCMagazineRifleL42AAPEmpty = бронебойный магазин L42A (10x24mm)
+ent-RMCMagazineRifleL42AEmpty = магазин L42A (10x24mm)
+ent-RMCMagazineRifleL42AExtended = увеличенный магазин L42A (10x24mm)
+ent-RMCMagazineRifleL42AExtendedEmpty = увеличенный магазин L42A (10x24mm)
+ent-RMCMagazineRifleL42AIncendiary = зажигательный магазин L42A (10x24mm)
+ent-RMCMagazineRifleL42AWP = магазин L42A WP (10x24mm)
+ent-RMCWeaponRifleL42A = боевая винтовка L42A

@@ -1,0 +1,16 @@
+ent-RMCPVEArmorBracers = наручи M3
+ent-RMCPVEArmorGroinPlate = набедренная панель M3
+ent-RMCPVEArmorKneeGuard = наколенники M3
+ent-RMCPVEArmorNeckGuard = горжет M3
+ent-RMCPVEArmorPads = наплечники M3
+ent-RMCPVEArmorPaintCross = раскраска брони «Крест»
+ent-RMCPVEArmorPaintHeart = раскраска брони «Сердце»
+ent-RMCPVEArmorPaintInscription = раскраска брони «Надпись»
+ent-RMCPVEArmorPaintMedic = раскраска брони «Медицинский крест»
+ent-RMCPVEArmorPaintMixtape = раскраска брони «Пламя»
+ent-RMCPVEArmorPaintNeutralFace = раскраска брони «Нейтральное лицо»
+ent-RMCPVEArmorPaintSkull = раскраска брони «Череп»
+ent-RMCPVEArmorPaintSmileyFace = раскраска брони «Смайлик»
+ent-RMCPVEArmorPaintTarget = раскраска брони «Мишень»
+ent-RMCPVEArmorPaintUN = раскраска брони «Флаг ООН»
+ent-RMCPVEArmorShinGuard = поножи M3

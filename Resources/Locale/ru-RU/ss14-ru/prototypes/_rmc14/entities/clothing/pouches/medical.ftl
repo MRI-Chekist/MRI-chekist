@@ -1,0 +1,14 @@
+ent-RMCPouchChem = подсумок химика
+ent-RMCPouchChemFill = подсумок химика
+ent-RMCPouchFirstResponder = подсумок спасателя
+ent-RMCPouchFirstResponderFill = подсумок спасателя
+ent-RMCPouchMedicalSoc = тактический медицинский подсумок
+ent-RMCPouchMedicalSocDutch = медицинский подсумок Датча
+ent-RMCPouchMedicalSocDutchFill = медицинский подсумок Датча
+ent-RMCPouchMedicalSocDutchUnmarked = тактический медицинский подсумок
+ent-RMCPouchMedicalSocFill = тактический медицинский подсумок
+ent-RMCPouchMedicalSocMarineRaiderFill = тактический медицинский подсумок
+ent-RMCPouchSyringe = подсумок для шприцев
+ent-RMCPouchSyringeFill = подсумок для шприцев
+ent-RMCPouchVial = подсумок для ампул
+ent-RMCPouchVialFill = подсумок для ампул

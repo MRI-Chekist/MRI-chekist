@@ -1,0 +1,14 @@
+ent-RMCBoxShotgunBeanbag = коробка травматических патронов
+ent-RMCBoxShotgunBreaching = коробка пробивных патронов
+ent-RMCBoxShotgunBuckshot = коробка картечи
+ent-RMCBoxShotgunBuckshot8g = коробка картечи
+ent-RMCBoxShotgunFlechette = коробка патронов с флешеттами
+ent-RMCBoxShotgunHeavyBeanbagSlugs = коробка тяжёлых травматических патронов
+ent-RMCBoxShotgunHeavyBuckshot = коробка тяжёлой картечи
+ent-RMCBoxShotgunHeavyDragonbreath = коробка картечи «Драконье дыхание»
+ent-RMCBoxShotgunHeavyFlechette = коробка тяжёлых патронов с флешеттами
+ent-RMCBoxShotgunHeavySlugs = коробка тяжёлых пулевых патронов
+ent-RMCBoxShotgunIncendiary = коробка зажигательных пулевых патронов
+ent-RMCBoxShotgunIncendiaryBuckshot = коробка зажигательной картечи
+ent-RMCBoxShotgunL49B = коробка патронов L49B
+ent-RMCBoxShotgunSlugs = коробка пулевых патронов

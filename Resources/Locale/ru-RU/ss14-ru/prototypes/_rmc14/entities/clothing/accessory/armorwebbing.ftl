@@ -1,0 +1,10 @@
+ent-RMCArmorWebbingDrum = броневая разгрузка для барабанов
+ent-RMCArmorWebbingDrumRCM = броневая разгрузка MOLS для барабанов
+ent-RMCArmorWebbingGrenade = броневая разгрузка для гранат
+ent-RMCArmorWebbingGrenadeRCM = броневая разгрузка MOLS для гранат
+ent-RMCArmorWebbingMag = броневая разгрузка для магазинов
+ent-RMCArmorWebbingMagRCM = броневая разгрузка MOLS для магазинов
+ent-RMCArmorWebbingPouch = универсальная броневая разгрузка
+ent-RMCArmorWebbingPouchRCM = универсальная броневая разгрузка MOLS
+ent-RMCArmorWebbingShell = броневая разгрузка для патронов
+ent-RMCArmorWebbingShellRCM = броневая разгрузка MOLS для патронов

@@ -1,0 +1,13 @@
+ent-RMCEngineeringUpgrade = набор инженерного улучшения
+ent-RMCSentry = турель UN 571-C
+ent-RMCSentryFire = штурмовая огнемётная турель UN 55-FA
+ent-RMCSentryMini = мини-турель UN 512-M
+ent-RMCSentryMiniFire = мини-турель UN 45-FM
+ent-RMCSentryMiniSPP = лёгкая турель SPP SDS-R8
+ent-RMCSentryMiniWeYa = мини-турель We-Ya 512-M
+ent-RMCSentryOmni = круговая турель UN 571-D
+ent-RMCSentryShotgun = турель-дробовик UN 12-G
+ent-RMCSentrySniper = снайперская турель UN 725-D
+ent-RMCSentrySniperFire = плазменная турель UN 60-FP
+ent-RMCTurretGaussDumb = повреждённая гаусс-турель UN-577
+ent-RMCTurretGaussModifiedCLF = модифицированная гаусс-турель UN-577

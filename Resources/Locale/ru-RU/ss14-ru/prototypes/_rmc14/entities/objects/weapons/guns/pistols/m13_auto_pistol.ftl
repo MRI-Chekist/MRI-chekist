@@ -1,0 +1,10 @@
+ent-RMCCartridgeAutoPistol = патрон (10x20mm-APC)
+ent-RMCCartridgeAutoPistolAP = бронебойный патрон (10x20mm-APC)
+ent-RMCMagazinePistolM13 = магазин M13 HV (10x20mm-APC)
+ent-RMCMagazinePistolM13AP = магазин M13 AP (10x20mm-APC)
+ent-RMCMagazinePistolM13Drum = барабанный магазин M13 HV (10x20mm-APC)
+ent-RMCMagazinePistolM13DrumAP = барабанный магазин M13 AP (10x20mm-APC)
+ent-RMCMagazinePistolM13Ext = увеличенный магазин M13 HV (10x20mm-APC)
+ent-RMCMagazinePistolM13ExtAP = увеличенный магазин M13 AP (10x20mm-APC)
+ent-RMCWeaponPistolM13 = автоматический пистолет M13
+ent-RMCWeaponPistolM13Empty = автоматический пистолет M13

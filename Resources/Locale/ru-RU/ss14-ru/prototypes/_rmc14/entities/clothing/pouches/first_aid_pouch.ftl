@@ -1,0 +1,12 @@
+ent-RMCPouchFirstAid = подсумок первой помощи
+ent-RMCPouchFirstAidERT = подсумок первой помощи
+ent-RMCPouchFirstAidERTFill = подсумок первой помощи
+ent-RMCPouchFirstAidInjectors = подсумок первой помощи
+ent-RMCPouchFirstAidPMC = подсумок первой помощи Вестон-Ямада
+ent-RMCPouchFirstAidPMCFill = подсумок первой помощи Вестон-Ямада
+ent-RMCPouchFirstAidPills = подсумок первой помощи
+ent-RMCPouchFirstAidRCM = подсумок первой помощи RCM
+ent-RMCPouchFirstAidRCMFirstAidSplintsGauzeOintment = подсумок первой помощи RCM
+ent-RMCPouchFirstAidSPPArmyFill = подсумок первой помощи
+ent-RMCPouchFirstAidSplintsGauzeOintment = подсумок первой помощи
+ent-RMCPouchFirstAidWEYA = подсумок первой помощи

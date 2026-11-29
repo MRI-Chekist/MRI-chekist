@@ -1,0 +1,14 @@
+ent-CMHeadBandAlpha = повязка на голову «Альфы»
+ent-CMHeadBandBravo = повязка на голову «Браво»
+ent-CMHeadBandBrown = коричневая повязка на голову
+ent-CMHeadBandCharlie = повязка на голову «Чарли»
+ent-CMHeadBandDelta = повязка на голову «Дельты»
+ent-CMHeadBandEcho = повязка на голову «Эхо»
+ent-CMHeadBandFoxtrot = повязка на голову «Фокстрота»
+ent-CMHeadBandGray = серая повязка на голову
+ent-CMHeadBandGreen = зелёная повязка на голову
+ent-CMHeadBandIntel = повязка на голову разведки
+ent-CMHeadBandRebel = повязка повстанца
+ent-CMHeadBandRed = красная повязка на голову
+ent-CMHeadBandTan = бежевая повязка на голову
+ent-RMCHeadBandSquad = повязка на голову отряда КМП ООН

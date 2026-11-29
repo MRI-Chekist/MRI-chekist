@@ -1,0 +1,9 @@
+ent-RMCMarshalCMBUniform = форма колониального маршала
+ent-RMCMarshalCMBUniformSpearhead = форма колониального маршала
+ent-RMCMarshalCMBUniformSpearheadCustom = форма колониального маршала
+ent-RMCSwatCMBUniform = форма группы подавления беспорядков маршалов
+ent-RMCSwatCMBUniformB92FS = форма группы подавления беспорядков маршалов
+ent-RMCSwatCMBUniformM1984 = форма группы подавления беспорядков маршалов
+ent-RMCSwatCMBUniformMK45 = форма группы подавления беспорядков маршалов
+ent-RMCSwatCMBUniformSpearhead = форма группы подавления беспорядков маршалов
+ent-RMCSwatLeaderCMBUniform = форма маршала группы подавления беспорядков

@@ -1,0 +1,9 @@
+ent-RMCBulletPistolT73 = пуля (7.62x25mm)
+ent-RMCBulletPistolT74Impact = пуля (7.62x25mm impact)
+ent-RMCCartridgePistolT73 = патрон (7.62x25mm)
+ent-RMCCartridgePistolT74Impact = патрон (7.62x25mm impact)
+ent-RMCMagazinePistolT73 = магазин Type 73 (7.62x25mm)
+ent-RMCMagazinePistolT74Impact = ударный магазин Type 74 (7.62x25mm)
+ent-RMCWeaponPistolT73 = пистолет Type 73
+ent-RMCWeaponPistolT73Empty = пистолет Type 73
+ent-RMCWeaponPistolT74 = пистолет Type 74

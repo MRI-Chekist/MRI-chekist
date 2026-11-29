@@ -1,0 +1,1 @@
+ent-RMCWeaponBoilgun = молодой кипятомёт

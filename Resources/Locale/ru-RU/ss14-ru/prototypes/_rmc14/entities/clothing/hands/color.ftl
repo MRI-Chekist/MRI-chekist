@@ -1,0 +1,11 @@
+ent-CMHandsBlackInsulated = чёрные изолирующие перчатки
+ent-CMHandsBrown = коричневые перчатки
+ent-CMHandsInsulated = изолирующие перчатки
+ent-CMHandsInsulatedPilot = лётные перчатки
+ent-CMHandsLightBrown = светло-коричневые перчатки
+ent-CMHandsWhite = белые перчатки
+ent-CMHandsWhiteDress = парадные перчатки
+ent-RMCHandsBlack = чёрные перчатки
+ent-RMCHandsCombat = боевые перчатки
+ent-RMCHandsLeatherBlack = чёрные кожаные перчатки
+ent-RMCHandsPurple = фиолетовые перчатки

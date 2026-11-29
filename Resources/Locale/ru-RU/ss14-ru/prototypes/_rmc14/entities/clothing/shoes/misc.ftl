@@ -1,0 +1,13 @@
+ent-RMCShoesFancyLeather = модные кожаные туфли
+ent-RMCShoesGaloshes = галоши
+ent-RMCShoesJackboots = сапоги
+ent-RMCShoesJackbootsFilled = сапоги
+ent-RMCShoesLaceup = туфли на шнурках
+ent-RMCShoesLaceupBrown = туфли на шнурках
+ent-RMCShoesLaceupDress = парадные туфли
+ent-RMCShoesPrisoner = обувь заключённого
+ent-RMCShoesSandals = сандалии
+ent-RMCShoesSlippers = тапочки-зайчики
+ent-RMCShoesSlippersWorn = поношенные тапочки-зайчики
+ent-RMCShoesSnow = зимние ботинки
+ent-RMCShoesWeYaStompers = «Топтуны Вестон-Ямада»

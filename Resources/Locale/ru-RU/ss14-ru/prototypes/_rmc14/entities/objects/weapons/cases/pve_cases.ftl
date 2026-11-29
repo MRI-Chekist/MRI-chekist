@@ -1,0 +1,16 @@
+ent-RMCPVECaseFlamerFuel = кейс топливной канистры M34
+ent-RMCPVECaseFlamerFuelLPO80 = кейс топливной канистры LPO80
+ent-RMCPVECaseL104Fuel = кейс топливного бака огнемёта L104
+ent-RMCPVECaseL91SWS = кейс L91 SWS
+ent-RMCPVECaseL91SWSIFF = кейс L91 SWS
+ent-RMCPVECaseM42A2 = кейс дробовика M42A2
+ent-RMCPVECaseM5SPR = кейс боевой винтовки M5SPR
+ent-RMCPVECaseM5SPR2 = кейс боевой винтовки M5SPR2
+ent-RMCPVECaseMotionDetector = кейс датчиков движения
+ent-RMCPVECaseSentry = кейс турели UN 571-C
+ent-RMCPVECaseSentryPMC = кейс мини-турели We-Ya 512-M
+ent-RMCPVECaseSentrySPP = кейс турели SPP SDS-R8
+ent-RMCPVECaseSyracuseShotgun = кейс дробовика «Сиракьюз»
+ent-RMCPVECaseType23 = кейс дробовика Type 23
+ent-RMCPVECaseType64 = кейс ПП Type 64
+ent-RMCPVECaseType88 = кейс марксманской винтовки Type 88

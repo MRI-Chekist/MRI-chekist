@@ -1,0 +1,10 @@
+ent-RMCBulletRevolver357 = пуля (.357)
+ent-RMCBulletRevolver357Hollowpoint = пуля (.357) экспансивная
+ent-RMCCartridgeRevolver357 = патрон (.357)
+ent-RMCCartridgeRevolver357Hollowpoint = патрон (.357) экспансивный
+ent-RMCSpeedLoader357 = скорозарядник (.357)
+ent-RMCSpeedLoader357Hollowpoint = скорозарядник с экспансивными пулями (.357)
+ent-RMCWeaponRevolverSpearhead = автоматический револьвер Spearhead маршалов
+ent-RMCWeaponRevolverSpearheadCustom = именной автоматический револьвер Spearhead
+ent-RMCWeaponRevolverSpearheadEmpty = автоматический револьвер Spearhead маршалов
+ent-RMCWeaponRevolverSpearheadTactitcal = автоматический револьвер Spearhead маршалов

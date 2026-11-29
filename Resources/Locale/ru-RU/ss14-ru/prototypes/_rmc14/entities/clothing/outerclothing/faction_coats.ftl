@@ -1,0 +1,17 @@
+ent-RMCCoatBureauDeputy = куртка помощника маршала
+ent-RMCCoatBureauDeputyFilledERT = куртка колониального маршала
+ent-RMCCoatBureauMarshal = куртка колониального маршала
+ent-RMCCoatBureauMarshalFilledERT = куртка колониального маршала
+ent-RMCCoatBureauTrenchCoatBeige = бежевый тренч
+ent-RMCCoatBureauTrenchCoatBrown = коричневый тренч
+ent-RMCCoatBureauTrenchCoatGrey = серый тренч
+ent-RMCCoatExpensiveFur = дорогой тренч на меху
+ent-RMCCoatExpensiveFurAlt = дорогой тренч на меху
+ent-RMCCoatJacketGeneral = генеральская куртка
+ent-RMCCoatJacketGeneralFilled = генеральская куртка
+ent-RMCCoatPCG = форменная куртка PCG
+ent-RMCCoatTSEPA = полицейская куртка TSEPA
+ent-RMCCoatTSEPAFormal = парадная полицейская куртка TSEPA
+ent-RMCCoatTSEPAHighVis = сигнальная куртка TSEPA
+ent-RMCCoatTSEPAHighVisVest = сигнальный жилет TSEPA
+ent-RMCCoatWeYaPilot = парадная куртка пилота Вестон-Ямада

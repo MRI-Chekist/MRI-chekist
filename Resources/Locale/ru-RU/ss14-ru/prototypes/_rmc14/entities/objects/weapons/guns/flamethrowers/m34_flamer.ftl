@@ -1,0 +1,11 @@
+ent-RMCCaseFlamer = кейс огнемёта M34
+ent-RMCTankFlamer = бак огнемёта M34
+ent-RMCTankFlamerBGel = бак огнемёта M34 (B-гель)
+ent-RMCTankFlamerCustom = особый бак огнемёта M34
+ent-RMCTankFlamerEmpty = бак огнемёта M34
+ent-RMCTankFlamerUpgraded = улучшенный бак огнемёта M34
+ent-RMCWeaponFlamer = огнемёт M34
+ent-RMCWeaponFlamerExtinguisher = огнемёт M34
+ent-RMCWeaponFlamerPVE = огнемёт M34
+ent-RMCWeaponFlamerUnloaded = огнемёт M34
+ent-VehicleFlamerTankLZRN = огнемётный бак LZR-N

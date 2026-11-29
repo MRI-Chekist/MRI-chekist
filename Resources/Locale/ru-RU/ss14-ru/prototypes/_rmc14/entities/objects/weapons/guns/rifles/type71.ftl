@@ -1,0 +1,12 @@
+ent-RMCCartridgeRifle545x39mm = патрон (5.45x39mm)
+ent-RMCCartridgeRifle545x39mmAP = патрон (5.45x39mm)
+ent-RMCCartridgeRifle545x39mmHEAP = патрон (5.45x39mm)
+ent-RMCCartridgeRifle545x39mmRubber = патрон (5.45x39mm)
+ent-RMCMagazineRifleType71 = магазин Type 71 (5.45x39mm)
+ent-RMCMagazineRifleType71AP = магазин Type 71 AP (5.45x39mm)
+ent-RMCMagazineRifleType71HEAP = магазин Type 71 HEAP (5.45x39mm)
+ent-RMCMagazineRifleType71HEAPEmpty = магазин Type 71 HEAP (5.45x39mm)
+ent-RMCMagazineRifleType71Rubber = магазин Type 71 с резиновыми пулями (5.45x39mm)
+ent-RMCWeaponRifleType71 = штурмовая винтовка Type 71
+ent-RMCWeaponRifleType71Flamer = штурмовая винтовка Type 71-F
+ent-RMCWeaponRifleType71PVE = штурмовая винтовка Type 71

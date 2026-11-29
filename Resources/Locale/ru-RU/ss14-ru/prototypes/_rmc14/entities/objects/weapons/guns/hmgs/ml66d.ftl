@@ -1,0 +1,9 @@
+ent-RMCBulletHMG10x28mm = пуля (10x28mm)
+ent-RMCCartridgeHMG10x28mm = патрон (10x28mm)
+ent-RMCCartridgeHMG10x28mmOffset = патрон (10x28mm)
+ent-RMCMagazineML66D = барабанный магазин ML66D (10x28mm)
+ent-RMCMagazineML66DEmpty = барабанный магазин ML66D (10x28mm)
+ent-RMCMagazineML66DLarge = большой барабанный магазин ML66D (10x28mm)
+ent-RMCSmartGunMounted = тяжёлый пулемёт ML66D
+ent-RMCSmartGunMountedLoaded = тяжёлый пулемёт ML66D
+ent-RMCSmartGunMountedStatic = тяжёлый пулемёт ML66D

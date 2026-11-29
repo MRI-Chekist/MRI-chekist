@@ -1,0 +1,11 @@
+ent-CMJumpsuitMP = комбинезон военной полиции
+ent-CMJumpsuitWO = форма начальника ВП
+ent-CMJumpsuitWarden = форма военного надзирателя
+ent-CMJumpsuitWardenBlue = синяя форма надзирателя
+ent-CMJumpsuitWardenCorporate = корпоративная форма надзирателя
+ent-CMJumpsuitWardenNavy = тёмно-синяя форма надзирателя
+ent-CMJumpsuitWardenRed = красная форма надзирателя
+ent-CMJumpsuitWardenTan = бежевая форма надзирателя
+ent-RMCJumpsuitMPCorporate = комбинезон офицера корпоративной охраны
+ent-RMCScrubsPrisonMaxsec = роба заключённого строгого режима
+ent-RMCScrubsPrisonMedsec = роба заключённого среднего режима

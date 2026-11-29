@@ -1,0 +1,10 @@
+ent-RMCBulletSniper77x56mmR = пуля (7.7x56mmR)
+ent-RMCBulletSniper77x56mmRSH = пуля HESH (7.7x56mmR)
+ent-RMCCartridgeSniper77x56mmR = патрон (7.7x56mmR)
+ent-RMCCartridgeSniper77x56mmRSH = патрон HESH (7.7x56mmR)
+ent-RMCL112SniperRifle = марксманская винтовка L112A2
+ent-RMCL112SniperRifleSH = марксманская винтовка L112A2
+ent-RMCL112SniperRifleSuppressed = марксманская винтовка L112A1
+ent-RMCL112SniperRifleSuppressedSH = марксманская винтовка L112A1
+ent-RMCMagazineSniperL112 = магазин L112 (7.7x56mmR)
+ent-RMCMagazineSniperL112SH = магазин L112 с пулями HESH (7.7x56mmR)

@@ -1,0 +1,11 @@
+ent-VehicleBulletAPCFrontCannon10x50mm = пуля (10x50mm)
+ent-VehicleBulletAPCFrontalCannon10x50mm = пуля (10x50mm)
+ent-VehicleBulletBoyarsDualCannon10x50mm = пуля (10x50mm)
+ent-VehicleBulletRERotaryCannon10x50mm = пуля (10x50mm)
+ent-VehicleBulletSentry10x50mm = пуля (10x50mm)
+ent-VehicleCartridgeAPCFrontalCannon10x50mm = патрон (10x50mm)
+ent-VehicleCartridgeBoyarsDualCannon10x50mm = патрон (10x50mm)
+ent-VehicleCartridgeRERotaryCannon10x50mm = патрон (10x50mm)
+ent-VehicleCartridgeSentry10x50mm = патрон (10x50mm)
+ent-VehicleProjectileRocket84mmAntiArmor = осколочно-фугасная ракета 84mm
+ent-VehicleRocket84mmAntiArmor = противотанковая ракета 84mm

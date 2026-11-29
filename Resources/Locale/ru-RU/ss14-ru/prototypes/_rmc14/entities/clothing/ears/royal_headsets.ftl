@@ -1,0 +1,9 @@
+ent-RMCEncryptionKeyRoyalMarine = ключ шифрования королевской морской пехоты
+ent-RMCEncryptionKeyRoyalMarineCommand = командный ключ шифрования королевской морской пехоты
+ent-RMCEncryptionKeyRoyalMarineCommandPVE = командный ключ шифрования королевской морской пехоты
+ent-RMCEncryptionKeyRoyalMarinePVE = ключ шифрования королевской морской пехоты
+ent-RMCHeadsetRoyalMarine = гарнитура королевской морской пехоты
+ent-RMCHeadsetRoyalMarineLeader = гарнитура командира королевской морской пехоты
+ent-RMCHeadsetRoyalMarineLeaderPVE = гарнитура командира королевской морской пехоты
+ent-RMCHeadsetRoyalMarineOfficer = гарнитура офицера королевской морской пехоты
+ent-RMCHeadsetRoyalMarinePVE = гарнитура королевского морпеха

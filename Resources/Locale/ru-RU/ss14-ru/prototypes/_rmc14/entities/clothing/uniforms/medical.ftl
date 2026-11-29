@@ -1,0 +1,16 @@
+ent-CMJumpsuitCMO = комбинезон главного врача
+ent-CMJumpsuitRD = форма директора исследований
+ent-CMJumpsuitResearch = одежда исследователя
+ent-CMScrubsBlue = медицинский костюм врача
+ent-CMScrubsGreen = медицинский костюм хирурга
+ent-CMScrubsOrange = медицинский костюм брига
+ent-CMScrubsPurple = фиолетовый медицинский костюм
+ent-RMCScrubsBlack = медицинский костюм морга
+ent-RMCScrubsBrown = коричневый медицинский костюм
+ent-RMCScrubsCMO = медицинский костюм главного врача
+ent-RMCScrubsGrey = серый медицинский костюм
+ent-RMCScrubsLightBlue = медицинский костюм медсестры
+ent-RMCScrubsLightBlueArmband = медицинский костюм медсестры
+ent-RMCScrubsOlive = оливковый медицинский костюм
+ent-RMCScrubsPharm = медицинский костюм фармацевта
+ent-RMCScrubsWhite = белый медицинский костюм

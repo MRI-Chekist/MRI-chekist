@@ -1,0 +1,13 @@
+ent-RMCJumpsuitMarinePara = боевая форма парапехоты
+ent-RMCJumpsuitMarineParaL88 = боевая форма парапехоты
+ent-RMCJumpsuitMarineParaPDW90 = боевая форма парапехоты
+ent-RMCJumpsuitMarineParaService = служебная форма парапехоты
+ent-RMCJumpsuitMarineRoyal = форма Королевской морской пехоты
+ent-RMCJumpsuitMarineRoyalDropPouch = форма Королевской морской пехоты
+ent-RMCJumpsuitMarineRoyalL189 = форма Королевской морской пехоты
+ent-RMCJumpsuitMarineRoyalMedic = форма Королевской морской пехоты
+ent-RMCJumpsuitMarineRoyalPVE = форма Королевской морской пехоты
+ent-RMCJumpsuitMarineRoyalService = служебная форма Королевской морской пехоты
+ent-RMCJumpsuitMarineRoyalServicePVE = служебная форма Королевской морской пехоты
+ent-RMCJumpsuitMarineRoyalTeamlead = форма командира группы Королевской морской пехоты
+ent-RMCJumpsuitTSEPA = форма TSEPA

@@ -1,0 +1,9 @@
+ent-RMCArmorFirefighter = пожарный костюм PT-LT
+ent-RMCArmorSPPFirefighter = пожарный плащ T-20
+ent-RMCSuitBioGeneral = биозащитный костюм
+ent-RMCSuitBioMedical = биозащитный костюм
+ent-RMCSuitBioScientist = биозащитный костюм
+ent-RMCSuitBioSecurity = биозащитный костюм
+ent-RMCSuitBioVirology = биозащитный костюм
+ent-RMCSuitBioWeYa = биозащитный костюм WeYa-TSS MK I
+ent-RMCSuitFirefighter = пожарный костюм

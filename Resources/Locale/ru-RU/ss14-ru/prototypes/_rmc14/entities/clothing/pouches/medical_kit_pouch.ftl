@@ -1,0 +1,9 @@
+ent-RMCPouchMedkit = подсумок для аптечки
+ent-RMCPouchMedkitFill = подсумок для аптечки
+ent-RMCPouchMedkitFillAdvanced = подсумок для аптечки
+ent-RMCPouchMedkitFillRoyal = подсумок для аптечки
+ent-RMCPouchMedkitFillRoyalMedic = подсумок для аптечки
+ent-RMCPouchMedkitFillSPP = подсумок для аптечки
+ent-RMCPouchMedkitPMC = подсумок для аптечки
+ent-RMCPouchMedkitPMCFilled = подсумок для аптечки
+ent-RMCPouchMedkitPMCFullAdvanced = подсумок для аптечки

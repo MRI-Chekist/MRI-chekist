@@ -1,0 +1,15 @@
+ent-RMCArmorCapProvost = фуражка военного прокурора
+ent-RMCHeadBeretAgent = берет спецагента
+ent-RMCHeadBeretAgentIvan = чёрный берет
+ent-RMCHeadBeretFreelancer = бронированный берет фрилансера
+ent-RMCHeadBeretGeneral = бронированный генеральский берет
+ent-RMCHeadBeretProvost = берет прокуратуры КМП ООН
+ent-RMCHeadBeretProvostGold = берет прокуратуры КМП ООН
+ent-RMCHeadBeretQuartermaster = берет офицера логистики КМП ООН
+ent-RMCHeadCapBureau = фуражка бюро
+ent-RMCHeadCapFreelancer = бронированная кепка фрилансера
+ent-RMCHeadCapGeneral = бронированная генеральская фуражка
+ent-RMCHeadCapQuartermaster = кепка офицера логистики КМП ООН
+ent-RMCHeadMilitiaBucket = панама ополченца
+ent-RMCHeadMilitiaHood = бронированный капюшон ополченца
+ent-RMCHeadUNMCHeadset = гарнитура КМП ООН

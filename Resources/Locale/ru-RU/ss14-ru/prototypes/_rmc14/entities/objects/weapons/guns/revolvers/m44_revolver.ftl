@@ -1,0 +1,10 @@
+ent-CMBulletRevolver44 = пуля (.44)
+ent-RMCBulletRevolver44Marksman = пуля (.44 марксман.)
+ent-RMCCartridgeRevolver44 = патрон (.44)
+ent-RMCCartridgeRevolver44Marksman = патрон (.44)
+ent-RMCSpeedLoader44Marksman = марксманский скорозарядник M44 (.44)
+ent-RMCSpeedLoaderM44 = скорозарядник M44 (.44)
+ent-RMCWeaponRevolverM44 = боевой револьвер M44
+ent-RMCWeaponRevolverM44Custom = именной боевой револьвер M44
+ent-RMCWeaponRevolverM44Empty = боевой револьвер M44
+ent-RMCWeaponRevolverM44Marksman = боевой револьвер M44

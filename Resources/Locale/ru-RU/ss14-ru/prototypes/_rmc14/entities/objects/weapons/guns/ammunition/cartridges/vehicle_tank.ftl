@@ -1,0 +1,13 @@
+ent-RMCProjectileAceAutocannonFlak = зенитный снаряд ACE
+ent-VehicleBulletLTAAAP = пуля (10x20mm-APC)
+ent-VehicleCartridgeAceAutocannon = патрон (ACE автопушка)
+ent-VehicleCartridgeDragonFlame = патрон (DRGN огонь)
+ent-VehicleCartridgeLTAAAP = патрон (10x20mm-APC)
+ent-VehicleCartridgeLTBCannon = патрон (LTB орудие)
+ent-VehicleCartridgeTankFlamer = патрон (танковый огнемёт)
+ent-VehicleDragonFlameImpact = удар пламени DRGN
+ent-VehicleLTBCannonImpact = удар снаряда орудия LTB
+ent-VehicleProjectileDragonFlame = струя пламени DRGN
+ent-VehicleProjectileDragonFlameShard = струя пламени DRGN
+ent-VehicleProjectileTankFlamer = струя танкового огнемёта
+ent-VehicleTankFlamerImpact = удар танкового огнемёта

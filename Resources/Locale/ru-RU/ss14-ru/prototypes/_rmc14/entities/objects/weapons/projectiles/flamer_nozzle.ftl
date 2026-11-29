@@ -1,0 +1,1 @@
+ent-RMCFlamerNozzleFireBall = огненный шар

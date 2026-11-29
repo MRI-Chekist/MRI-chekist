@@ -1,0 +1,14 @@
+ent-RMCArmorBulletproof = пуленепробиваемый жилет
+ent-RMCArmorBulletproofBadge = пуленепробиваемый жилет
+ent-RMCArmorSecurity = бронежилет охраны
+ent-RMCArmorVest = бронежилет
+ent-RMCArmorVestCivilian = бронированный жилет
+ent-RMCArmorVestCommandingOfficer = бронежилет командира корабля M3-XL
+ent-RMCArmorVestFlak = бронежилет M70
+ent-RMCArmorVestIntel = бронежилет разведки M3-XL
+ent-RMCArmorVestMP = бронежилет ВП M3-XL
+ent-RMCArmorVestOfficer = офицерский бронежилет M3-XL
+ent-RMCArmorVestSeniorOfficer = бронежилет старшего офицера M3-XL
+ent-RMCArmorVestSquad = бронежилет морпеха M3-XL
+ent-RMCArmorVestSquadLeader = бронежилет командира отряда M3-XL
+ent-RMCArmorVestWeYa = бронежилет охраны Вестон-Ямада

@@ -1,0 +1,1 @@
+ent-CMProjectileShrapnel = осколки

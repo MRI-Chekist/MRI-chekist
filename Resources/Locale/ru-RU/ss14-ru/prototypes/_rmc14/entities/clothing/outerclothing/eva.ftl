@@ -1,0 +1,9 @@
+ent-RMCHelmetCivilianCompressionSuit = гражданский компрессионный шлем
+ent-RMCHelmetEVACivilian = белый герметичный шлем
+ent-RMCHelmetEVASPP = герметичный шлем СПН Type 2
+ent-RMCHelmetEVAUNMC = герметичный шлем КМП ООН MK.35
+ent-RMCSuitCivilianCompressionSuit = гражданский компрессионный костюм
+ent-RMCSuitEVACivilian = белый герметичный костюм
+ent-RMCSuitEVASPP = герметичный костюм СПН Type 2
+ent-RMCSuitEVAUNMC = герметичный костюм КМП ООН MK.35
+ent-RMCSuitEVAUNMCSGO = герметичный костюм КМП ООН MK.35 под ML66A

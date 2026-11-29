@@ -1,0 +1,11 @@
+ent-RMCArmorB12PVE = броня морпеха B12
+ent-RMCArmorM3PVE = броня морпеха M3
+ent-RMCArmorM3PVERidged = броня морпеха M3
+ent-RMCArmorM3PVESGO = боевая обвязка ML66A
+ent-RMCArmorM3PVESmooth = броня морпеха M3
+ent-RMCPVEArmorCaseB12 = комплект брони морпеха B12
+ent-RMCPVEArmorCaseBase = кейс базовой брони
+ent-RMCPVEArmorCaseM3 = стандартный комплект брони морпеха M3
+ent-RMCPVEArmorCaseM3Ridged = рифлёный комплект брони морпеха M3
+ent-RMCPVEArmorCaseM3SGO = комплект боевой обвязки ML66A
+ent-RMCPVEArmorCaseM3Smooth = гладкий комплект брони морпеха M3

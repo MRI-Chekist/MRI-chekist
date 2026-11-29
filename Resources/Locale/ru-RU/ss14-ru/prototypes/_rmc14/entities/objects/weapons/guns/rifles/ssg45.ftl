@@ -1,0 +1,10 @@
+ent-RMCMagazineRifleSSG45 = магазин SSG45 (10x24mm)
+ent-RMCMagazineRifleSSG45AP = бронебойный магазин SSG45 (10x24mm)
+ent-RMCMagazineRifleSSG45Extended = увеличенный магазин SSG45 (10x24mm)
+ent-RMCMagazineRifleSSG45HEAP = магазин SSG45 HEAP (10x24mm)
+ent-RMCMagazineRifleSSG45HEAPEmpty = магазин SSG45 HEAP (10x24mm)
+ent-RMCMagazineRifleSSG45Incend = зажигательный магазин SSG45 (10x24mm)
+ent-RMCWeaponRifleSSG45 = штурмовая винтовка SSG-45
+ent-RMCWeaponRifleSSG45NoLock = штурмовая винтовка SSG-45
+ent-RMCWeaponRifleSSG45NoLockStripped = штурмовая винтовка SSG-45
+ent-RMCWeaponRifleSSG45Stripped = штурмовая винтовка SSG-45

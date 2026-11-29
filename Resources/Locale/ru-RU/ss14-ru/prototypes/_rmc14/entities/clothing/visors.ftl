@@ -1,0 +1,16 @@
+ent-RMCVisorMedical = простой медицинский визор
+ent-RMCVisorMedicalAdvanced = улучшенный медицинский визор
+ent-RMCVisorMedicalAdvancedIntegrated = улучшенный медицинский визор
+ent-RMCVisorMedicalIntegrated = простой медицинский визор
+ent-RMCVisorNightVision = прибор ночного видения
+ent-RMCVisorNightVisionAdvanced = улучшенный прибор ночного видения
+ent-RMCVisorPilotBlack = чёрный лётный визор MK30
+ent-RMCVisorPilotDarkblue = тёмно-синий лётный визор MK30
+ent-RMCVisorPilotLightblue = голубой лётный визор MK30
+ent-RMCVisorPilotPurple = фиолетовый лётный визор MK30
+ent-RMCVisorPilotRed = красный лётный визор MK30
+ent-RMCVisorPilotYellow = жёлтый лётный визор MK30
+ent-RMCVisorSquad = визор отряда
+ent-RMCVisorSquadIntegrated = визор отряда
+ent-RMCVisorWelding = сварочный визор
+ent-RMCVisorWeldingIntegrated = сварочный визор

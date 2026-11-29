@@ -1,0 +1,10 @@
+ent-CMBulletSniper10x28mm = пуля (10x28mm)
+ent-CMBulletSniper10x28mmFlak = пуля (10x28mm)
+ent-CMBulletSniper10x28mmIncendiary = пуля (10x28mm)
+ent-CMCartridgeSniper10x28mmFlak = патрон (10x28mm) (Flak)
+ent-CMCartridgeSniper10x28mmIncendiary = патрон (10x28mm) (incendiary)
+ent-CMM96SSniperRifle = винтовка с прицелом M96S
+ent-CMMagazineSniperM96S = марксманский магазин M96S (10x28mm)
+ent-CMMagazineSniperM96SEmpty = марксманский магазин M96S (10x28mm)
+ent-CMMagazineSniperM96SFlak = зенитный магазин M96S (10x28mm)
+ent-CMMagazineSniperM96SIncendiary = зажигательный магазин M96S (10x28mm)

@@ -1,0 +1,12 @@
+ent-RMCCartridgeRifleL83AHEAP = патрон HEAP (5.56x45)
+ent-RMCCartridgeRifleL83AIncendiary = зажигательный патрон (5.56x45)
+ent-RMCMagazineRifleL83A3 = магазин L83A3 (5.56x45mm)
+ent-RMCMagazineRifleL83A3AP = магазин L83A3 AP (5.56x45mm)
+ent-RMCMagazineRifleL83A3Extended = увеличенный магазин L83A3 (5.56x45mm)
+ent-RMCMagazineRifleL83A3HEAP = магазин L83A3 HEAP (5.56x45mm)
+ent-RMCMagazineRifleL83A3Incendiary = зажигательный магазин L83A3 (5.56x45mm)
+ent-RMCWeaponRifleL83A3 = винтовка L83A3
+ent-RMCWeaponRifleL83A3FStripped = винтовка L83A3F
+ent-RMCWeaponRifleL83A3Stripped = винтовка L83A3
+ent-WeaponRifleL83A3F = винтовка L83A3F
+ent-WeaponRifleL83A3M = винтовка L83A3M

@@ -1,0 +1,9 @@
+ent-RMCBaseProjectileRocket84mm = осколочно-фугасная ракета 84mm
+ent-RMCProjectileRocket84mm = осколочно-фугасная ракета 84mm
+ent-RMCProjectileRocket84mmAntiArmor = противотанковая ракета 84mm
+ent-RMCProjectileRocket84mmWhitePhosphorus = ракета 84mm с белым фосфором
+ent-RMCRocket84mm = осколочно-фугасная ракета 84mm
+ent-RMCRocket84mmAntiArmor = противотанковая ракета 84mm
+ent-RMCRocket84mmWhitePhosphorus = ракета 84mm с белым фосфором
+ent-RMCSmokeWhitePhosphorus = дым
+ent-RMCWeaponLauncherM5ATL = M5-ATL

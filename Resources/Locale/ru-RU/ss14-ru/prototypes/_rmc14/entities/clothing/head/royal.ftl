@@ -1,0 +1,15 @@
+ent-RMCHeadBoonieRoyal = панама королевской морской пехоты
+ent-RMCHeadCapPeakedPara = служебная фуражка офицера парапехоты
+ent-RMCHeadCapRoyal = кепка королевской морской пехоты
+ent-RMCHeadParaBeret = берет парапехоты
+ent-RMCHeadParaBeretLead = берет командира группы парапехоты
+ent-RMCHeadRoyalBeanie = шапка королевской морской пехоты
+ent-RMCHeadRoyalBeret = берет королевской морской пехоты
+ent-RMCHeadRoyalBeretLead = берет командира королевской морской пехоты
+ent-RMCHeadRoyalCapPeaked = служебная фуражка королевской морской пехоты
+ent-RMCHeadRoyalFlightHelmet = лётный шлем PH-4 «Спитфайр»
+ent-RMCHeadRoyalHeadset = связная гарнитура королевской морской пехоты
+ent-RMCHeadRoyalHelmet = королевский баллистический шлем L5A2
+ent-RMCHeadRoyalHelmetBallistic = королевский баллистический шлем L5A3
+ent-RMCHeadRoyalL1HelmetBallistic = королевский баллистический шлем L5A1
+ent-RMCHeadRoyalTurban = тюрбан королевской морской пехоты
