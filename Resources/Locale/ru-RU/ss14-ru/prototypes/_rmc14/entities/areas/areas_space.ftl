@@ -1,0 +1,16 @@
+ent-RMCAreaAdmin = Комната администрации
+ent-RMCAreaAdminDroppod = Комната администрации
+ent-RMCAreaAdminDroppodHolding = Сбросы снабжения администрации: капсула
+ent-RMCAreaAdminDroppodLoading = Сбросы снабжения администрации: погрузка
+ent-RMCAreaCentcom = заброшенный ЦентКом
+ent-RMCAreaCentcomControl = заброшенный ЦентКом: управление
+ent-RMCAreaCentcomLiving = заброшенный ЦентКом: жилые помещения
+ent-RMCAreaEngine = область
+ent-RMCAreaSpace = Космос
+ent-RMCAreaSpaceHighalt = Большая высота
+ent-RMCAreaStart = начальная зона
+ent-RMCAreaTdome = заброшенный «Купол грома»
+ent-RMCAreaTdomeTdome1 = заброшенный «Купол грома» (команда 1)
+ent-RMCAreaTdomeTdome2 = заброшенный «Купол грома» (команда 2)
+ent-RMCAreaTdomeTdomeadmin = заброшенный «Купол грома» (администрация)
+ent-RMCAreaTdomeTdomeobserve = заброшенный «Купол грома» (наблюдатели)

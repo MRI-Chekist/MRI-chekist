@@ -1,4 +1,4 @@
-ent-DebugAPC = ЛКП
+ent-DebugAPC = БТР
 ent-DebugBatteryDischarger = battery discharger
     .suffix = DEBUG
 ent-DebugBatteryStorage = battery storage

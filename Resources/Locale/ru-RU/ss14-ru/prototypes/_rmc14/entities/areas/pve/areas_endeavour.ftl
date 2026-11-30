@@ -1,0 +1,14 @@
+ent-RMCAreaEndeavour = UNS «Индевор»
+ent-RMCAreaEndeavourAICore = Ядро ИИ ARES
+ent-RMCAreaEndeavourBrief = Зал брифингов
+ent-RMCAreaEndeavourCommandDeck = Командная палуба
+ent-RMCAreaEndeavourDormitory = Общежитие
+ent-RMCAreaEndeavourHangar = Ангар
+ent-RMCAreaEndeavourHypersleepStorage = Хранилище гиперсна
+ent-RMCAreaEndeavourMaintenance = Техпроход
+ent-RMCAreaEndeavourMedical = Лазарет
+ent-RMCAreaEndeavourMess = Столовая
+ent-RMCAreaEndeavourOOB = За границей
+ent-RMCAreaEndeavourPrep = Стойки снаряжения
+ent-RMCAreaEndeavourSupply = Отсек снабжения
+ent-RMCAreaEndeavourSyntheticStorage = Хранение синтетиков

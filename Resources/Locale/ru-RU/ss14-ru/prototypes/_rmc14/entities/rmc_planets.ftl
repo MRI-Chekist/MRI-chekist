@@ -1,8 +1,11 @@
 ent-RMCPlanetArcticValley = Арктическая долина
 ent-RMCPlanetChances = LV-522 «Участок Шанса»
+ent-RMCPlanetCorsat = CORSAT
 ent-RMCPlanetFiorina = «Научный филиал Фиорина»
+ent-RMCPlanetHybrisa = LV-759 Хибриса Проспера
 ent-RMCPlanetHybrisaRepaired = LV-759 Хибриса Проспера (восстановленная)
 ent-RMCPlanetJungleDelta = Джунгли «Дельта»
+ent-RMCPlanetKutjevo = Перерабатывающий завод «Кутьево»
 ent-RMCPlanetLV624 = LV-624 «Посадка Лазаря»
 ent-RMCPlanetShiva = «Снежок Шивы»
 ent-RMCPlanetSolaris = «Хребет Соларис»
