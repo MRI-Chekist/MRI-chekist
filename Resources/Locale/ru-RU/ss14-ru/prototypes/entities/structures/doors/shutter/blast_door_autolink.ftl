@@ -1,0 +1,14 @@
+ent-BlastDoorBridge = гермозатвор
+ent-BlastDoorBridgeOpen = гермозатвор
+ent-BlastDoorEngineering = гермозатвор
+ent-BlastDoorEngineeringOpen = гермозатвор
+ent-BlastDoorExterior1 = гермозатвор
+ent-BlastDoorExterior1Open = гермозатвор
+ent-BlastDoorExterior2 = гермозатвор
+ent-BlastDoorExterior2Open = гермозатвор
+ent-BlastDoorExterior3 = гермозатвор
+ent-BlastDoorExterior3Open = гермозатвор
+ent-BlastDoorScience = гермозатвор
+ent-BlastDoorScienceOpen = гермозатвор
+ent-BlastDoorWindows = гермозатвор
+ent-BlastDoorWindowsOpen = гермозатвор

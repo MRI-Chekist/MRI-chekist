@@ -1,3 +1,5 @@
+ent-BulletRifle556x45mmHEAP = базовая пуля
+ent-BulletRifle556x45mmIncendiary = базовая пуля
 ent-RMCCartridgeRifleL83AHEAP = патрон HEAP (5.56x45)
 ent-RMCCartridgeRifleL83AIncendiary = зажигательный патрон (5.56x45)
 ent-RMCMagazineRifleL83A3 = магазин L83A3 (5.56x45mm)

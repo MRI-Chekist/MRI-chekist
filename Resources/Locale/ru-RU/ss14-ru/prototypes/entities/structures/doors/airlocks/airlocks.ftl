@@ -47,6 +47,7 @@ ent-AirlockHydroponics = шлюз
 ent-AirlockHydroponicsGlass = стеклянный шлюз
     .desc = Он открывается, он закрывается и он может вас раздавить.
     .suffix = Гидропоника
+ent-AirlockMaint = технический доступ
 ent-AirlockMaintGlass = стеклянный шлюз
     .desc = Он открывается, он закрывается и он может вас раздавить.
     .suffix = Техобслуживание

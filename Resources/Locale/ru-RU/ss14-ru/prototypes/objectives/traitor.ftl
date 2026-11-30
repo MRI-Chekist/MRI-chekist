@@ -1,5 +1,6 @@
 ent-DieObjective = Умереть славной смертью.
     .desc = Умрите.
+ent-EscapeShuttleObjective = Доберитесь до ЦентКома живым и на свободе.
 ent-KillRandomHeadObjective = { "" }
     .desc = Нам нужно, чтобы этот глава исчез, и вы, вероятно, знаете, почему. Убедитесь, что глава не попадёт на Центком даже в мёртвом виде. Удачи, агент.
 ent-KillRandomPersonObjective = { "" }

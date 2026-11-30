@@ -1,0 +1,5 @@
+ent-RMCOuterClothingExternalWebbing = внешняя разгрузка
+ent-RMCOuterClothingExternalWebbingBlack = внешняя разгрузка
+ent-RMCOuterClothingExternalWebbingBrown = внешняя разгрузка
+ent-RMCOuterClothingExternalWebbingNV = внешняя разгрузка
+ent-RMCOuterClothingExternalWebbingSPPSurvivor = внешняя разгрузка

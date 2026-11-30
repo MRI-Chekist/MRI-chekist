@@ -1,3 +1,9 @@
+ent-CMAnestheticTank = баллон анестетика
+ent-RMCDoubleEmergencyOxygenTank = двойной аварийный баллон кислорода
+ent-RMCEmergencyOxygenTank = аварийный баллон кислорода
+ent-RMCExtendedEmergencyOxygenTank = аварийный баллон кислорода повышенной ёмкости
+ent-RMCGasTankOxygen = баллон кислорода
+ent-RMCGasTankPhoron = баллон форона
 ent-RMCReagentGasTankAmmonia = баллон аммиака
 ent-RMCReagentGasTankHydrogen = баллон водорода
 ent-RMCReagentGasTankMethane = баллон метана

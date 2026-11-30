@@ -2,3 +2,4 @@ ent-ActionAIViewLaws = Просмотреть законы
     .desc = Ознакомьтесь с законами, которым вы должны следовать.
 ent-ActionJumpToCore = Перейти к ядру
     .desc = Возвращает ваш обзор к ядру.
+ent-ActionSurvCameraLights = Подсветка камер

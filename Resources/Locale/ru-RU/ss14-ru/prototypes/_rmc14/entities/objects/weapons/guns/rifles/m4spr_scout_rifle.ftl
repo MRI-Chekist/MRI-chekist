@@ -1,3 +1,6 @@
+ent-BulletRifleM4SPRA19 = базовая пуля
+ent-BulletRifleM4SPRA19Impact = базовая пуля
+ent-BulletRifleM4SPRA19Incendiary = базовая пуля
 ent-RMCCartridgeRifleM4SPRA19 = патрон (A19 high-velocity)
 ent-RMCCartridgeRifleM4SPRA19Impact = патрон (A19 high-velocity high impact)
 ent-RMCCartridgeRifleM4SPRA19Incendiary = патрон (A19 high-velocity incendiary)

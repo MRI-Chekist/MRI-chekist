@@ -48,6 +48,7 @@ ent-ClothingHeadHelmetHardsuitPirateEVA = шлем ВКД космических
     .suffix = Пират
 ent-ClothingHeadHelmetHardsuitRd = экспериментальный шлем исследовательского скафандра
     .desc = Лёгкий шлем скафандра, не стесняющий движений головы.
+ent-ClothingHeadHelmetHardsuitSalvage = шлем скафандра утилизатора
 ent-ClothingHeadHelmetHardsuitSanta = шлем скафандра Санты
     .desc = Празднично выглядящий шлем скафандра обеспечивает весёлому дарителю подарков защиту в среде с низким давлением.
 ent-ClothingHeadHelmetHardsuitSecurity = шлем скафандра службы безопасности

@@ -1,2 +1,16 @@
 ent-BoxHug = коробка обнимашек
     .desc = Специальная коробка для чувствительных людей.
+ent-BoxHugNitrogen = коробка обнимашек
+ent-BoxMime = набор выживания
+ent-BoxMimeMoth = набор выживания
+ent-BoxMimeNitrogen = набор выживания
+ent-BoxSurvival = набор выживания
+ent-BoxSurvivalEngineering = набор выживания повышенной ёмкости
+ent-BoxSurvivalEngineeringNitrogen = набор выживания повышенной ёмкости
+ent-BoxSurvivalMedical = набор выживания
+ent-BoxSurvivalMedicalNitrogen = набор выживания
+ent-BoxSurvivalNitrogen = набор выживания
+ent-BoxSurvivalSecurity = набор выживания
+ent-BoxSurvivalSecurityNitrogen = набор выживания
+ent-BoxSurvivalSyndicate = набор выживания повышенной ёмкости
+ent-BoxSurvivalSyndicateNitrogen = набор выживания повышенной ёмкости

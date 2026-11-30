@@ -1,3 +1,4 @@
+ent-CMBullet9mmSMG = базовая пуля
 ent-CMCartridge9mmSMG = патрон (9mm ПП)
 ent-RMCCartridge9mmSMGAP = бронебойный патрон AP (9mm ПП)
 ent-RMCCartridge9mmSMGRubber = резиновый патрон (9mm ПП)

@@ -22,6 +22,7 @@ ent-MobSnail = улитка
 ent-MobSnailInstantDeath = улитка
     .desc = Отвратительна, только если вы не француз.
     .suffix = Кара
+ent-MobSnailMoth = Снот
 ent-MobSnailSpeed = улитка
     .desc = Отвратительна, только если вы не француз.
     .suffix = Скорость

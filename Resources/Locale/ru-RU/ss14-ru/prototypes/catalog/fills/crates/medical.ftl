@@ -1,5 +1,7 @@
 ent-CrateBodyBags = ящик мешков для тела
     .desc = Содержит 10 мешков тела.
+ent-CrateChemistrySupplies = ящик химического оборудования
+ent-CrateChemistryVials = ящик ампул
 ent-CrateEmergencyAdvancedKit = продвинутый аварийный набор
     .desc = Ящик, содержащий продвинутую аптечку первой помощи.
 ent-CrateEmergencyBruteKit = аварийный набор лечения механических травм

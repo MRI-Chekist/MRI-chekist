@@ -104,6 +104,7 @@ ent-FoodMeatSalamiSlice = ломтик салями
     .desc = Ломтик вяленой салями.
 ent-FoodMeatSlime = шар слизи
     .desc = Студенистая масса из слаймового желе.
+ent-FoodMeatSnail = сырое мясо улитки
 ent-FoodMeatSnailCooked = варёная улитка
     .desc = Лучше с солью.
 ent-FoodMeatSnake = сырое мясо змеи

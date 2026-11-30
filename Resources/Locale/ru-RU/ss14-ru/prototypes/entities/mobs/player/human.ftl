@@ -5,6 +5,7 @@ ent-MobHumanSyndicateAgent = агент Синдиката
     .suffix = Человек, Предатель
 ent-MobHumanSyndicateAgentBase = агент Синдиката
     .suffix = Человек, Базовый
+ent-MobHumanSyndicateAgentMedic = медик Синдиката
 ent-MobHumanSyndicateAgentNukeops = агент Синдиката
     .suffix = Человек, Ядерный оперативник
 ent-MobHumanSyndicateAgentSpy = шпион Синдиката

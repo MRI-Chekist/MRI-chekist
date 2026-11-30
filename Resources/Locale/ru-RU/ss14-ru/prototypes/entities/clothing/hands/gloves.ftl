@@ -4,6 +4,7 @@ ent-ClothingHandsGlovesBoxingGreen = зелёные боксёрские пер�
     .desc = Зелёные перчатки для соревновательного бокса.
 ent-ClothingHandsGlovesBoxingRed = красные боксёрские перчатки
     .desc = Красные перчатки для соревновательного бокса.
+ent-ClothingHandsGlovesBoxingRigged = синие боксёрские перчатки
 ent-ClothingHandsGlovesBoxingYellow = жёлтые боксёрские перчатки
     .desc = Жёлтые перчатки для соревновательного бокса.
 ent-ClothingHandsGlovesCaptain = капитанские перчатки

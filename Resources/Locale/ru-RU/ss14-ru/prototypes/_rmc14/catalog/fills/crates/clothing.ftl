@@ -1,0 +1,11 @@
+ent-RMCCrateClothingDropPouch = ящик сбросных подсумков (x4)
+ent-RMCCrateClothingDropPouchBlack = ящик чёрных сбросных подсумков (x4)
+ent-RMCCrateClothingLargePouches = ящик больших подсумков (2x пистолетный, для магазинов, универсальный)
+ent-RMCCrateClothingMedicalPouches = ящик медицинских подсумков (1x первая помощь, медицинский, шприцы, аптечка)
+ent-RMCCrateClothingOfficerOutfit = ящик офицерской одежды
+ent-RMCCrateClothingWebbing = ящик разгрузок (x4)
+ent-RMCCrateClothingWebbingBlack = ящик чёрных разгрузок (x4)
+ent-RMCCrateClothingWebbingHolster = ящик плечевых кобур (x4)
+ent-RMCCrateClothingWebbingHolsterBlack = ящик чёрных плечевых кобур (x4)
+ent-RMCCrateClothingWebbingKnife = ящик ножевых жилетов (x3)
+ent-RMCCrateClothingWebbingVest = ящик коричневых и чёрных разгрузок (по x2)

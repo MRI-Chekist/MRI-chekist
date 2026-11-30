@@ -1,2 +1,16 @@
+ent-DesignNodeConstructDoor = Строительный узел
+ent-DesignNodeConstructWall = Строительный узел
+ent-DesignNodeFlexibleDoor = Гибкий узел
+ent-DesignNodeFlexibleWall = Гибкий узел
+ent-DesignNodeMarkConstructDoor = Построить дверь
+ent-DesignNodeMarkConstructWall = Построить стену
+ent-DesignNodeMarkFlexibleDoor = Гибкая дверь
+ent-DesignNodeMarkFlexibleWall = Гибкая стена
+ent-DesignNodeMarkOptimizedDoor = Оптимальная дверь
+ent-DesignNodeMarkOptimizedWall = Оптимальная стена
+ent-DesignNodeOptimizedDoor = Оптимальный узел
+ent-DesignNodeOptimizedWall = Оптимальный узел
+ent-DesignNodeRemoteDelete = Удалить узел узора
+ent-DesignNodeRemoteThickenResin = Удалённое утолщение
 ent-RMCGuidebookEntityWeedboundResinDoor = смоляная дверь на слизи
 ent-RMCGuidebookEntityWeedboundResinWall = смоляная стена на слизи

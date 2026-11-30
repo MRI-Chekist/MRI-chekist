@@ -1,0 +1,1 @@
+ent-RMCAreaAlmayerCommandAiroom = Ядро ИИ

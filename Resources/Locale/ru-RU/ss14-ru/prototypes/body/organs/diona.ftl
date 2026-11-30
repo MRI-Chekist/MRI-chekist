@@ -1,0 +1,10 @@
+ent-OrganDionaBrain = мозг
+ent-OrganDionaBrainNymph = мозг
+ent-OrganDionaEyes = глаза
+ent-OrganDionaLungs = лёгкие
+ent-OrganDionaLungsNymph = лёгкие
+ent-OrganDionaNymphBrain = нимфа дионы
+ent-OrganDionaNymphLungs = нимфа дионы
+ent-OrganDionaNymphStomach = нимфа дионы
+ent-OrganDionaStomach = желудок
+ent-OrganDionaStomachNymph = желудок

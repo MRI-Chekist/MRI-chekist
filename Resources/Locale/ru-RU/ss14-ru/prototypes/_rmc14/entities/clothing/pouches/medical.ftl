@@ -1,3 +1,4 @@
+ent-RMCPouchAutoinjector = подсумок для автоинъекторов
 ent-RMCPouchChem = подсумок химика
 ent-RMCPouchChemFill = подсумок химика
 ent-RMCPouchFirstResponder = подсумок спасателя

@@ -1,0 +1,1 @@
+ent-WorldChunk = чанк мира

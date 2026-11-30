@@ -1,3 +1,5 @@
+ent-Bullet10x20mmRubber = базовая пуля
+ent-BulletRifle10x24mmRubber = базовая пуля
 ent-RMCBulletPistol9mmRubber = резиновая пуля (9mm)
 ent-RMCCartridge10x20mmRubber = резиновый патрон (10x20mm)
 ent-RMCCartridgePistol9mmRubber = резиновый патрон (9mm)

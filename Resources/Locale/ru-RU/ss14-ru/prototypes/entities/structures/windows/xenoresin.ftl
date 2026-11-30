@@ -1,0 +1,1 @@
+ent-XenoResinWindow = смоляное окно

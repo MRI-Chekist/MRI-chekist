@@ -19,6 +19,7 @@ ent-SheetPlasma1 = плазма
 ent-SheetPlasma10 = плазма
     .desc = Лист материала, широко применяемого на станции в различных целях.
     .suffix = 10
+ent-SheetPlasmaLingering0 = плазма
 ent-SheetPlastic = пластик
     .desc = Лист материала, широко применяемого на станции в различных целях.
     .suffix = Полный

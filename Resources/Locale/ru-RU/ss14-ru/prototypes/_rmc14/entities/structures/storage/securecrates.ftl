@@ -14,6 +14,7 @@ ent-RMCCratePlasteel60 = ящик пластали (x60)
 ent-RMCCratePowerLoaderBlue = ящик погрузчика
 ent-RMCCratePowerLoaderGreen = ящик погрузчика
 ent-RMCCratePowerLoaderYellow = ящик погрузчика
+ent-RMCCrateSandbags100 = ящик мешков с песком (x100)
 ent-RMCCrateTablesAndRacks = ящик средств хранения (x10, x10)
 ent-RMCCrateUNMCGuns = ящик огнестрела КМП ООН (x3)
 ent-RMCCrateUNMCGunsDecoyObject = ящик-приманка: огнестрел КМП ООН (x3)

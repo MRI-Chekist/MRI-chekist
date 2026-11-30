@@ -1,3 +1,4 @@
+ent-DebugAPC = ЛКП
 ent-DebugBatteryDischarger = battery discharger
     .suffix = DEBUG
 ent-DebugBatteryStorage = battery storage
@@ -9,3 +10,5 @@ ent-DebugGenerator = генератор
     .suffix = DEBUG
 ent-DebugPowerReceiver = power receiver
     .suffix = DEBUG
+ent-DebugSMES = СМЭС
+ent-DebugSubstation = подстанция

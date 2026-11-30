@@ -1,8 +1,13 @@
+ent-Bullet10x20mm = базовая пуля
+ent-Bullet10x20mmAP = базовая пуля
 ent-CMCartridge10x20mm = патрон (10x20mm)
 ent-CMCartridge10x20mmAP = бронебойный патрон AP (10x20mm)
 ent-CMMagazineSMGM63 = магазин M63 HV (10x20mm)
 ent-CMMagazineSMGM63AP = бронебойный магазин M63 (10x20mm)
 ent-CMMagazineSMGM63Ext = увеличенный магазин M63 (10x20mm)
+ent-RMCBullet10x20mmHEAP = базовая пуля
+ent-RMCBullet10x20mmIncendiary = базовая пуля
+ent-RMCBullet10x20mmWP = базовая пуля
 ent-RMCCartridge10x20mmHEAP = патрон HEAP (10x20mm)
 ent-RMCCartridge10x20mmIncendiary = зажигательный патрон (10x20mm)
 ent-RMCCartridge10x20mmWP = патрон WP (10x20mm)

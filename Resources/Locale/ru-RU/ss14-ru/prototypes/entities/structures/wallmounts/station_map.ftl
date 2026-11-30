@@ -4,3 +4,4 @@ ent-StationMap = карта станции
 ent-StationMapAssembly = каркас карты станции
     .desc = Каркас карты станции.
     .suffix = Настенный
+ent-StationMapBroken = карта станции

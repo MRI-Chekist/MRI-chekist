@@ -1,5 +1,7 @@
+ent-BananiumDoor = бананиумовая дверь
 ent-GoldDoor = золотая дверь
     .desc = Дверь, куда же она приведёт?
+ent-MetalDoor = металлическая дверь
 ent-PaperDoor = бумажная дверь
     .desc = Дверь, куда же она приведёт?
 ent-PlasmaDoor = плазменная дверь

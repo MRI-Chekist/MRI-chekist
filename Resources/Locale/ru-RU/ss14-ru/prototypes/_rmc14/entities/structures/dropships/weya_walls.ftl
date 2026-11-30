@@ -43,7 +43,6 @@ ent-RMCWeyaTailzwing5 = хвост
 ent-RMCWeyaTailzwing6 = хвост
 ent-RMCWeyaTailzwing7 = хвост
 ent-RMCWeyaTailzwing8 = хвост
-ent-RMCWeyaWallStandard18= = We-Ya-LWI Runner HR-150
 ent-RMCWeyaWallStandard19 = We-Ya-LWI Runner HR-150
 ent-RMCWeyaWallStandard24 = We-Ya-LWI Runner HR-150
 ent-RMCWeyaWallStandard25 = We-Ya-LWI Runner HR-150

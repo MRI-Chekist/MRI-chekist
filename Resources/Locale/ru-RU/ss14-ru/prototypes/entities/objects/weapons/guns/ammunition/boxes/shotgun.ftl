@@ -1,0 +1,8 @@
+ent-BoxBeanbag = коробка ружейных патронов (.50 травматические)
+ent-BoxLethalshot = коробка ружейных патронов (.50 дробь)
+ent-BoxShellTranquilizer = коробка ружейных патронов (.50 транквилизаторы)
+ent-BoxShotgunFlare = коробка ружейных патронов (.50 фальшфейеры)
+ent-BoxShotgunIncendiary = коробка ружейных патронов (.50 зажигательные)
+ent-BoxShotgunPractice = коробка ружейных патронов (.50 учебные)
+ent-BoxShotgunSlug = коробка ружейных патронов (.50 пуля)
+ent-BoxShotgunUranium = коробка ружейных патронов (.50 урановые)

@@ -1,3 +1,11 @@
+ent-CMClosetEmergencyFilled = аварийный шкаф
+ent-CMClosetFireFilled = пожарный шкаф
+ent-CMLockerCommanderSecureFilled = защищённый ящик командира корабля
+ent-CMLockerStaffRifleFilled = шкафчик штабного офицера
+ent-CMLockerStaffShotgunFilled = шкафчик штабного офицера
+ent-RMCLockerFieldDoctorFilled = шкафчик полевого врача
 ent-RMCLockerMinerFilled = снаряжение шахтёра
 ent-RMCLockerSecureSafeCOFilled = защищённый сейф
 ent-RMCLockerSecureSafeLiaisonFilled = защищённый сейф
+ent-RMCLockerSuitStorageUnitFilled = хранилище скафандров
+ent-RMCWallClosetFireSafetyFilled = пожарный шкаф

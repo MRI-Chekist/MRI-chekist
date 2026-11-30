@@ -1,7 +1,11 @@
+ent-ClothingOuterClownPriest = облачение Хонкоматери
 ent-ClothingOuterCoatAMG = медицинский бронехалат
     .desc = Вариация медицинского халата с элементами бронежилета. Выглядит странно, но вашему сердечку ничего не угрожает.
 ent-ClothingOuterCoatBomber = куртка-бомбер
     .desc = Толстая, поношенная кожаная куртка-бомбер периода Второй мировой войны.
+ent-ClothingOuterCoatDetective = тренч детектива
+ent-ClothingOuterCoatDetectiveLoadout = тренч детектива
+ent-ClothingOuterCoatDetectiveLoadoutGrey = нуарный плащ
 ent-ClothingOuterCoatExpensive = дорогая шуба
     .desc = Очень пушистая розовая шуба, сделанная из очень дорогого меха (очевидно).
 ent-ClothingOuterCoatExpensiveOpened = дорогая шуба

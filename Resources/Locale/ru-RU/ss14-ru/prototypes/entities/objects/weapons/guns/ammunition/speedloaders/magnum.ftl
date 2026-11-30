@@ -1,0 +1,6 @@
+ent-SpeedLoaderMagnum = спидлоадер (.45 магнум)
+ent-SpeedLoaderMagnumAP = спидлоадер (.45 магнум бронебойные)
+ent-SpeedLoaderMagnumEmpty = спидлоадер (.45 магнум любые)
+ent-SpeedLoaderMagnumIncendiary = спидлоадер (.45 магнум зажигательные)
+ent-SpeedLoaderMagnumPractice = спидлоадер (.45 магнум учебные)
+ent-SpeedLoaderMagnumUranium = спидлоадер (.45 магнум урановые)

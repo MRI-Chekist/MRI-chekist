@@ -1,0 +1,12 @@
+ent-RMCCrateM2C = ящик пулемёта M2C (x1)
+ent-RMCCrateM34 = ящик огнемётов M34 (M34 x2, бак G4-1 x2)
+ent-RMCCrateM54CE2 = ящик M54CE2 HAR (HAR x2, коробка патронов HAR x2)
+ent-RMCCrateM54CMK1 = ящик винтовок M54C MK1 (x2 MK1, x2 магазина)
+ent-RMCCrateM85A1 = ящик гранатомётов M85A1 (x2)
+ent-RMCCrateMK80 = ящик ручных пушек MK80 (x2)
+ent-RMCCrateML66D = ящик пулемёта ML66D (x1)
+ent-RMCCrateMOU53 = ящик переломных дробовиков MOU-53 (x2)
+ent-RMCCrateSU6 = ящик умных пистолетов SU-6 (x2)
+ent-RMCCrateSmartGunSet = упаковка системы смартгана ML66A
+ent-RMCCrateXM51 = ящик штурмовых дробовиков XM51 (x2)
+ent-RMCCrateXM88 = ящик тяжёлых винтовок XM88 (XM88 x2)

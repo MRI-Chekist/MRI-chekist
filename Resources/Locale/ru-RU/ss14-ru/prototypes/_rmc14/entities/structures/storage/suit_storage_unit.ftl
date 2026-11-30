@@ -1,0 +1,1 @@
+ent-CMLockerSuitStorageUnit = хранилище скафандров

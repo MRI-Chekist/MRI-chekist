@@ -1,0 +1,12 @@
+ent-RMCPlanetArcticValley = Арктическая долина
+ent-RMCPlanetChances = LV-522 «Участок Шанса»
+ent-RMCPlanetFiorina = «Научный филиал Фиорина»
+ent-RMCPlanetHybrisaRepaired = LV-759 Хибриса Проспера (восстановленная)
+ent-RMCPlanetJungleDelta = Джунгли «Дельта»
+ent-RMCPlanetLV624 = LV-624 «Посадка Лазаря»
+ent-RMCPlanetShiva = «Снежок Шивы»
+ent-RMCPlanetSolaris = «Хребет Соларис»
+ent-RMCPlanetSorokyne = LV-976 «Сорокинские пласты»
+ent-RMCPlanetSorokyneRepaired = LV-976 «Сорокинские пласты» (восстановленные)
+ent-RMCPlanetTrijent = Плотина Трайджент
+ent-RMCPlanetVaradero = Военно-морская база «Нью-Варадеро»

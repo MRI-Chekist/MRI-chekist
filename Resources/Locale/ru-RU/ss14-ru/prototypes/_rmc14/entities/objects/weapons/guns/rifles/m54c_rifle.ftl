@@ -1,8 +1,13 @@
+ent-BulletRifle10x24mm = базовая пуля
+ent-BulletRifle10x24mmAP = базовая пуля
 ent-CMCartridgeRifle10x24mm = патрон (10x24mm)
 ent-CMCartridgeRifle10x24mmAP = бронебойный патрон AP (10x24mm)
 ent-CMMagazineRifleM54C = магазин M54C (10x24mm)
 ent-CMMagazineRifleM54CAP = бронебойный магазин M54C (10x24mm)
 ent-CMMagazineRifleM54CExt = увеличенный магазин M54C (10x24mm)
+ent-RMCBulletRifle10x24mmHEAP = базовая пуля
+ent-RMCBulletRifle10x24mmIncendiary = базовая пуля
+ent-RMCBulletRifle10x24mmWP = базовая пуля
 ent-RMCCartridgeRifle10x24mmHEAP = патрон HEAP (10x24mm)
 ent-RMCCartridgeRifle10x24mmIncendiary = зажигательный патрон (10x24mm)
 ent-RMCCartridgeRifle10x24mmWP = патрон WP (10x24mm)

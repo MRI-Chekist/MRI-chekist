@@ -35,6 +35,7 @@ ent-DrinkMugRainbow = радужная кружка
     .desc = Радужная кружка. Цвета ярки как искры сварочного аппарата.
 ent-DrinkMugRed = красная кружка
     .desc = Красная с чёрным кружка.
+ent-DrinkTeacup = чайная чашка
 ent-DrinkWaterCup = стаканчик воды
     .desc = Бумажный стаканчик воды.
     .suffix = Пустой

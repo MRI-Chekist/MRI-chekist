@@ -1,0 +1,1 @@
+ent-CMSatchelFillSurvivorBeachBum = кожаная сумка

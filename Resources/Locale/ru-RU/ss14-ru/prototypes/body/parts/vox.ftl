@@ -1,0 +1,10 @@
+ent-HeadVox = голова вокса
+ent-LeftArmVox = левая рука вокса
+ent-LeftFootVox = левая ступня вокса
+ent-LeftHandVox = левая кисть вокса
+ent-LeftLegVox = левая нога вокса
+ent-RightArmVox = правая рука вокса
+ent-RightFootVox = правая ступня вокса
+ent-RightHandVox = правая кисть вокса
+ent-RightLegVox = правая нога вокса
+ent-TorsoVox = туловище вокса

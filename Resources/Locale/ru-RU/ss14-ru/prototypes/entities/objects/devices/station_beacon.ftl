@@ -151,6 +151,7 @@ ent-DefaultStationBeaconEvac = станционный маяк
 ent-DefaultStationBeaconGateway = станционный маяк
     .desc = Небольшое устройство, передающее информацию на карты станций. Может быть сконфигурировано.
     .suffix = Врата
+ent-DefaultStationBeaconGhost = станционный маяк
 ent-DefaultStationBeaconGravGen = станционный маяк
     .desc = Небольшое устройство, передающее информацию на карты станций. Может быть сконфигурировано.
     .suffix = Генератор гравитации

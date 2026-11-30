@@ -79,6 +79,7 @@ ent-CrateStoneGrave = могила
     .suffix = Камень
 ent-CrateSurgery = хирургический ящик
     .desc = Большой контейнер для предметов.
+ent-CrateSyndicate = ящик Синдиката
 ent-CrateToyBox = коробка игрушек
     .desc = Коробка, переполненная весельем.
     .suffix = Пустой

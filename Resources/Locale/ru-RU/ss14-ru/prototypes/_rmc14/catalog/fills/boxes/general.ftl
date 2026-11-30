@@ -1,0 +1,9 @@
+ent-RMCBoxAttachmentsFilled = упаковка насадок
+ent-RMCBoxCardboard = коробка
+ent-RMCBoxCompanyCaps = коробка бейсболок Компании
+ent-RMCBoxDrinkingGlasses = коробка стаканов
+ent-RMCBoxInflatableWallsNormal = коробка надувных барьеров
+ent-RMCBoxInflatableWallsSmall = коробка надувных барьеров
+ent-RMCBoxMousetraps = мышеловки «Пест-Б-Гон»
+ent-RMCBoxPaperCups = коробка бумажных стаканчиков
+ent-RMCBoxPrescriptionGlasses = коробка очков с диоптриями

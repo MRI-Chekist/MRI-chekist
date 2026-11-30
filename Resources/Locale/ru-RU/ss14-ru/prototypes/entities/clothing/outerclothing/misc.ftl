@@ -47,6 +47,7 @@ ent-ClothingOuterSanta = костюм Санты
     .desc = Хо хо хо!
 ent-ClothingOuterSkub = костюм скаба
     .desc = На внешней стороне этого цилиндрического костюма грубо написано Скаб.
+ent-ClothingOuterWizard = мантия волшебника
 ent-ClothingOuterWizardRed = красная мантия волшебника
     .desc = Причудливая инкрустированная драгоценными камнями красная мантия, излучающая магическую энергию.
 ent-ClothingOuterWizardViolet = фиолетовая мантия волшебника

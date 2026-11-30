@@ -1,1 +1,11 @@
+ent-BaseGasCondenser = конденсатор газа
+ent-GasOutletInjector = воздушный инжектор
+ent-GasPassiveVent = пассивная вентиляция
+ent-GasThermoMachineFreezer = холодильник
+ent-GasThermoMachineFreezerEnabled = холодильник
+ent-GasThermoMachineHeater = нагреватель
+ent-GasThermoMachineHeaterEnabled = нагреватель
+ent-GasThermoMachineHellfireFreezer = морозильник «Адское пламя»
+ent-GasThermoMachineHellfireHeater = нагреватель «Адское пламя»
 ent-GasVentPump = вентиляция
+ent-GasVentScrubber = скруббер

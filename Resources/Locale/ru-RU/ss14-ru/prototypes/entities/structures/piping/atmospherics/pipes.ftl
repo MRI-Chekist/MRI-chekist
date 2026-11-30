@@ -1,4 +1,9 @@
+ent-GasPipeBend = газовая труба
 ent-GasPipeBroken = сломанная труба
     .desc = Раньше она удерживала газ.
+ent-GasPipeFourway = газовая труба
+ent-GasPipeHalf = газовая труба
 ent-GasPipeManifold = газовый коллектор
     .desc = Позволяет газовым трубам разных конфигураций соединяться вместе.
+ent-GasPipeStraight = газовая труба
+ent-GasPipeTJunction = газовая труба

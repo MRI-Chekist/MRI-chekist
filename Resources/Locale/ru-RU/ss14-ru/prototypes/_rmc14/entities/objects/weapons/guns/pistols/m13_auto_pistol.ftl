@@ -1,3 +1,5 @@
+ent-RMCBulletAutoPistol = базовая пуля
+ent-RMCBulletAutoPistolAP = базовая пуля
 ent-RMCCartridgeAutoPistol = патрон (10x20mm-APC)
 ent-RMCCartridgeAutoPistolAP = бронебойный патрон (10x20mm-APC)
 ent-RMCMagazinePistolM13 = магазин M13 HV (10x20mm-APC)

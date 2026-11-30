@@ -1,3 +1,4 @@
+ent-DebugGyroscope = ракетный двигатель
 ent-DebugThruster = ракетный двигатель
     .desc = Ускоритель, позволяющий шаттлу передвигаться.
     .suffix = DEBUG

@@ -18,6 +18,7 @@ ent-ClothingBackpackDuffelEngineering = вещмешок инженера
     .desc = Большой вещмешок для хранения дополнительных инструментов и припасов.
 ent-ClothingBackpackDuffelGenetics = вещмешок генетика
     .desc = Большой вещмешок для хранения дополнительных генетических мутаций.
+ent-ClothingBackpackDuffelHolding = бездонный вещмешок
 ent-ClothingBackpackDuffelHydroponics = вещмешок ботаника
     .desc = Большой вещмешок для хранения дополнительных садовых инструментов.
 ent-ClothingBackpackDuffelMedical = вещмешок медика

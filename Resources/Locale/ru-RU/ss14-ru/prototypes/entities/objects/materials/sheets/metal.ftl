@@ -26,3 +26,4 @@ ent-SheetSteel1 = сталь
 ent-SheetSteel10 = сталь
     .desc = Металлический лист, широко применяемый на станции в различных целях.
     .suffix = 10
+ent-SheetSteelLingering0 = сталь

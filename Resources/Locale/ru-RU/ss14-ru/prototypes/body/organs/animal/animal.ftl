@@ -8,3 +8,4 @@ ent-OrganAnimalLungs = лёгкие
     .suffix = Животное
 ent-OrganAnimalStomach = желудок
     .suffix = Животное
+ent-OrganMouseStomach = желудок

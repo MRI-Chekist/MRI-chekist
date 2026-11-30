@@ -32,6 +32,7 @@ ent-FoodDonutJellyPink = желейный розовый пончик
     .desc = Отлично сочетается с соевым латте.
 ent-FoodDonutJellyPlain = обычный желейный пончик
     .desc = Отлично сочетается с крепким кофе.
+ent-FoodDonutJellySlugcat = пончик с джемом «Слизнекот»
 ent-FoodDonutJellySpaceman = желейный космонавтский пончик
     .desc = Отлично сочетается с холодным стаканом солода.
 ent-FoodDonutJellySweetpea = желейный пончик из душистого горошка

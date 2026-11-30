@@ -1,0 +1,14 @@
+ent-CMSurgeryStepClampBleeders = Пережать кровотечения
+ent-CMSurgeryStepCloseBones = Свести кости
+ent-CMSurgeryStepCloseIncision = Закрыть разрез
+ent-CMSurgeryStepCutLarvaRoots = Перерезать корни личинки
+ent-CMSurgeryStepMendRibcage = Срастить грудную клетку
+ent-CMSurgeryStepOpenIncisionScalpel = Разрезать скальпелем
+ent-CMSurgeryStepPriseOpenBones = Раздвинуть кости
+ent-CMSurgeryStepRemoveLarva = Извлечь личинку
+ent-CMSurgeryStepRetractSkin = Отвести кожу
+ent-CMSurgeryStepSawBones = Распилить кости
+ent-RMCSurgeryCutExoskeleton = Вскрыть панцирь экзоскелета
+ent-RMCSurgeryOpenExoskeleton = Отогнуть экзоскелет
+ent-RMCSurgeryRemoveXenoOrgan = Извлечь орган ксенонида
+ent-RMCSurgerySevereXenoConnections = Перерезать связки органов

@@ -28,3 +28,4 @@ ent-ClothingShoesSpaceNinja = ботинки космического ниндз
     .desc = Пара нано-усиленных ботинок со встроенными магнитными присосками.
 ent-ClothingShoesSwat = ботинки спецназа
     .desc = Когда хотите задать жару.
+ent-ClothingShoesWizard = туфли волшебника

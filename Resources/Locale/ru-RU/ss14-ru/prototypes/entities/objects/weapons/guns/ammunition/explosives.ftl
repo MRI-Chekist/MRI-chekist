@@ -1,4 +1,13 @@
+ent-CannonBall = пушечное ядро
+ent-CannonBallGlassshot = стеклянная картечь
+ent-CannonBallGrapeshot = картечь
 ent-CartridgeRocket = выстрел ПГ-7ВЛ
     .desc = Выстрел для гранатомёта РПГ-7. Имеет форму трубы.
 ent-CartridgeRocketSlow = выстрел ПГ-7ВЛ "Улитка"
     .desc = Выстрел для гранатомёта РПГ-7. Необычайно медленная.
+ent-GrenadeBaton = шоковый снаряд
+ent-GrenadeBlast = фугасная граната
+ent-GrenadeCleanade = чистящий снаряд
+ent-GrenadeEMP = ЭМИ граната
+ent-GrenadeFlash = светошумовая граната
+ent-GrenadeFrag = осколочная граната

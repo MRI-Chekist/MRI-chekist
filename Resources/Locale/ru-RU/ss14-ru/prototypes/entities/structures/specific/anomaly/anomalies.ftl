@@ -25,6 +25,7 @@ ent-AnomalyLiquid = аномалия
 ent-AnomalyPyroclastic = аномалия
     .desc = Непостижимый объект в пространстве. Стоит ли стоять так близко к нему?
     .suffix = Пирокластика
+ent-AnomalyRockBananium = аномалия
 ent-AnomalyRockCoal = аномалия
     .desc = Непостижимый объект в пространстве. Стоит ли стоять так близко к нему?
     .suffix = Камень, Уголь

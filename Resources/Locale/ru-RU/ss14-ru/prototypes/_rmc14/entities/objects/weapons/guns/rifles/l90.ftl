@@ -1,3 +1,7 @@
+ent-BulletRifle7x43mm = базовая пуля
+ent-BulletRifle7x43mmAP = базовая пуля
+ent-BulletRifle7x43mmHEAP = базовая пуля
+ent-BulletRifle7x43mmIncendiary = базовая пуля
 ent-RMCCartridgeRifleL90 = патрон (7x43mm)
 ent-RMCCartridgeRifleL90AP = бронебойный патрон AP (7x43mm)
 ent-RMCCartridgeRifleL90HEAP = патрон HEAP (7x43mm)

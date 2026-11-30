@@ -1,0 +1,6 @@
+ent-RMCCrateGearBinoculars = ящик биноклей (по 2x, всего 6x)
+ent-RMCCrateGearFulton = ящик устройств эвакуации «Фултон» (x4)
+ent-RMCCrateGearMotionDetector = ящик датчиков движения (x2)
+ent-RMCCrateGearPackFlare = ящик упаковок фальшфейеров (x20)
+ent-RMCCrateGearPackFlareCAS = ящик упаковок сигнальных фальшфейеров (x4)
+ent-RMCCrateGearParachute = ящик парашютов (x20)

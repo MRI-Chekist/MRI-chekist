@@ -7,3 +7,5 @@ ent-ResearchDisk5000 = диск исследовательских очков (5
 ent-ResearchDiskDebug = диск исследовательских очков
     .desc = Диск для сервера РНД, содержащий столько очков, сколько вам надо.
     .suffix = DEBUG, НЕ МАППИТЬ
+ent-TechnologyDisk = технологический диск
+ent-TechnologyDiskRare = технологический диск

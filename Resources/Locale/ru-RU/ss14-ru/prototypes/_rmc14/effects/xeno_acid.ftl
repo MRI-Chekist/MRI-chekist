@@ -1,0 +1,11 @@
+ent-RMCAcidHole = кислотная дыра
+ent-XenoAcidExtinguishEffect = XenoAcidExtinguishEffect
+ent-XenoAcidNormal = едкая кислота
+ent-XenoAcidSprayAcidStacks = брызги
+ent-XenoAcidSprayStrong = брызги
+ent-XenoAcidSprayTrap = брызги
+ent-XenoAcidSprayTrapStrong = сильные брызги
+ent-XenoAcidSprayTrapWeak = слабые брызги
+ent-XenoAcidSprayWeak = слабые брызги
+ent-XenoAcidStrong = сильная едкая кислота
+ent-XenoAcidWeak = слабая едкая кислота

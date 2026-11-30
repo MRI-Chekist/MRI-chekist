@@ -1,0 +1,10 @@
+ent-HeadDiona = голова дионы
+ent-LeftArmDiona = левая рука дионы
+ent-LeftFootDiona = левая ступня дионы
+ent-LeftHandDiona = левая кисть дионы
+ent-LeftLegDiona = левая нога дионы
+ent-RightArmDiona = правая рука дионы
+ent-RightFootDiona = правая ступня дионы
+ent-RightHandDiona = правая кисть дионы
+ent-RightLegDiona = правая нога дионы
+ent-TorsoDiona = туловище дионы

@@ -1,3 +1,6 @@
+ent-ClockworkGrille = заводная решётка
+ent-ClockworkGrilleBroken = заводная решётка
+ent-ClockworkGrilleDiagonal = диагональная заводная решётка
 ent-Grille = решётка
     .desc = Хлипкий каркас из металлических прутьев.
 ent-GrilleBroken = решётка

@@ -18,3 +18,5 @@ ent-ClothingShoesLeather = кожаные ботинки
     .desc = Очень стильная пара сапог, изготовленных из натуральной кожи.
 ent-ClothingShoesSlippers = тапочки
     .desc = Пушистые!
+ent-ClothingShoesSnakeskinBoots = сапоги из змеиной кожи
+ent-ClothingShoesTourist = туристическая обувь

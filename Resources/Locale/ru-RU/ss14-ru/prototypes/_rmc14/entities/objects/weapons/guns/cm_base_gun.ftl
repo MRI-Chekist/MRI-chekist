@@ -1,0 +1,1 @@
+ent-RMCBaseBullet = базовая пуля

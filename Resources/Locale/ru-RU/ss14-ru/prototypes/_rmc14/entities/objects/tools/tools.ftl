@@ -1,3 +1,4 @@
+ent-CMCrowbar = монтировка
 ent-CMCrowbarRed = аварийный лом
 ent-CMHandLabeler = ручной этикетировщик
 ent-CMMultitool = тюнер доступа охраны

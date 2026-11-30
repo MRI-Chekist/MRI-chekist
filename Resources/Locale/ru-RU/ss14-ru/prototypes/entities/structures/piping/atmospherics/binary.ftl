@@ -1,5 +1,14 @@
+ent-GasDualPortVentPump = двухпортовая вентиляция
+ent-GasPassiveGate = пассивный вентиль
+ent-GasPort = соединительный порт
+ent-GasPressurePump = газовый насос
+ent-GasPressureRegulator = регулятор входного давления
+ent-GasRecycler = газовый переработчик
+ent-GasValve = ручной клапан
+ent-GasVolumePump = объёмный газовый насос
 ent-HeatExchanger = радиатор
     .desc = Переносит тепло между трубой и окружающей средой.
 ent-HeatExchangerBend = радиатор
     .desc = Переносит тепло между трубой и окружающей средой.
     .suffix = Угол
+ent-SignalControlledValve = сигнальный клапан

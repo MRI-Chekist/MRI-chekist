@@ -1,3 +1,4 @@
+ent-BulletRifle556x45mmAP = базовая пуля
 ent-RMCCartridgeRifleL83A = патрон (5.56x45)
 ent-RMCCartridgeRifleL83AAP = бронебойный патрон AP (5.56x45)
 ent-RMCMagazineRifleL83A2 = магазин L83A2 (5.56x45mm)

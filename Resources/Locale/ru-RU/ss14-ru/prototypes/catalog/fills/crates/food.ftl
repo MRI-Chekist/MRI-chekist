@@ -1,3 +1,7 @@
+ent-CrateFoodBarSupply = ящик барных принадлежностей
+ent-CrateFoodCooking = ящик кухонных припасов
+ent-CrateFoodDinnerware = ящик кухонных принадлежностей
+ent-CrateFoodGetMore = ящик "Больше Выпечки"
 ent-CrateFoodHappyHonkBigBite = доставка обедов Хэппи Хонк
     .desc = Два заполненных обеда Хэппи Хонк Большой бургер, которых дополняют сырные фри, бутылка Космо Колы, кусочек яблочного пирога и игрушка!
 ent-CrateFoodIceCream = доставка мороженого

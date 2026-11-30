@@ -1,4 +1,5 @@
 ent-BaseChemistryEmptyVial = ампула
+ent-BorgVial = встроенная ампула
 ent-ChlorineChemistryVial = ампула
 ent-PlasmaChemistryVial = ампула
 ent-RadiumChemistryVial = ампула

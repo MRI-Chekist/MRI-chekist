@@ -1,0 +1,16 @@
+ent-RMCCrateElectricalMaintenance = ящик электрообслуживания
+ent-RMCCrateEmptySandbags = ящик пустых мешков для песка
+ent-RMCCrateFlashlights = ящик фонариков
+ent-RMCCrateFoldingBarricades = ящик складных баррикад MB-6
+ent-RMCCrateGlassSheets = ящик листов стекла
+ent-RMCCrateHighCapacityPowerCell = ящик батарей высокой ёмкости
+ent-RMCCrateInflatableBarriers = ящик надувных барьеров
+ent-RMCCrateMechanicalMaintenance = ящик механического обслуживания
+ent-RMCCrateMetalSheets = ящик листов металла
+ent-RMCCratePacmanParts = детали переносного генератора PACMAN
+ent-RMCCratePlasteelSheets = ящик листов пластали
+ent-RMCCrateReplacementLights = ящик запасных ламп
+ent-RMCCrateSandbagsConstructionKit = набор для мешков с песком
+ent-RMCCrateSuperPacmanParts = детали переносного генератора SUPER PACMAN
+ent-RMCCrateSuperconductingMagneticCoil = ящик сверхпроводящих магнитных катушек
+ent-RMCCrateWoodenPlanks = ящик деревянных досок

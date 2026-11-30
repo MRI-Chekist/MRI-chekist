@@ -186,6 +186,7 @@ ent-PosterLegitNoERP = Скажи "НЕТ" ЕРП!
     .desc = Этот плакат напоминает экипажу, что эротика и порнография запрещены на станциях "Nanotrasen".
 ent-PosterLegitObey = Подчинись
     .desc = Плакат, приказывающий повиноваться властям.
+ent-PosterLegitOppenhopper = Опергеймер
 ent-PosterLegitPDAAd = Реклама КПК
     .desc = Плакат, рекламирующий новейшие КПК от поставщиков Nanotrasen.
 ent-PosterLegitPeriodicTable = Таблица Менделеева

@@ -33,6 +33,7 @@ ent-SheetRPGlass = плазменное бронестекло
 ent-SheetRPGlass1 = плазменное бронестекло
     .desc = Лист армированной полупрозрачной плазмы.
     .suffix = Один
+ent-SheetRPGlassLingering0 = плазменное бронестекло
 ent-SheetRUGlass = урановое бронестекло
     .desc = Лист армированного уранового стекла.
     .suffix = Полный

@@ -34,6 +34,7 @@ ent-ClothingNeckCloakIntersex = плащ циклопа
     .desc = Круг на этом плаще представляет собой глаз циклопа.
 ent-ClothingNeckCloakLesbian = плащ поэта
     .desc = Этот плащ принадлежал древнему поэту, вы забыли, какому именно.
+ent-ClothingNeckCloakMoth = плащ моли
 ent-ClothingNeckCloakNanotrasen = плащ Nanotrasen
     .desc = Величественный синий плащ, представляющий Nanotrasen.
 ent-ClothingNeckCloakPan = поварской плащ

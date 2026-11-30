@@ -1,3 +1,5 @@
+ent-BulletRifleM5SPRHVHIP = базовая пуля
+ent-BulletRifleM5SPRHVP = базовая пуля
 ent-CMMagazineRifleM4SPR = магазин M4SPR (10x24mm)
 ent-CMMagazineRifleM4SPRAP = бронебойный магазин M4SPR (10x24mm)
 ent-CMMagazineRifleM4SPRExt = увеличенный магазин M4SPR (10x24mm)

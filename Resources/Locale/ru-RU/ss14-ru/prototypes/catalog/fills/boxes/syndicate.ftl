@@ -7,3 +7,4 @@ ent-CombatBakeryKit = набор боевой выпечки
 ent-ElectricalDisruptionKit = набор отключения электричества
     .desc = Картонная коробка для хранения вещей.
     .suffix = Заполненный
+ent-ThrowingKnivesKit = набор метательных ножей

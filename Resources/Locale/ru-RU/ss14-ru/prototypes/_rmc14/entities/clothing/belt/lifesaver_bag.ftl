@@ -1,2 +1,10 @@
+ent-CMBeltMedicBag = сумка спасателя M276
+ent-RMCBeltMedicBagERTFilled = сумка спасателя M276
 ent-RMCBeltMedicBagNV = сумка спасателя M276-B
 ent-RMCBeltMedicBagNVFilledPartial = сумка спасателя M276-B
+ent-RMCBeltMedicBagPMC = медицинская сумка WY-TM625
+ent-RMCBeltMedicBagPMCFilled = медицинская сумка WY-TM625
+ent-RMCBeltMedicBagSPP = сумка спасателя Type 41
+ent-RMCBeltMedicBagSPPCommandoFilled = сумка спасателя Type 41
+ent-RMCBeltMedicBagSPPCrashland = сумка спасателя Type 41
+ent-RMCBeltMedicBagSPPSynthFilled = сумка спасателя Type 41

@@ -22,3 +22,4 @@ ent-ClosetWallFireFilledRandom = противопожарный настенны
 ent-ClosetWallMaintenanceFilledRandom = технический настенный шкаф
     .desc = Это хранилище.
     .suffix = Заполненный, Случайный
+ent-LockerSyndicatePersonalFilled = шкаф оружейной

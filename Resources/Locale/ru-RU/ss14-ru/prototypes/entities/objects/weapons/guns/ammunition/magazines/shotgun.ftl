@@ -1,0 +1,5 @@
+ent-MagazineShotgun = барабан (.50 дробь)
+ent-MagazineShotgunBeanbag = барабан (.50, травматические)
+ent-MagazineShotgunEmpty = барабан (.50 любые)
+ent-MagazineShotgunIncendiary = барабан (.50 зажигательные)
+ent-MagazineShotgunSlug = барабан (.50 пуля)

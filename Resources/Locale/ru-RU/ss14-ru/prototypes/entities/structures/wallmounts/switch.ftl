@@ -11,6 +11,7 @@ ent-ButtonFrameCaution = каркас кнопки
 ent-ButtonFrameCautionSecurity = каркас кнопки
     .desc = Это каркас, помогающий визуально различать переключатели.
     .suffix = Внимание, Служба безопасности
+ent-ButtonFrameExit = каркас кнопки
 ent-ButtonFrameGrey = каркас кнопки
     .desc = Это каркас, помогающий визуально различать переключатели.
     .suffix = Серый

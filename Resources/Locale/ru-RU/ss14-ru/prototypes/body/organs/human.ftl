@@ -1,2 +1,11 @@
 ent-OrganHumanAppendix = аппендикс
     .suffix = человек
+ent-OrganHumanBrain = мозг
+ent-OrganHumanEars = уши
+ent-OrganHumanEyes = глаза
+ent-OrganHumanHeart = сердце
+ent-OrganHumanKidneys = почки
+ent-OrganHumanLiver = печень
+ent-OrganHumanLungs = лёгкие
+ent-OrganHumanStomach = желудок
+ent-OrganHumanTongue = язык

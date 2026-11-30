@@ -1,0 +1,5 @@
+ent-RMCCrateBoxAmmo458 = коробка патронов { "." }458 (.458 x 300)
+ent-RMCCrateBoxShellsShotgunBreaching = коробка патронов (120x пробивные)
+ent-RMCCrateBoxShellsShotgunBuckshot = коробка патронов (100x картечь)
+ent-RMCCrateBoxShellsShotgunFlechette = коробка патронов (100x флешетты)
+ent-RMCCrateBoxShellsShotgunSlugs = коробка патронов (100x пули)

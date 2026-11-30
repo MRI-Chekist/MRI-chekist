@@ -53,6 +53,7 @@ ent-RMCCoatSnowSurvivorSecurity = парка охраны
 ent-RMCCoatSnowSurvivorYellow = жёлтая парка
 ent-RMCCoatTanker = танкистская куртка
 ent-RMCCoatWaistcoat = жилет
+ent-RMCJacketWindbreaker = зелёная ветровка
 ent-RMCJacketWindbreakerBrown = коричневая ветровка
 ent-RMCJacketWindbreakerExpedition = экспедиционная ветровка
 ent-RMCJacketWindbreakerFirstResponder = ветровка спасателя

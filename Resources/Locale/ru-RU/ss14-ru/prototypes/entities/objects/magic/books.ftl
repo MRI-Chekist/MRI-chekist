@@ -5,3 +5,5 @@ ent-KnockSpellbook = книга заклинания стук
 ent-ScrollRunes = свиток рун
 ent-SmiteBook = книга заклинания кара
 ent-SpawnSpellbook = книга заклинания призыв
+ent-WizardsGrimoire = гримуар волшебника
+ent-WizardsGrimoireNoRefund = гримуар волшебника

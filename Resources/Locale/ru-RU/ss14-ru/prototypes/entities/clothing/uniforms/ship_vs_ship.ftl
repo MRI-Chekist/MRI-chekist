@@ -1,5 +1,7 @@
+ent-ClothingUniformJumpsuitChiefEngineerNT = комбинезон старшего инженера
 ent-ClothingUniformJumpsuitChiefEngineerSyndie = комбинезон старшего инженера Синдиката
     .desc = Злодейского вида комбинезон со светоотражающим жилетом и красной рубашкой.
+ent-ClothingUniformJumpsuitParamedicNT = комбинезон парамедика
 ent-ClothingUniformJumpsuitParamedicSyndie = комбинезон парамедика Синдиката
     .desc = По какой-то причине, надевая его, вы чувствуете, что очень близки к нарушению Женевской конвенции.
 ent-ClothingUniformJumpsuitRecruitNT = комбинезон рекрута

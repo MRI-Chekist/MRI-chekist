@@ -20,6 +20,7 @@ ent-ClothingUniformJumpsuitColorMaroon = бордовый комбинезон
     .desc = Обычный бордовый комбинезон без знаков различия.
 ent-ClothingUniformJumpsuitColorOrange = оранжевый комбинезон
     .desc = Не носите его рядом с параноидальными сотрудниками службы безопасности.
+ent-ClothingUniformJumpsuitColorPink = розовый комбинезон
 ent-ClothingUniformJumpsuitColorPurple = фиолетовый комбинезон
     .desc = Обычный фиолетовый комбинезон без знаков различия.
 ent-ClothingUniformJumpsuitColorRed = красный комбинезон

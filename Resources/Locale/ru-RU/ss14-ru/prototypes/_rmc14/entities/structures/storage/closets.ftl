@@ -1,6 +1,17 @@
 ent-CMClosetAlien = странный шкаф
 ent-CMClosetBase = шкаф
 ent-CMClosetBaseUnanchored = шкаф
+ent-CMClosetBio = шкаф биозащитных костюмов 3-го уровня
+ent-CMClosetBioJanitor = шкаф биозащитных костюмов 3-го уровня
+ent-CMClosetBioMedical = шкаф биозащитных костюмов 3-го уровня
+ent-CMClosetBioScientist = шкаф биозащитных костюмов 3-го уровня
+ent-CMClosetBioSecurity = шкаф биозащитных костюмов 3-го уровня
+ent-CMClosetBioVirology = шкаф биозащитных костюмов 3-го уровня
+ent-CMClosetBomb = шкаф сапёра
+ent-CMClosetEmergency = аварийный шкаф
+ent-CMClosetFire = пожарный шкаф
+ent-CMClosetRadiation = шкаф противорадиационных костюмов
+ent-CMClosetTool = шкаф инструментов
 ent-RMCCabinetBase = шкафчик
 ent-RMCCabinetBaseUnanchored = шкафчик
 ent-RMCClosetBlack = шкаф парадной формы

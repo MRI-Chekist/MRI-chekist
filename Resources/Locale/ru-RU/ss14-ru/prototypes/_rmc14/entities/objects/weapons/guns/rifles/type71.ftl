@@ -1,3 +1,7 @@
+ent-RMCBulletRifle545x39mm = базовая пуля
+ent-RMCBulletRifle545x39mmAP = базовая пуля
+ent-RMCBulletRifle545x39mmHEAP = базовая пуля
+ent-RMCBulletRifle545x39mmRubber = базовая пуля
 ent-RMCCartridgeRifle545x39mm = патрон (5.45x39mm)
 ent-RMCCartridgeRifle545x39mmAP = патрон (5.45x39mm)
 ent-RMCCartridgeRifle545x39mmHEAP = патрон (5.45x39mm)

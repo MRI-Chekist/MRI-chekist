@@ -4,6 +4,7 @@ ent-AntimovCircuitBoard = плата законов (Антимов)
 ent-ArtistCircuitBoard = плата законов (Художник)
     .desc = Электронная плата, хранящая набор законов 'Художник'.
     .suffix = Электросхема
+ent-AsimovCircuitBoard = плата законов (Крюзимов)
 ent-CommandmentCircuitBoard = плата законов (Десять заповедей)
     .desc = Электронная плата, хранящая набор законов 'Десять заповедей'.
     .suffix = Электросхема

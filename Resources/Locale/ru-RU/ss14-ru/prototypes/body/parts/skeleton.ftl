@@ -1,0 +1,10 @@
+ent-HeadSkeleton = череп
+ent-LeftArmSkeleton = левая рука скелета
+ent-LeftFootSkeleton = левая ступня скелета
+ent-LeftHandSkeleton = левая кисть скелета
+ent-LeftLegSkeleton = левая нога скелета
+ent-RightArmSkeleton = правая рука скелета
+ent-RightFootSkeleton = правая ступня скелета
+ent-RightHandSkeleton = правая кисть скелета
+ent-RightLegSkeleton = правая нога скелета
+ent-TorsoSkeleton = туловище скелета

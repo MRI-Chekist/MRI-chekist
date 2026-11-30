@@ -1,0 +1,10 @@
+ent-HeadArachnid = голова арахнида
+ent-LeftArmArachnid = левая рука арахнида
+ent-LeftFootArachnid = левая ступня арахнида
+ent-LeftHandArachnid = левая кисть арахнида
+ent-LeftLegArachnid = левая нога арахнида
+ent-RightArmArachnid = правая рука арахнида
+ent-RightFootArachnid = правая ступня арахнида
+ent-RightHandArachnid = правая кисть арахнида
+ent-RightLegArachnid = правая нога арахнида
+ent-TorsoArachnid = туловище арахнида
