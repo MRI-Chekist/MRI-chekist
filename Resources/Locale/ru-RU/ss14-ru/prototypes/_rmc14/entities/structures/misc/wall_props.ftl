@@ -1,0 +1,15 @@
+ent-RMCWallPropBloodWall = кровь
+ent-RMCWallPropBloodWallAlt = кровь
+ent-RMCWallPropBloodWallFloor = кровь
+ent-RMCWallPropDeadPilot = обезглавленный пилот Вестон-Ямада
+ent-RMCWallPropDeadPilotAlt = обезглавленный пилот Вестон-Ямада
+ent-RMCWallPropDeadSteven = представитель Стив Хайфиш
+ent-RMCWallPropDeadTrooper = неизвестный солдат
+ent-RMCWallPropDeadTrooperCabinet = неизвестный солдат
+ent-RMCWallPropGraffiti = граффити
+ent-RMCWallPropGraffitiFive = граффити
+ent-RMCWallPropGraffitiFour = граффити
+ent-RMCWallPropGraffitiSeven = граффити
+ent-RMCWallPropGraffitiSix = граффити
+ent-RMCWallPropGraffitiThree = граффити
+ent-RMCWallPropGraffitiTwo = граффити

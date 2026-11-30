@@ -1,0 +1,1 @@
+ent-RMCClosetMedicalDoctors = шкафчик врача

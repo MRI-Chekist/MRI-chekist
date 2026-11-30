@@ -1,0 +1,14 @@
+ent-CMComputerDropshipCamerasAlamo = управление камерами
+ent-CMComputerDropshipNavigation = навигационный компьютер десантного корабля
+ent-CMComputerDropshipNavigationERT = транспортный шаттл
+ent-CMComputerDropshipNavigationERTCLF = транспортный шаттл
+ent-CMComputerDropshipNavigationERTTSE = транспортный шаттл
+ent-CMComputerDropshipNavigationPlanetside = навигационный компьютер десантного корабля
+ent-CMComputerDropshipWeapons = управление вооружением
+ent-CMDropshipDestination = точка назначения десантного корабля
+ent-CMDropshipDestinationAlamo = точка назначения десантного корабля
+ent-CMDropshipDestinationNormandy = точка назначения десантного корабля
+ent-CMDropshipHijackDestination = точка назначения захвата
+ent-RMCComputerDropshipCamerasNormandy = управление камерами
+ent-RMCComputerDropshipNavigationSmall = навигационный компьютер десантного корабля
+ent-RMCComputerDropshipWeaponsSmall = управление вооружением

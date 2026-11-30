@@ -1,0 +1,14 @@
+ent-RMCShutterAlmayer = ставни
+ent-RMCShutterAlmayerAntiTheft = противокражные ставни
+ent-RMCShutterAlmayerCL = ставни представителя корпорации
+ent-RMCShutterAlmayerCLDoor = ставни представителя корпорации
+ent-RMCShutterAlmayerCLOfficeWindows = ставни представителя корпорации
+ent-RMCShutterAlmayerCLQuarterDoor = ставни представителя корпорации
+ent-RMCShutterAlmayerCLQuarterMaintenance = ставни представителя корпорации
+ent-RMCShutterAlmayerCLQuarterWindows = ставни представителя корпорации
+ent-RMCShutterAlmayerOpen = ставни
+ent-RMCShutterAlmayerUniformVendors = ставни автомата формы
+ent-RMCShutterHybrisa = ставни
+ent-RMCShutterHybrisaRed = ставни
+ent-RMCShutterHybrisaWindow = ставни
+ent-RMCShutterHybrisaWindowOpen = ставни

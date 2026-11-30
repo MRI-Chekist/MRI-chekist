@@ -1,0 +1,16 @@
+ent-ActionLesserDronePlantWeeds = Посадить слизь (75)
+ent-ActionXenoChooseStructure = Выбрать постройку из смолы
+ent-ActionXenoCoerceResin = Принудить смолу
+ent-ActionXenoDesignerGreaterResinSurge = Большой всплеск смолы (250)
+ent-ActionXenoDesignerSelectedDesign = Выбранный узор
+ent-ActionXenoDigTunnel = Вырыть туннель (200)
+ent-ActionXenoExpandWeeds = Разрастить слизь (50)
+ent-ActionXenoFruitChoose = Сменить плод
+ent-ActionXenoFruitPlant = Посадить смоляной плод (100)
+ent-ActionXenoFruitPlantLesser = Посадить смоляной плод (50)
+ent-ActionXenoOrderConstruction = Приказать строить
+ent-ActionXenoPlantWeeds = Посадить слизь (75)
+ent-ActionXenoPlantWeedsHardy = Посадить стойкую слизь (125)
+ent-ActionXenoResinHole = Смоляная нора (200)
+ent-ActionXenoSecreteStructure = Выделить смолу
+ent-RMCGuidebookActionXenoOrderConstruction = Приказать строить

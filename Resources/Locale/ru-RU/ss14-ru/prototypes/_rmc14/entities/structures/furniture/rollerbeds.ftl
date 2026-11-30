@@ -1,0 +1,14 @@
+ent-CMPortableSurgicalBed = переносной операционный стол
+ent-CMPortableSurgicalBedSpawnFolded = переносной операционный стол
+ent-CMRollerBed = каталка
+ent-CMRollerBedSpawnFolded = каталка
+ent-RMCMedevacStretcher = носилки медэвакуации
+ent-RMCMedevacStretcherFolded = носилки медэвакуации
+ent-RMCRollerBedHospital = больничная каталка
+ent-RMCRollerBedHospitalBlood = больничная каталка
+ent-RMCRollerBedHospitalBloodFolded = больничная каталка
+ent-RMCRollerBedHospitalFolded = больничная каталка
+ent-RMCRollerBedHospitalSheet = больничная каталка
+ent-RMCRollerBedHospitalSheet2 = больничная каталка
+ent-RMCRollerBedHospitalSheet2Folded = больничная каталка
+ent-RMCRollerBedHospitalSheetFolded = больничная каталка

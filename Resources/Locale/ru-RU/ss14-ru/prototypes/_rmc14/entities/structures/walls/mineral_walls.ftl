@@ -1,0 +1,9 @@
+ent-RMCWallGold = золотая стена
+ent-RMCWallSandstone = стена из песчаника
+ent-RMCWallSandstoneMemorial = мемориальная стена
+ent-RMCWallSandstoneTemple = храмовая стена из песчаника
+ent-RMCWallSandstoneTempleGrey = храмовая стена из песчаника
+ent-RMCWallSandstoneTempleRuned = храмовая стена из песчаника с рунами
+ent-RMCWallSandstoneTempleTimed = храмовая стена из песчаника
+ent-RMCWallUranium = урановая стена
+ent-RMCWallUraniumBroken = сломанная урановая стена

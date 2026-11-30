@@ -1,0 +1,14 @@
+ent-RMCPropSupermartBasketApples = корзина
+ent-RMCPropSupermartBasketCarrots = корзина
+ent-RMCPropSupermartBasketEmpty = корзина
+ent-RMCPropSupermartBasketMelons = корзина
+ent-RMCPropSupermartBasketOranges = корзина
+ent-RMCPropSupermartBasketPears = корзина
+ent-RMCPropSupermartFreezerLeft = промышленный морозильник
+ent-RMCPropSupermartFreezerRight = промышленный морозильник
+ent-RMCPropSupermartShelf1 = полка
+ent-RMCPropSupermartShelf2 = полка
+ent-RMCPropSupermartShelfEmpty = полка
+ent-RMCPropSupermartSodaMan = манекен «Человек-Бобда»
+ent-RMCPropSupermartSodaRack = стойка банок «Бобды»
+ent-RMCPropSupermartSodaStack = штабель банок «Бобды»

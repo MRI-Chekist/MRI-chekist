@@ -1,0 +1,10 @@
+ent-VehicleSPPTankAmmoLoader = заряжающее устройство танка СПН
+ent-VehicleSPPTankAmmoStorage = хранилище боеприпасов танка СПН
+ent-VehicleSPPTankChassis = корпус интерьера танка СПН
+ent-VehicleSPPTankChassisAlt = корпус интерьера танка СПН
+ent-VehicleSPPTankExitHatch = деталь интерьера танка СПН
+ent-VehicleSPPTankHatch = деталь интерьера танка СПН
+ent-VehicleSPPTankLocker = шкафчик танка СПН
+ent-VehicleSPPTankProp0 = деталь интерьера танка СПН
+ent-VehicleSPPTankSmallLocker = малый шкафчик танка СПН
+ent-VehicleSPPTankSmallLockerAlt = малый шкафчик танка СПН (другой)

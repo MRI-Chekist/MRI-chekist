@@ -1,0 +1,16 @@
+ent-CMCatwalk = мостки
+ent-CMCatwalkPrison = мостки
+ent-CMCatwalkShiva = мостки
+ent-RMCCatwalkAI = мостки
+ent-RMCCatwalkAIWhite = мостки
+ent-RMCCatwalkHybrisa = сплошная металлическая решётка
+ent-RMCCatwalkHybrisaElevator = сплошная металлическая решётка
+ent-RMCCatwalkHybrisaLattice = решётчатый каркас
+ent-RMCCatwalkHybrisaReinforcedGlass = укреплённый стеклянный пол
+ent-RMCCatwalkKutjevo = мостки
+ent-RMCCatwalkStrata = мостки
+ent-RMCMonorailBend = монорельс
+ent-RMCMonorailStraight = монорельс
+ent-RMCRailroadBend = рельсы
+ent-RMCRailroadBumper = упор рельсов
+ent-RMCRailroadStraight = рельсы

@@ -1,0 +1,1 @@
+ent-RMCHospitalDivider = больничная ширма

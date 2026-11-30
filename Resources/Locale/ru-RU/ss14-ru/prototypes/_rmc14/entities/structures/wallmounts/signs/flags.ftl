@@ -1,2 +1,13 @@
+ent-RMCBannerCLF = флаг ФОК
+ent-RMCBannerCLFAltDraw = флаг ФОК
+ent-RMCBannerCLFWorn = потрёпанный флаг ФОК
 ent-RMCBannerCM = флаг КМП ООН
+ent-RMCBannerCMWorn = потрёпанный флаг КМП ООН
+ent-RMCBannerSPP = флаг СПН
+ent-RMCBannerSPPWorn = потрёпанный флаг СПН
+ent-RMCBannerTSE = флаг ИТС
+ent-RMCBannerTSEAlt = старый флаг ИТС
+ent-RMCBannerTSEWorn = потрёпанный флаг ИТС
 ent-RMCBannerUN = флаг ООН
+ent-RMCBannerUNWorn = потрёпанный флаг ООН
+ent-RMCBannerWEYA = флаг Вестон-Ямада

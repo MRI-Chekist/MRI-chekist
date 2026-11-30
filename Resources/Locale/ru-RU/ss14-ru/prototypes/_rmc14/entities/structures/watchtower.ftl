@@ -1,0 +1,1 @@
+ent-RMCPropWatchtower = сторожевая вышка

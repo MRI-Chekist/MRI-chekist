@@ -1,0 +1,1 @@
+ent-XenoResinHole = смоляная ловушка

@@ -1,0 +1,1 @@
+ent-RMCHydroponicsLattice = решётка гидропоники

@@ -1,0 +1,16 @@
+ent-RMCWallEscapePod0 = стена
+ent-RMCWallEscapePod1 = стена
+ent-RMCWallEscapePod10 = стена
+ent-RMCWallEscapePod11 = стена
+ent-RMCWallEscapePod12 = стена
+ent-RMCWallEscapePod13 = стена
+ent-RMCWallEscapePod14 = стена
+ent-RMCWallEscapePod15 = стена
+ent-RMCWallEscapePod2 = стена
+ent-RMCWallEscapePod3 = стена
+ent-RMCWallEscapePod4 = стена
+ent-RMCWallEscapePod5 = стена
+ent-RMCWallEscapePod6 = стена
+ent-RMCWallEscapePod7 = стена
+ent-RMCWallEscapePod8 = стена
+ent-RMCWallEscapePod9 = стена

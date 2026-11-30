@@ -1,0 +1,13 @@
+ent-RMCFogShockwave = дым ударной волны
+ent-RMCFogSpawner15 = блокировщик тумана
+ent-RMCFogWall15 = густой туман
+ent-RMCFogWall25 = густой туман
+ent-RMCFogWallAdderOne = спавнер случайного тумана
+ent-RMCFogWallAdderThree = спавнер случайного тумана
+ent-RMCFogWallAdderTwo = спавнер случайного тумана
+ent-RMCFogWallPermanent = густой туман
+ent-RMCFogWallRemoverOne = случайное удаление тумана
+ent-RMCFogWallRemoverThree = случайное удаление тумана
+ent-RMCFogWallRemoverTwo = случайное удаление тумана
+ent-RMCFogWallWeed = непроходимая слизь
+ent-RMCFogWallWeedPermanent = непроходимая слизь

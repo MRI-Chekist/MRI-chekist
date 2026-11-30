@@ -1,0 +1,1 @@
+ent-RMCStationMap = карта корабля

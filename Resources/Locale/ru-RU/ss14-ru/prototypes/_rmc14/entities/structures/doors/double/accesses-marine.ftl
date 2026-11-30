@@ -1,0 +1,6 @@
+ent-CMDoublCMDoubleDoorPreparationsBravoLocked = дверь
+ent-CMDoublCMDoubleDoorPreparationsDeltaLocked = дверь
+ent-CMDoubleDoorPreparationsAlphaLocked = дверь
+ent-CMDoubleDoorPreparationsCharlieLocked = дверь
+ent-RMCDoubleDoorPreparationsEchoLocked = дверь
+ent-RMCDoubleDoorPreparationsFoxtrotLocked = дверь

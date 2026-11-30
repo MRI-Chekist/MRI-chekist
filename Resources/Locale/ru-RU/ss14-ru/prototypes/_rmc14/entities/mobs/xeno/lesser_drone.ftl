@@ -1,0 +1,1 @@
+ent-CMXenoLesserDrone = Малый трутень

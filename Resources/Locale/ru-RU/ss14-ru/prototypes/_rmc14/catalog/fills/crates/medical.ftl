@@ -1,0 +1,1 @@
+ent-RMCCrateMedicalFilled = медицинский ящик

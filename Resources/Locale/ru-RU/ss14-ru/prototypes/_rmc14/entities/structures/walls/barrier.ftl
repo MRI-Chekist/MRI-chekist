@@ -1,0 +1,1 @@
+ent-CMDeployableBarrier = развёртываемый барьер

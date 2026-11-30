@@ -35,6 +35,7 @@ ent-WallReinforcedDiagonal = укреплённая стена
 ent-WallReinforcedRust = укреплённая стена
     .desc = Удерживает воздух внутри, а грейтайдеров снаружи.
     .suffix = Ржавый
+ent-WallSandstone = стена из песчаника
 ent-WallShuttle = стена шаттла
     .desc = Удерживает воздух внутри, а грейтайдеров снаружи.
 ent-WallShuttleDiagonal = стена шаттла

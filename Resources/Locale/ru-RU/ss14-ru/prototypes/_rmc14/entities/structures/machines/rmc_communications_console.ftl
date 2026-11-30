@@ -1,0 +1,12 @@
+ent-RMCEscapePodController = контроллер спасательной капсулы
+ent-RMCEscapePodControllerLiaison = контроллер спасательной капсулы
+ent-RMCGroundsideOperationsConsole = консоль наземных операций
+ent-RMCLifeboatConsole = консоль спасательной шлюпки
+ent-RMCOverwatchConsole = консоль наблюдения
+ent-RMCOverwatchConsoleRotating = консоль наблюдения
+ent-RMCOverwatchConsoleRotatingPowered = консоль наблюдения
+ent-RMCTacticalMapTable = стол-карта
+ent-RMCTacticalMapTableLarge = стол-карта
+ent-RMCTacticalMapTableLargeRotated = стол-карта
+ent-RMCTacticalMapTableLargeSquare = стол-карта
+ent-RMCWarshipControlConsole = консоль управления «Алмайером»

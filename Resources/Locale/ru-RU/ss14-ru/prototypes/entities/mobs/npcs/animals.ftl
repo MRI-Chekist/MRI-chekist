@@ -154,6 +154,7 @@ ent-MobMouse1 = мышь
 ent-MobMouse2 = мышь
     .desc = Пии!
     .suffix = ИИ
+ent-MobMouseAdmeme = мышь
 ent-MobMouseCancer = раковая мышь
     .desc = Токсичная. Скуик!
     .suffix = ИИ

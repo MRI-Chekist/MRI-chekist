@@ -1,0 +1,14 @@
+ent-RMCStreamerHorizon = растяжка «Горизонт»
+ent-RMCStreamerHorizonOffset = растяжка «Горизонт»
+ent-RMCStreamerOrange = оранжевая растяжка
+ent-RMCStreamerOrangeOffset = оранжевая растяжка
+ent-RMCStreamerPole = столб
+ent-RMCStreamerPoleHorizon = столб
+ent-RMCStreamerPoleHorizonOffset1 = столб
+ent-RMCStreamerPoleHorizonOffset2 = столб
+ent-RMCStreamerPoleHorizonOffset3 = столб
+ent-RMCStreamerPoleHorizonOffset4 = столб
+ent-RMCStreamerPoleOffset1 = столб
+ent-RMCStreamerPoleOffset2 = столб
+ent-RMCStreamerPoleOffset3 = столб
+ent-RMCStreamerPoleOffset4 = столб

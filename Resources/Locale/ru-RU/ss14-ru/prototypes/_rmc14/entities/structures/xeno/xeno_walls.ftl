@@ -1,0 +1,12 @@
+ent-DoorXenoResinImpenetrable = непроходимая смоляная дверь
+ent-RMCBlockerMarine = блокировщик морпехов
+ent-WallXenoMembrane = смоляная мембрана
+ent-WallXenoMembraneThick = толстая смоляная мембрана
+ent-WallXenoResin = смоляная стена
+ent-WallXenoResinImpenetrable = непроходимая смоляная стена
+ent-WallXenoResinReflective = отражающая смоляная стена
+ent-WallXenoResinReflectiveUnstable = ослабленная отражающая стена
+ent-WallXenoResinThick = толстая смоляная стена
+ent-WallXenoResinThickWeedbound = толстая смоляная стена на слизи
+ent-WallXenoResinWeak = слабая смоляная стена
+ent-WallXenoResinWeedbound = смоляная стена на слизи

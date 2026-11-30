@@ -1,0 +1,10 @@
+ent-RMCOverwatchConsoleAdmin = консоль наблюдения
+ent-RMCOverwatchConsoleAdminRotating = консоль наблюдения
+ent-RMCOverwatchConsoleMP = консоль наблюдения военной полиции
+ent-RMCOverwatchConsoleMPRotating = консоль наблюдения военной полиции
+ent-RMCOverwatchConsoleRCM = консоль наблюдения
+ent-RMCOverwatchConsoleRCMRotating = консоль наблюдения
+ent-RMCOverwatchConsoleSPP = консоль наблюдения
+ent-RMCOverwatchConsoleSPPRotating = консоль наблюдения
+ent-RMCOverwatchConsoleWeYa = консоль наблюдения
+ent-RMCOverwatchConsoleWeYaRotating = консоль наблюдения

@@ -1,0 +1,14 @@
+ent-CMWindowReinforcedAlmayer = укреплённое окно
+ent-CMWindowReinforcedAlmayerHull = окно обшивки
+ent-CMWindowReinforcedWhite = укреплённое окно
+ent-CMWindowReinforcedWhiteHull = окно обшивки
+ent-CMWindowWhiteColony = окно
+ent-CMWindowWhiteColonyHull = окно обшивки
+ent-CMWindowWhiteColonyReinforced = укреплённое окно
+ent-RMCHunterReinforcedWindow = укреплённое окно
+ent-RMCWindowAIReinforced = укреплённое окно
+ent-RMCWindowReinforcedAIHull = окно обшивки
+ent-RMCWindowReinforcedAIHullBlack = окно обшивки
+ent-RMCWindowReinforcedAlmayerHullHijackBustable = окно обшивки
+ent-RMCWindowWood = окно
+ent-RMCWindowWoodReinforced = укреплённое окно

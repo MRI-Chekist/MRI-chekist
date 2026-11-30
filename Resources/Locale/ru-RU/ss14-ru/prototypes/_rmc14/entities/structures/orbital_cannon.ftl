@@ -1,0 +1,17 @@
+ent-RMCOrbitalCannon = орбитальное орудие
+ent-RMCOrbitalCannonCable = кабели орудия
+ent-RMCOrbitalCannonCableConnector = разъём кабеля орудия
+ent-RMCOrbitalCannonChair = сиденье
+ent-RMCOrbitalCannonComputer = консоль орбитального орудия
+ent-RMCOrbitalCannonDerelict = заброшенное орбитальное орудие
+ent-RMCOrbitalCannonExplosionAegis = взрыв осколочно-фугасного орбитального удара Aegis
+ent-RMCOrbitalCannonExplosionCluster = взрыв кассетного орбитального удара
+ent-RMCOrbitalCannonExplosionExplosive = взрыв осколочно-фугасного орбитального удара
+ent-RMCOrbitalCannonExplosionIncendiary = взрыв зажигательного орбитального удара
+ent-RMCOrbitalCannonFuel = твёрдое топливо
+ent-RMCOrbitalCannonTray = лоток заряжания
+ent-RMCOrbitalCannonWarheadAegis = AEG-328-KRA
+ent-RMCOrbitalCannonWarheadCluster = кассетная орбитальная боеголовка
+ent-RMCOrbitalCannonWarheadExplosive = осколочно-фугасная орбитальная боеголовка
+ent-RMCOrbitalCannonWarheadIncendiary = зажигательная орбитальная боеголовка
+ent-RMCOrbitalCannonWarheadSpawner = случайная орбитальная боеголовка

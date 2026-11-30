@@ -1,0 +1,15 @@
+ent-RMCDropshipGauBurst = очередь универсальной пушки GAU десантного корабля
+ent-RMCDropshipGauBurstAntiTank = очередь противотанковой пушки GAU десантного корабля
+ent-RMCDropshipLaserFire = лазер десантного корабля
+ent-RMCDropshipMiniRocketExplosionMiniMike = взрыв AGR-59 «Мини-Майк»
+ent-RMCDropshipMiniRocketExplosionMiniMikeIncindiary = взрыв AGR-59-I «Мини-Майк»
+ent-RMCDropshipMissileExplosionBanshee = взрыв AGM-227 «Банши»
+ent-RMCDropshipMissileExplosionHarpoon = взрыв AGM-184 «Гарпун II»
+ent-RMCDropshipMissileExplosionKeeper = взрыв GBU-67 «Хранитель II»
+ent-RMCDropshipMissileExplosionNapalm = взрыв AGM-99 «Напалм»
+ent-RMCDropshipMissileExplosionThermobaric = взрыв BLU-200 «Драконье дыхание»
+ent-RMCDropshipMissileExplosionWidowmaker = взрыв AIM-224B «Вдоводел»
+ent-RMCMortarExplosionFlare = осветительная мина с камерой
+ent-RMCMortarExplosionHE = взрыв осколочно-фугасной мины
+ent-RMCMortarExplosionIncendiary = взрыв зажигательной мины
+ent-RMCVehicleWreckExplosion = взрыв остова машины

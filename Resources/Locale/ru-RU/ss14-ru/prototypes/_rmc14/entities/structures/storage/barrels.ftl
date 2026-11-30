@@ -1,0 +1,11 @@
+ent-RMCBarrelBase = бочка
+ent-RMCBarrelBlack = чёрная бочка
+ent-RMCBarrelBlue = синяя бочка
+ent-RMCBarrelBrown = коричневая бочка
+ent-RMCBarrelFire = бочка
+ent-RMCBarrelGreen = зелёная бочка
+ent-RMCBarrelPileYard = груда бочек
+ent-RMCBarrelPureWhite = белая бочка
+ent-RMCBarrelRed = красная бочка
+ent-RMCBarrelWhite = белая бочка
+ent-RMCBarrelYellow = жёлтая бочка

@@ -1,0 +1,11 @@
+ent-RMCHefaDecal1 = странные следы краски
+ent-RMCHefaDecal2 = странные следы краски
+ent-RMCHefaDecal3 = странные следы краски
+ent-RMCHefaDecal4 = странные следы краски
+ent-RMCHefaDecalBee = странные следы краски
+ent-RMCHefaDecalSigil = странные следы краски
+ent-RMCHefaDecalWall1 = странные следы краски
+ent-RMCHefaDecalWall2 = странные следы краски
+ent-RMCHefaDecalWall3 = странные следы краски
+ent-RMCHefaDecalWall4 = странные следы краски
+ent-RMCHefaDecalWallBee = странные следы краски

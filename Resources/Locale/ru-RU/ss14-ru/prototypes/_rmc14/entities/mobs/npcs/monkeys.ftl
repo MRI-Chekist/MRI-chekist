@@ -1,0 +1,12 @@
+ent-CMMobSmallHostKobold = кобольд
+ent-CMMobSmallHostMonkey = обезьяна
+ent-CMSpawnMobKobold = спавнер мелкого носителя
+ent-CMSpawnMobMonkey = спавнер мелкого носителя
+ent-RMCMobSmallHostFarwa = фарва
+ent-RMCMobSmallHostNeaera = неара
+ent-RMCMobSmallHostStok = сток
+ent-RMCMobSmallHostYiren = йирен
+ent-RMCSpawnMobFarwa = спавнер мелкого носителя
+ent-RMCSpawnMobNeaera = спавнер мелкого носителя
+ent-RMCSpawnMobStok = спавнер мелкого носителя
+ent-RMCSpawnMobYiren = спавнер мелкого носителя

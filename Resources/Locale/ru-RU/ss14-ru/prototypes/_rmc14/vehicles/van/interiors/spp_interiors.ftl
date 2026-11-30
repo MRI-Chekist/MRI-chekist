@@ -1,0 +1,13 @@
+ent-VehicleSPPVanAmmoLoader = заряжающее устройство фургона СПН
+ent-VehicleSPPVanBack1 = деталь интерьера фургона СПН
+ent-VehicleSPPVanBack2 = деталь интерьера фургона СПН
+ent-VehicleSPPVanChassis = корпус интерьера фургона СПН
+ent-VehicleSPPVanChassisArmed = корпус интерьера фургона СПН
+ent-VehicleSPPVanChassisLogistics = корпус интерьера фургона СПН
+ent-VehicleSPPVanExteriorDoorUnique = деталь интерьера фургона СПН
+ent-VehicleSPPVanInteriorDoor = крыша интерьера фургона СПН
+ent-VehicleSPPVanInteriorDoorRoof = дверь в крыше интерьера фургона СПН
+ent-VehicleSPPVanSmallStorage = малое хранилище фургона СПН
+ent-VehicleSPPVanViewportBase = деталь интерьера фургона СПН
+ent-VehicleSPPVanViewportSimple = деталь интерьера фургона СПН
+ent-VehicleSPPVanViewportSimpleFront = деталь интерьера фургона СПН

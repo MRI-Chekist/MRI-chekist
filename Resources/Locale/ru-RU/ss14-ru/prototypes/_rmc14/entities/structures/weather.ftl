@@ -1,0 +1,13 @@
+ent-RMCBigRedDustProp = пыльная буря
+ent-RMCBigRedRocksProp = каменная буря
+ent-RMCBigRedSandProp = песчаная буря
+ent-RMCHybrisaRainLightProp = лёгкий дождь
+ent-RMCHybrisaRainProp = дождь
+ent-RMCHybrisaRainVeryLightProp = очень лёгкий дождь
+ent-RMCStrataBlizzardProp = метель
+ent-RMCStrataClearskyProp = лёгкий снег
+ent-RMCStrataSnowingProp = снежная буря
+ent-RMCStrataStormLightProp = лёгкий дождь
+ent-RMCStrataStormProp = дождь
+ent-RMCStrataStormVeryLightProp = очень лёгкий дождь
+ent-RMCTrijentRainLightProp = лёгкий дождь

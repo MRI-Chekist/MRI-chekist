@@ -1,0 +1,9 @@
+ent-ColMarTechSLEquipment = стойка снаряжения командира отряда ASRS
+ent-ColMarTechSLGear = стойка обмундирования командира отряда ASRS
+ent-RMCArmorB12Zipties = командирская броня морпеха B12
+ent-RMCArmorM4Zipties = командирская броня морпеха M4
+ent-RMCKitCM54C = набор винтовки M54C
+ent-RMCKitEngineering = набор инженерного снабжения
+ent-RMCKitPyroMini = набор поддержки пиротехника M34
+ent-RMCKitRifleM4SPR = марксманский набор M4SPR
+ent-RMCVendorBundleCrewLeader = основной набор командира отряда

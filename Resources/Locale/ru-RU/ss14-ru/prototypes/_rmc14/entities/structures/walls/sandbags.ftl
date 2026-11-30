@@ -1,0 +1,11 @@
+ent-CMBarricadeHesco = баррикада HESCO
+ent-CMBarricadeSandbag = баррикада из мешков с песком
+ent-CMSandbagEmpty = пустые мешки для песка
+ent-CMSandbagEmpty10 = пустые мешки для песка
+ent-CMSandbagEmpty25 = пустые мешки для песка
+ent-CMSandbagEmpty50 = пустые мешки для песка
+ent-CMSandbagFull = мешки с песком
+ent-CMSandbagFull25 = мешки с песком
+ent-CMSandbagFull5 = мешки с песком
+ent-CMSandbagFull50 = мешки с песком
+ent-RMCBarricadeSandbagSoro = баррикада из мешков с песком

@@ -1,0 +1,16 @@
+ent-RMCGunRackL90A1Empty = оружейная стойка L90A1
+ent-RMCGunRackL90A1Filled = оружейная стойка L90A1
+ent-RMCGunRackL90A2Empty = оружейная стойка L90A2
+ent-RMCGunRackL90A2Filled = оружейная стойка L90A2
+ent-RMCGunRackM54C2Empty = оружейная стойка M54C/2
+ent-RMCGunRackM54C2Filled = оружейная стойка M54C/2
+ent-RMCGunRackM54CEmpty = оружейная стойка M54C
+ent-RMCGunRackM54CFilled = оружейная стойка M54C
+ent-RMCGunRackM54CMk1Empty = оружейная стойка M54C Mk1
+ent-RMCGunRackM54CMk1Filled = оружейная стойка M54C Mk1
+ent-RMCGunRackSSG45Empty = оружейная стойка SSG45
+ent-RMCGunRackSSG45Filled = оружейная стойка SSG45
+ent-RMCGunRackType71Empty = оружейная стойка Type 71
+ent-RMCGunRackType71EmptyPVE = оружейная стойка Type 71
+ent-RMCGunRackType71Filled = оружейная стойка Type 71
+ent-RMCGunRackType71FilledPVE = оружейная стойка Type 71

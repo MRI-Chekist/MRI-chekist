@@ -1,0 +1,9 @@
+ent-VehicleHumveeViewportDoor = деталь интерьера «Хамви»
+ent-VehicleHumveeViewportFrontNorth = деталь интерьера «Хамви»
+ent-VehicleHumveeViewportFrontSouth = деталь интерьера «Хамви»
+ent-VehicleHumveeViewportLarge = деталь интерьера «Хамви»
+ent-VehicleHumveeViewportSmall = деталь интерьера «Хамви»
+ent-VehicleHumveeViewportSmallWindow = деталь интерьера «Хамви»
+ent-VehicleViewport = смотровой прибор машины
+ent-VehicleViewportSimple = смотровой прибор машины
+ent-VehicleViewportUnanchored = смотровой прибор машины

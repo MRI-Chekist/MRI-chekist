@@ -1,0 +1,1 @@
+ent-LockerOldAISat = шкаф

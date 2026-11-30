@@ -1,1 +1,10 @@
+ent-ColMarTechCommandingOfficerClothing = стойка одежды командира корабля ASRS
+ent-ColMarTechCommandingOfficerEquipment = стойка снаряжения командира корабля ASRS
+ent-ColMarTechCommandingOfficerWeapon = оружейная стойка командира корабля ASRS
+ent-ColMarTechExecutiveOfficerWeapon = оружейная стойка старшего помощника ASRS
+ent-ColMarTechSeniorOfficerEquipment = стойка снаряжения старшего офицера ASRS
+ent-ColMarTechStaffOfficerEquipment = стойка снаряжения штабного офицера ASRS
+ent-ColMarTechStaffOfficerWeapon = оружейная стойка штабного офицера ASRS
+ent-RMCVendorBundleMilitaryPoliceApparelCMP = основной набор полиции
+ent-RMCVendorBundleXOFormal = парадная форма
 ent-RMCVendorBundleXOShotgun = тактический дробовик M890

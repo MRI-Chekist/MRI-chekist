@@ -1,0 +1,12 @@
+ent-XenoHardyWeeds = слизь
+ent-XenoHardyWeedsSource = узел стойкой слизи
+ent-XenoHardyWeedsSourceHidden = слизь
+ent-XenoHiveWeeds = слизь улья
+ent-XenoHiveWeedsCluster = слизь улья
+ent-XenoHiveWeedsCore = слизь улья
+ent-XenoHiveWeedsSource = узел слизи улья
+ent-XenoHiveWeedsSourceHidden = слизь улья
+ent-XenoWeeds = слизь
+ent-XenoWeedsSource = узел слизи
+ent-XenoWeedsSourceHidden = слизь
+ent-XenoWeedsWall = слизь

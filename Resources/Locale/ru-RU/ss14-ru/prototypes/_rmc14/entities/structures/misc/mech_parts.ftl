@@ -1,0 +1,9 @@
+ent-RMCMechEnergyRelay = энергетическое реле
+ent-RMCMechMAXArmor = бронепластины MAX
+ent-RMCMechMAXChassis = шасси MAX
+ent-RMCMechMAXTorso = торс MAX
+ent-RMCMechPropArmorBooster = модуль усиления брони (ближний бой)
+ent-RMCMechPropClamp = гидравлический зажим
+ent-RMCMechPropDrill = бур
+ent-RMCMechRepairDroid = ремонтный дроид
+ent-RMCMechRipleyBroken = обломки погрузчика MkIV

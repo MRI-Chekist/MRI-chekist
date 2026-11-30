@@ -1,1 +1,13 @@
+ent-CMFax = факс
+ent-CMFaxCLF = факс
+ent-CMFaxCMB = факс Бюро колониальных маршалов
+ent-CMFaxHighCom = факс верховного командования морской пехоты
+ent-CMFaxPress = факс
 ent-CMFaxPressPortable = переносной факс прессы
+ent-CMFaxPressTent = факс
+ent-CMFaxProvost = факс
+ent-CMFaxSPP = факс
+ent-CMFaxTSE = факс
+ent-CMFaxWY = факс Вестон-Ямада
+ent-RMCFaxColony = факс
+ent-RMCFaxLiaison = факс

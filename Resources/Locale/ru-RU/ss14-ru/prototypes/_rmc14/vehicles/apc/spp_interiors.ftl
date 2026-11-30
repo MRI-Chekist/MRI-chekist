@@ -1,0 +1,13 @@
+ent-VehicleSPPAPCAmmoLoader = заряжающее устройство БТР СПН
+ent-VehicleSPPAPCChassis = корпус интерьера БТР СПН
+ent-VehicleSPPAPCDoorBack = боковая дверь БТР СПН
+ent-VehicleSPPAPCDoorFront = деталь интерьера БТР СПН
+ent-VehicleSPPAPCDoorRearCenter = деталь интерьера БТР СПН
+ent-VehicleSPPAPCDriverConsole = консоль водителя БТР СПН
+ent-VehicleSPPAPCDriverConsoleBroken = консоль водителя БТР СПН (сломана)
+ent-VehicleSPPAPCDriverConsoleOff = консоль водителя БТР СПН (выкл.)
+ent-VehicleSPPAPCExitDoor = деталь интерьера БТР СПН
+ent-VehicleSPPAPCLocker = шкафчик БТР СПН
+ent-VehicleSPPAPCWeaponConsole = консоль вооружения БТР СПН
+ent-VehicleSPPAPCWeaponConsoleBroken = консоль вооружения БТР СПН (сломана)
+ent-VehicleSPPAPCWeaponConsoleOff = консоль вооружения БТР СПН (выкл.)

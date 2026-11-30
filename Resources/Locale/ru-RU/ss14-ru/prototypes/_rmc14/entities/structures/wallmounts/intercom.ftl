@@ -1,0 +1,15 @@
+ent-CMIntercomAll = интерком
+ent-CMIntercomAlpha = интерком
+ent-CMIntercomBravo = интерком
+ent-CMIntercomCharlie = интерком
+ent-CMIntercomColony = интерком
+ent-CMIntercomCommand = интерком
+ent-CMIntercomCommon = интерком
+ent-CMIntercomDelta = интерком
+ent-CMIntercomEcho = интерком
+ent-CMIntercomEngineering = интерком
+ent-CMIntercomFoxtrot = интерком
+ent-CMIntercomIntel = интерком
+ent-CMIntercomMedical = интерком
+ent-CMIntercomMilitaryPolice = интерком
+ent-CMIntercomRequisition = интерком

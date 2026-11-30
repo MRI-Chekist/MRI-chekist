@@ -1,0 +1,9 @@
+ent-RCMWallShivaFab = стена сборной постройки
+ent-RCMWallShivaIce = плиты чёрного льда
+ent-RCMWallShivaInvincibleFab = укреплённая стена сборной постройки
+ent-RCMWallShivaReinforcedFab = укреплённая стена сборной постройки
+ent-RCMWallShivaReinforcedFabBlue = стена сборной постройки
+ent-RCMWallShivaReinforcedFabOrange = стена сборной постройки
+ent-RCMWallShivaReinforcedFabPink = стена сборной постройки
+ent-RCMWallShivaReinforcedFabRed = стена сборной постройки
+ent-RCMWallShivaReinforcedFabWhite = стена сборной постройки

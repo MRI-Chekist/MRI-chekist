@@ -1,0 +1,14 @@
+ent-RMCPlatformStrata = металлический выступ
+ent-RMCPlatformStrata2Broken = уничтоженная платформа
+ent-RMCPlatformStrata3Broken = уничтоженная платформа
+ent-RMCPlatformStrataBroken = уничтоженная платформа
+ent-RMCPlatformStrataCornerSmall = угол металлического выступа
+ent-RMCPlatformStrataRock = край скалы
+ent-RMCPlatformStrataRockBroken = уничтоженный край скалы
+ent-RMCPlatformStrataRockCornerSmall = угол скалы
+ent-RMCPlatformStrataStair = металлический выступ
+ent-RMCPlatformStrataStairAlt = металлический выступ
+ent-RMCPlatformStrataThree = металлический выступ
+ent-RMCPlatformStrataThreeCornerSmall = угол металлического выступа
+ent-RMCPlatformStrataTwo = металлический выступ
+ent-RMCPlatformStrataTwoCornerSmall = угол металлического выступа

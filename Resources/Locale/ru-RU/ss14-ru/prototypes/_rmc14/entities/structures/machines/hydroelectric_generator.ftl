@@ -1,0 +1,1 @@
+ent-RMCHydroElectricGenerator = гидроэлектрогенератор

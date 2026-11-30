@@ -4,3 +4,4 @@ ent-AirAlarmFreezer = воздушная сигнализация
 ent-AirSensorFreezer = сенсор воздуха
     .desc = Воздушный сенсор. Чувствует воздух.
     .suffix = Атмосфера холодильника
+ent-GasVentPumpFreezer = вентиляция

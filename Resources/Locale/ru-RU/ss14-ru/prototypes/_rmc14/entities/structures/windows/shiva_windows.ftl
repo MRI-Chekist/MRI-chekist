@@ -1,0 +1,15 @@
+ent-CMWindowShiva = окно в поликевлоновой раме
+ent-CMWindowShivaBlue = окно в поликевлоновой раме
+ent-CMWindowShivaGrey = окно в поликевлоновой раме
+ent-CMWindowShivaIce = тонкая ледяная стена
+ent-CMWindowShivaOrange = окно в поликевлоновой раме
+ent-CMWindowShivaPink = окно в поликевлоновой раме
+ent-CMWindowShivaRed = окно в поликевлоновой раме
+ent-CMWindowShivaWhite = окно в поликевлоновой раме
+ent-RMCWindowFrameShiva = оконная рама
+ent-RMCWindowFrameShivaBlue = оконная рама
+ent-RMCWindowFrameShivaGrey = оконная рама
+ent-RMCWindowFrameShivaOrange = оконная рама
+ent-RMCWindowFrameShivaPink = оконная рама
+ent-RMCWindowFrameShivaRed = оконная рама
+ent-RMCWindowFrameShivaWhite = оконная рама

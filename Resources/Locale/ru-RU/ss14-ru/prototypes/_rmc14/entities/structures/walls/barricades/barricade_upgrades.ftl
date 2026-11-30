@@ -1,0 +1,6 @@
+ent-RMCBiohazardUpgrade = биозащитное улучшение (+ожоги)
+ent-RMCBiohazardUpgradePlasteel = биозащитное улучшение (+ожоги)
+ent-RMCBruteUpgrade = усиленное улучшение (+физический урон)
+ent-RMCBruteUpgradePlasteel = усиленное улучшение (+физический урон)
+ent-RMCExplosiveUpgrade = композитное улучшение (++взрывы, ++пули, ++огонь)
+ent-RMCExplosiveUpgradePlasteel = композитное улучшение (++взрывы, ++пули, ++огонь)

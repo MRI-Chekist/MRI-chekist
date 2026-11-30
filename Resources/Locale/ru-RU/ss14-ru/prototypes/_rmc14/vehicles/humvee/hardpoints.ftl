@@ -1,0 +1,10 @@
+ent-VehicleHumveeARCCannon = пушка ARC
+ent-VehicleHumveeARCTurret = башня «Хамви»
+ent-VehicleHumveeCannon = пушка «Хамви»
+ent-VehicleHumveeHatch = люк «Хамви»
+ent-VehicleHumveeLauncher = пусковая установка «Хамви»
+ent-VehicleHumveeOverlight = фара-искатель «Хамви»
+ent-VehicleHumveeSnowplow = снегоочиститель «Хамви»
+ent-VehicleHumveeTurret = башня «Хамви»
+ent-VehicleHumveeTurretArmed = башня «Хамви»
+ent-VehicleHumveeWheel = колесо «Хамви»

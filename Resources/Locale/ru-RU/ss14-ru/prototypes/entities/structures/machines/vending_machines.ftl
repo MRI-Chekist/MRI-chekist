@@ -122,6 +122,7 @@ ent-VendingMachineSnackTeal = Getmore Chocolate Corp
 ent-VendingMachineSoda = Прохладительные напитки Robust
     .desc = Автомат прохладительных напитков, предоставленный компанией Robust Industries, LLC.
     .suffix = Газировка
+ent-VendingMachineSovietSoda = «БОДА»
 ent-VendingMachineSpaceUp = торгомат Спейс-Ап!
     .desc = Почувствуйте настоящий взрыв вкусов.
 ent-VendingMachineStarkist = торгомат Стар-кист

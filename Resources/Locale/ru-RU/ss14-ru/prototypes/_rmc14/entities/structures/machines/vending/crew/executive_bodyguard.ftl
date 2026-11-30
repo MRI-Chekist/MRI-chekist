@@ -1,0 +1,2 @@
+ent-ColMarTechGearRackExecutiveBodyguard = стойка снаряжения телохранителя руководства
+ent-ColMarTechWardrobeExecutiveBodyguard = стойка одежды телохранителя руководства

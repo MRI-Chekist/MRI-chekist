@@ -1,0 +1,11 @@
+ent-VehicleSPPTankArtilleryModule = артиллерийский модуль СПН
+ent-VehicleSPPTankCupola = командирская башенка T60P3M
+ent-VehicleSPPTankFlareModule = модуль фальшфейеров СПН
+ent-VehicleSPPTankHJ35TLauncher = пусковая установка HJ35T
+ent-VehicleSPPTankOverdriveEnhancer = форсирующий усилитель СПН
+ent-VehicleSPPTankP17702 = роторная пушка P-17702
+ent-VehicleSPPTankRailgun = рельсотрон СПН
+ent-VehicleSPPTankReactiveArmor = динамическая защита
+ent-VehicleSPPTankRocketLauncher = дымовая установка СПН
+ent-VehicleSPPTankTurret = башня танка СПН
+ent-VehicleSPPTankWarningArray = комплекс оповещения СПН

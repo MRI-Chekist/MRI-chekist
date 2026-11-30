@@ -1,0 +1,15 @@
+ent-RMCPropDogcatchersuit = витрина M5X «Обезьяна» Вестон-Ямада
+ent-RMCPropDropshipdamage = повреждение десантного корабля
+ent-RMCPropFactoryConveyer = большая конвейерная лента
+ent-RMCPropFactoryRoboticArm = роботизированная рука
+ent-RMCPropFactoryRoboticArm2 = роботизированная рука
+ent-RMCPropFireHydrantBlue = пожарный гидрант
+ent-RMCPropFireHydrantGrey = пожарный гидрант
+ent-RMCPropFireHydrantRed = пожарный гидрант
+ent-RMCPropFireHydrantwhite = пожарный гидрант
+ent-RMCPropGiantXenoCryo = камера содержания колоссального образца
+ent-RMCPropHybrisaPole = столб
+ent-RMCPropInertEgg = странное яйцо
+ent-RMCPropPowerTransformer = силовой трансформатор
+ent-RMCPropSlotmachineIdle = игровой автомат «однорукий бандит»
+ent-RMCPropSlotmachinebroken = игровой автомат «однорукий бандит»

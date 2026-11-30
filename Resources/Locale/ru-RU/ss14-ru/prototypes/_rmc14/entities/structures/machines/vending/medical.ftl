@@ -1,0 +1,12 @@
+ent-CMMedilinkSupplyPort = порт снабжения «Медилинк»
+ent-CMVendorBlood = раздатчик крови «Авант»
+ent-CMVendorChemistry = «Вестон-Ямада-Хим Плюс»
+ent-CMVendorMedical = «Вестон-Ямада-Мед Плюс»
+ent-CMVendorMedicalAllAccess = «Вестон-Ямада-Мед Плюс»
+ent-ColMarTechMarineMedical = медицинский автомат морпехов ASRS
+ent-ColMarTechMarineMedicalPowered = медицинский автомат морпехов ASRS
+ent-RMCBobdaMed = «БобдаМед»
+ent-RMCMedilinkSupplyPortGrey = порт снабжения «Медилинк»
+ent-RMCNanoMed = «КвикМед»
+ent-RMCNanoMedLimited = «КвикМед»
+ent-RMCVendorMedicalPVE = «Вестон-Ямада-Мед Плюс»

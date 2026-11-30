@@ -1,0 +1,1 @@
+ent-RMCBarricadeSnow = снежная баррикада

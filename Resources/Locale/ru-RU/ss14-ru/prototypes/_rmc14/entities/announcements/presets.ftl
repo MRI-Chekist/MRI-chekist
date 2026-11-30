@@ -1,0 +1,1 @@
+ent-RMCAnnouncementXenoQueen = Королева

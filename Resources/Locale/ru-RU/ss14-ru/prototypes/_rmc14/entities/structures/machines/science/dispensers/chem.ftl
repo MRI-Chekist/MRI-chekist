@@ -1,0 +1,9 @@
+ent-RMCChemDispenserCorpsmanMedbay = химический раздатчик под давлением
+ent-RMCChemDispenserGround = химический раздатчик
+ent-RMCChemDispenserMedbay = химический раздатчик
+ent-RMCChemDispenserOCP = химический раздатчик
+ent-RMCChemDispenserResearch = химический раздатчик
+ent-RMCChemStorageGround = система хранения химикатов
+ent-RMCChemStorageMedbay = система хранения химикатов
+ent-RMCChemStorageOCP = система хранения химикатов
+ent-RMCChemStorageResearch = система хранения химикатов

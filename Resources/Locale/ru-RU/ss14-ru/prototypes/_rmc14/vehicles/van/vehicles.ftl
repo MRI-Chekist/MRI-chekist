@@ -1,0 +1,9 @@
+ent-VehicleBoxVan = грузовой фургон
+ent-VehicleCLFVan = фургон ФОК
+ent-VehiclePizzaVan = фургон с пиццей
+ent-VehicleSPPVan = фургон СПН
+ent-VehicleSPPVanArmed = фургон СПН (вооружённый)
+ent-VehicleSPPVanLogistics = фургон СПН (логистика)
+ent-VehicleSPPVanMedical = фургон СПН (медицинский)
+ent-VehicleSPPVanPrisoner = фургон СПН (для заключённых)
+ent-VehicleVan = фургон

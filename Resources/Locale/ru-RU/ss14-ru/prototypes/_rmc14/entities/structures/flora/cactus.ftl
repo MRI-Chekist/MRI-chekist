@@ -1,0 +1,12 @@
+ent-RMCCacti1 = кактусы
+ent-RMCCacti10 = кактусы
+ent-RMCCacti11 = кактусы
+ent-RMCCacti12 = кактусы
+ent-RMCCacti2 = кактусы
+ent-RMCCacti7 = кактус
+ent-RMCCacti8 = кактус
+ent-RMCCacti9 = кактусы
+ent-RMCCactus = кактус
+ent-RMCCactus1 = кактус
+ent-RMCCactus2 = кактусы
+ent-RMCCactus3 = кактусы

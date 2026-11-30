@@ -1,0 +1,14 @@
+ent-CMFence = забор
+ent-RMCFenceAlt = забор
+ent-RMCFenceAltBroken = сломанный забор
+ent-RMCFenceBroken = сломанный забор
+ent-RMCFenceDarkAlt = забор
+ent-RMCFenceDarkAltBroken = сломанный забор
+ent-RMCFenceHybrisa = забор
+ent-RMCFenceHybrisaBroken = сломанный забор
+ent-RMCFenceHybrisaElectric = забор
+ent-RMCFenceHybrisaElectricBroken = сломанный забор
+ent-RMCFenceOvergrown = заросший забор
+ent-RMCFenceOvergrownBroken = сломанный заросший забор
+ent-RMCFenceSPP = забор
+ent-RMCFenceSPPBroken = сломанный забор

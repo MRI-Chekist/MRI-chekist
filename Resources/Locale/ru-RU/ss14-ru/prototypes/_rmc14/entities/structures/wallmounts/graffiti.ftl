@@ -1,0 +1,1 @@
+ent-CMGraffitiYellowSign = странный символ

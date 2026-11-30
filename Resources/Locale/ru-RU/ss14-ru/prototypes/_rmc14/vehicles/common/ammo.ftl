@@ -1,3 +1,14 @@
+ent-VehicleAmmoBoxAceAutocannon = ящик боеприпасов автопушки ACE
+ent-VehicleAmmoBoxCupola = ящик боеприпасов командирской башенки
+ent-VehicleAmmoBoxDragonFlameTank = огнемётный бак DRGN
+ent-VehicleAmmoBoxFlareLauncher = ящик боеприпасов установки фальшфейеров
+ent-VehicleAmmoBoxFrontal = ящик боеприпасов лобовой пушки
+ent-VehicleAmmoBoxGrenadeLauncher = ящик боеприпасов гранатомёта
+ent-VehicleAmmoBoxLTAA = ящик боеприпасов LTAA
+ent-VehicleAmmoBoxLTBCannon = ящик боеприпасов орудия LTB
+ent-VehicleAmmoBoxRERotaryCannon = ящик боеприпасов роторной пушки RE700
+ent-VehicleAmmoBoxRocketLauncher = ящик боеприпасов ракетной установки
+ent-VehicleAmmoBoxSmokeLauncher = ящик боеприпасов дымовой установки
 ent-VehicleBulletAPCFrontCannon10x50mm = пуля (10x50mm)
 ent-VehicleBulletAPCFrontalCannon10x50mm = пуля (10x50mm)
 ent-VehicleBulletBoyarsDualCannon10x50mm = пуля (10x50mm)

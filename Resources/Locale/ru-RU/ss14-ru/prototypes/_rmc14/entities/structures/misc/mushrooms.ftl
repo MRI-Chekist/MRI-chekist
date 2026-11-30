@@ -1,0 +1,10 @@
+ent-RMCGlowshroom = светящийся гриб
+ent-RMCGlowshroom0 = светящийся гриб
+ent-RMCGlowshroom1 = светящийся гриб
+ent-RMCGlowshroom2 = светящийся гриб
+ent-RMCGlowshroom3 = светящийся гриб
+ent-RMCMushroom = мухомор
+ent-RMCMushroom1 = пухлый шлемовик
+ent-RMCMushroom2 = ангел смерти
+ent-RMCMushroom3 = лисички
+ent-RMCMushroom4 = шапка свободы

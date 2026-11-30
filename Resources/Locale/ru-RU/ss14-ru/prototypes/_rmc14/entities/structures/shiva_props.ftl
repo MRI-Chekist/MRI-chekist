@@ -1,0 +1,10 @@
+ent-RMCPropCocoon1 = кокон
+ent-RMCPropCocoon2 = кокон
+ent-RMCPropCocoon3 = кокон
+ent-RMCPropCocoonLarge1 = кокон
+ent-RMCPropCocoonLarge2 = кокон
+ent-RMCPropCocoonLarge3 = кокон
+ent-RMCPropGroundWire = заземляющий провод
+ent-RMCPropLawnFlamingo = садовый фламинго
+ent-RMCPropLawnFlamingoFestive = праздничный садовый фламинго
+ent-RMCPropLawnFlamingoSnow = садовый фламинго

@@ -1,0 +1,14 @@
+ent-Bedroll = спальный мешок
+ent-BedrollFolded = спальный мешок
+ent-CMBed = кровать
+ent-RMCBedAlien = инопланетная кровать
+ent-RMCBedAlt = кровать
+ent-RMCBedBunk = чёрная двухъярусная кровать
+ent-RMCBedBunkBlue = синяя двухъярусная кровать
+ent-RMCBedBunkBrown = коричневая двухъярусная кровать
+ent-RMCBedBunkGreen = зелёная двухъярусная кровать
+ent-RMCBedBunkGreenUnanchored = зелёная двухъярусная кровать
+ent-RMCBedBunkNoSheets = двухъярусная кровать
+ent-RMCBedBunkRed = красная двухъярусная кровать
+ent-RMCBedDingy = кровать
+ent-RMCBedPsych = кровать

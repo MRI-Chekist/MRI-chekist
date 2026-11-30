@@ -1,0 +1,11 @@
+ent-RMCRotaryPhone = дисковый телефон
+ent-RMCRotaryPhoneAdmin = дисковый телефон
+ent-RMCRotaryPhoneCommandTent = командная палатка
+ent-RMCRotaryPhoneCorrespondentTent = палатка корреспондента
+ent-RMCRotaryPhoneMPTent = палатка военной полиции
+ent-RMCRotaryPhoneMessTent = палатка столовой
+ent-RMCRotaryPhoneReqTent = палатка снабжения
+ent-RMCRotaryPhoneWallmount = настенный телефон
+ent-RMCRotaryPhoneWallmountAdmin = настенный телефон
+ent-RMCTelephone = телефон
+ent-RMCTelephoneScout = микрофон шлема

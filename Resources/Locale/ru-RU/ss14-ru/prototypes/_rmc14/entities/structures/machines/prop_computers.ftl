@@ -1,0 +1,10 @@
+ent-RMCDropshipWeaponsConsoleProp = управление вооружением десантного корабля
+ent-RMCIdentificationComputer = идентификационный компьютер
+ent-RMCPersonalDesktop = персональный компьютер
+ent-RMCPropCommunicationsConsole = консоль связи
+ent-RMCPropCommunicationsConsoleAlt = консоль связи
+ent-RMCSecurityCameraConsole = консоль камер наблюдения
+ent-RMCSecurityRecordsConsole = записи охраны
+ent-RMCSecurityRecordsConsoleAlt = записи охраны
+ent-RMCStationAlertComputer = компьютер тревог станции
+ent-RMCSystemsComputer = компьютер систем
