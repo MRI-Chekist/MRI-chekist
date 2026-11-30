@@ -1,7 +1,9 @@
 ﻿using Content.Shared.CharacterInfo;
 using Content.Shared.Objectives;
+using Content.Shared.Roles; // MRI
 using Robust.Client.Player;
 using Robust.Client.UserInterface;
+using Robust.Shared.Prototypes; // MRI
 
 namespace Content.Client.CharacterInfo;
 
@@ -32,7 +34,7 @@ public sealed class CharacterInfoSystem : EntitySystem
     private void OnCharacterInfoEvent(CharacterInfoEvent msg, EntitySessionEventArgs args)
     {
         var entity = GetEntity(msg.NetEntity);
-        var data = new CharacterData(entity, msg.JobTitle, msg.Objectives, msg.Briefing, Name(entity));
+        var data = new CharacterData(entity, msg.JobTitle, msg.Objectives, msg.Briefing, Name(entity)) { JobId = msg.JobId }; // MRI
 
         OnCharacterUpdate?.Invoke(data);
     }
@@ -50,7 +52,10 @@ public sealed class CharacterInfoSystem : EntitySystem
         Dictionary<string, List<ObjectiveInfo>> Objectives,
         string? Briefing,
         string EntityName
-    );
+    )
+    {
+        public ProtoId<JobPrototype>? JobId { get; init; } // MRI
+    }
 
     /// <summary>
     /// Event raised to get additional controls to display in the character info menu.
