@@ -6,3 +6,4 @@ ent-RMCDiskData5 = диск
 ent-RMCDiskData6 = диск
 ent-RMCDiskData7 = диск
 ent-RMCNukeDisk = диск ядерной аутентификации
+    .desc = Лучше храните его надёжно.

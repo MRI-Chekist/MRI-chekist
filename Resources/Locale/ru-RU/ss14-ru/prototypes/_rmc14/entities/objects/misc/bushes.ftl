@@ -1,4 +1,5 @@
 ent-RMCAlienBush1 = странное дерево
+    .desc = Какое-то странное инопланетное дерево. Сочится болезненно-жёлтым соком.
 ent-RMCBusha1 = куст
 ent-RMCBusha2 = куст
 ent-RMCBusha3 = куст
@@ -83,8 +84,11 @@ ent-RMCRock05 = камни
 ent-RMCRock06 = камни
 ent-RMCRock07 = камни
 ent-RMCStump1 = пень
+    .desc = Когда-то здесь было дерево.
 ent-RMCStump2 = пень
+    .desc = Когда-то здесь было дерево.
 ent-RMCStump3 = пень
+    .desc = Когда-то здесь было дерево.
 ent-RMCbushsnowa1 = куст
 ent-RMCbushsnowa2 = куст
 ent-RMCbushsnowa3 = куст

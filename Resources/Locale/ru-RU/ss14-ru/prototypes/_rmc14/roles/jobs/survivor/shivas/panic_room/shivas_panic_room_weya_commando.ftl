@@ -1,7 +1,11 @@
 ent-CMArmorM4PMCCommandoSurvivorFilled = повреждённая броня коммандос MY7
 ent-CMFirstAidKitFilledCommando = аптечка первой помощи
+    .desc = Аптечка на случай, когда бо-бо всерьёз. С медицинской подготовкой её можно уложить в рюкзак.
 ent-CMMedicalUpgradeKitFilledCommando = набор медицинского улучшения
+    .desc = Улучшенные наборы от травм и ожогов для тяжёлых ран.
 ent-RMCBeltPMCFilledCommando = разгрузка для боеприпасов M305
 ent-RMCSatchelPMCCommandoFilled = боевой рюкзак коммандос Вестон-Ямада
 ent-RMCSurgicalCaseFilledCommandoElite = хирургический кейс
+    .desc = Медицинский кейс для основных хирургических инструментов.
 ent-RMCSyringeCaseFilledCommando = футляр для шприцев
+    .desc = Медицинский футляр для шприцев и бутылочек.

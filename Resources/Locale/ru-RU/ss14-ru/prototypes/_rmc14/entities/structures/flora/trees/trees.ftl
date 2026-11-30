@@ -1,4 +1,5 @@
 ent-RMCAlienTree01 = странное дерево
+    .desc = Какое-то странное инопланетное дерево. Сочится болезненно-жёлтым соком.
 ent-RMCFloraTree01 = дерево
 ent-RMCFloraTree02 = дерево
 ent-RMCFloraTree03 = дерево

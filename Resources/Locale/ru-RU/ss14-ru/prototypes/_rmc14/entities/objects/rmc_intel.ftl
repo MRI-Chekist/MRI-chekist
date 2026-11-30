@@ -7,6 +7,7 @@ ent-RMCIntelPaperScrap = клочок бумаги
 ent-RMCIntelProgressReport = отчёт о ходе работ
 ent-RMCIntelRetrieveAutopsyScanner = сканер вскрытия
 ent-RMCIntelRetrieveHealthAnalyzer = анализатор здоровья HF2
+    .desc = Ручной сканер тела, определяющий жизненные показатели. На передней панели — основные сведения о состоянии.
 ent-RMCIntelRetrieveMassSpectrometer = улучшенный масс-спектрометр
 ent-RMCIntelRetrieveReagentScanner = улучшенный сканер реагентов
 ent-RMCIntelTechTree = древо технологий разведки

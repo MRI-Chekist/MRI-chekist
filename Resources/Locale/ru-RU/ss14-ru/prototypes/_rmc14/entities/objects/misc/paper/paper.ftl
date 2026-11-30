@@ -1,9 +1,17 @@
 ent-CMPaper = бумага
+    .desc = Лист белой бумаги.
 ent-CMPaperAlmayerStorage = записка из аварийного хранилища «Алмайера»
+    .desc = Лист белой бумаги.
 ent-CMPaperJudgement = приговор
+    .desc = Лист белой бумаги.
 ent-RMCPaperAegisInfoFax = передача верховного командования
+    .desc = Лист белой бумаги.
 ent-RMCPaperAegisLobbyInfoFax = передача верховного командования
+    .desc = Лист белой бумаги.
 ent-RMCPaperBodyguardInstructions = инструкция телохранителя руководства (читать обязательно)
+    .desc = Лист белой бумаги.
 ent-RMCPaperRequisitionInvoice = накладная снабжения
 ent-RMCPaperWeYa = официальный документ Вестон-Ямада
+    .desc = Лист белой бумаги.
 ent-RMCPaperWeYaLiaison = документ Вестон-Ямада
+    .desc = Лист белой бумаги.

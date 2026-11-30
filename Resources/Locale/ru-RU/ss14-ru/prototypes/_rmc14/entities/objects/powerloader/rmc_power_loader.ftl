@@ -1,6 +1,12 @@
 ent-RMCMechPowerLoader = погрузчик LU-50
+    .desc = Старая модель, обновлённая Вестон-Ямада: на складах, стройках и военных кораблях повсюду.
 ent-RMCMechPowerLoaderBlue = погрузчик LU-52
+    .desc = Современная модель, превосходящая старые: когда-то стояла в нарядных портах и комплексах.
 ent-RMCMechPowerLoaderGreen = погрузчик LU-43
+    .desc = Очень старая, но проверенная модель: на складах, стройках и военных кораблях повсюду.
 ent-RMCMechPowerLoaderWreckage = обломки погрузчика LU-50
+    .desc = Останки невезучего погрузчика. Починить уже нельзя.
 ent-RMCMechPowerLoaderWreckageBlue = обломки погрузчика LU-52
+    .desc = Обломки погрузчика LU-52.
 ent-RMCMechPowerLoaderWreckageGreen = обломки погрузчика LU-43
+    .desc = Обломки погрузчика LU-43.

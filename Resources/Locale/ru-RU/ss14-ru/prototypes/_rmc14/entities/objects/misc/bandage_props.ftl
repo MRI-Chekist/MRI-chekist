@@ -1,9 +1,17 @@
 ent-RMCDirtBandageProp = грязные бинты
+    .desc = Использованный бинт.
 ent-RMCDirtBandageProp2 = грязные бинты
+    .desc = Использованный бинт.
 ent-RMCDirtBandageProp3 = грязные бинты
+    .desc = Использованный бинт.
 ent-RMCDirtBandageProp4 = грязные бинты
+    .desc = Использованный бинт.
 ent-RMCDirtBandageProp5 = грязные бинты
+    .desc = Использованный бинт.
 ent-RMCDirtBandageProp6 = грязные бинты
+    .desc = Использованный бинт.
 ent-RMCDirtBandageProp7 = грязные бинты
+    .desc = Использованный бинт.
 ent-RMCDirtBandageProp8 = грязные бинты
+    .desc = Использованный бинт.
 ent-RMCPaperScrapProp = клочок бумаги

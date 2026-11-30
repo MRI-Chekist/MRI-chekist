@@ -1,5 +1,10 @@
 ent-VehicleTankArmorBallistic = противопульная броня
+    .desc = Противопульные бронеплиты танка.
 ent-VehicleTankArmorCaustic = противокислотная броня
+    .desc = Кислотостойкие бронеплиты танка.
 ent-VehicleTankArmorConcussive = противовзрывная броня
+    .desc = Противовзрывные бронеплиты танка.
 ent-VehicleTankArmorPaladin = броня «Паладин»
+    .desc = Бронеплиты «Паладин» для танка.
 ent-VehicleTankSnowplow = снегоочиститель танка
+    .desc = Усиленный снегоочиститель для танка.

@@ -1,5 +1,10 @@
 ent-RMCFork = вилка
+    .desc = Вилка. Острая.
 ent-RMCForkPlastic = пластиковая вилка
+    .desc = Ура, мыть ничего не надо.
 ent-RMCRollingPin = скалка
+    .desc = Ею вырубают бармена.
 ent-RMCSpoon = ложка
+    .desc = Ложка. В ней видно ваше перевёрнутое лицо.
 ent-RMCSpoonPlastic = пластиковая ложка
+    .desc = Пластиковая ложка. Скукота.

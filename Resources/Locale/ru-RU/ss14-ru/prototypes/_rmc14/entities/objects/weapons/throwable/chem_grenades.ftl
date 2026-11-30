@@ -1,7 +1,11 @@
 ent-RMCBeakerMetalFoamAluminum = мензурка
+    .desc = Мензурка. Вмещает до 60 единиц.
 ent-RMCBeakerMetalFoamingAgent = мензурка
+    .desc = Мензурка. Вмещает до 60 единиц.
 ent-RMCBeakerWeedkillerPhosphorus = мензурка
+    .desc = Мензурка. Вмещает до 60 единиц.
 ent-RMCBeakerWeedkillerPlantBGone = мензурка
+    .desc = Мензурка. Вмещает до 60 единиц.
 ent-RMCChemicalPayloadMetalFoam = заряд металлопены
     .desc = Химический заряд. Есть место для двух мензурок.
 ent-RMCChemicalPayloadWeedkiller = заряд гербицида
