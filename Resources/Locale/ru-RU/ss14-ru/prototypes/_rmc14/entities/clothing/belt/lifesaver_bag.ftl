@@ -1,7 +1,9 @@
 ent-CMBeltMedicBag = сумка спасателя M276
 ent-RMCBeltMedicBagERTFilled = сумка спасателя M276
 ent-RMCBeltMedicBagNV = сумка спасателя M276-B
+    .desc = M276-B — нештатный вариант сумки спасателя M276 КМП ООН. Буква B — за меньший размер благодаря новой форме и лучшие материалы: содержимое не пострадает в густых зарослях.
 ent-RMCBeltMedicBagNVFilledPartial = сумка спасателя M276-B
+    .desc = M276-B — нештатный вариант сумки спасателя M276 КМП ООН. Буква B — за меньший размер благодаря новой форме и лучшие материалы: содержимое не пострадает в густых зарослях.
 ent-RMCBeltMedicBagPMC = медицинская сумка WY-TM625
 ent-RMCBeltMedicBagPMCFilled = медицинская сумка WY-TM625
 ent-RMCBeltMedicBagSPP = сумка спасателя Type 41

@@ -1,4 +1,4 @@
-ent-RMCAttachmentBarrelCharger = заряжатель ствола
+ent-RMCAttachmentBarrelCharger = усилитель ствола
     .desc = Удлинитель ствола с особой нарезкой, подходит к дулу большинства ружей. Сильно повышает урон, но снижает скорострельность.
 ent-RMCAttachmentBarrelMar50 = ствол MAR-50
     .desc = Тяжёлый ствол.

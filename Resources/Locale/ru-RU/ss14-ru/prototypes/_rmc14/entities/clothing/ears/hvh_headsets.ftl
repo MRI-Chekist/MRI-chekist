@@ -1,5 +1,10 @@
 ent-RMCHeadsetHvHWeYaPMC = корпоративная гарнитура Вестон-Ямада
+    .desc = Особая гарнитура сотрудников корпорации.
 ent-RMCHeadsetHvHWeYaPMCCommando = гарнитура коммандос Вестон-Ямада
+    .desc = Особая гарнитура неопознанных бойцов.
 ent-RMCHeadsetHvHWeYaPMCEngineer = гарнитура PMC-CCT
+    .desc = Особая гарнитура сотрудников корпорации.
 ent-RMCHeadsetHvHWeYaPMCLeader = гарнитура PMC-CMD
+    .desc = Особая гарнитура сотрудников корпорации.
 ent-RMCHeadsetHvHWeYaPMCMedic = гарнитура PMC-MED
+    .desc = Особая гарнитура сотрудников корпорации.

@@ -1,5 +1,5 @@
 ent-RMCCartridge7x45mm = гвоздь (7x45mm)
-ent-RMCMagazineSMGNailgun = магазин nailgun (7x45mm)
+ent-RMCMagazineSMGNailgun = магазин гвоздомёта (7x45mm)
     .desc = Большой магазин крупных пласталевых гвоздей. Увы, они слишком дороги для большинства военных проектов и нужны лишь на некоторых стройках.
 ent-RMCNail7x45mm = базовая пуля
 ent-WeaponNailgun = гвоздомёт

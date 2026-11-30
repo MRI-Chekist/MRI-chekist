@@ -1,5 +1,10 @@
 ent-RMCEncryptionKeyBureau = ключ шифрования бюро
+    .desc = Ключ шифрования для радиогарнитуры.
 ent-RMCEncryptionKeyBureauDamaged = повреждённый ключ шифрования бюро
+    .desc = Ключ шифрования для радиогарнитуры.
 ent-RMCEncryptionKeyDukes = ключ шифрования Дюка
+    .desc = Ключ шифрования для радиогарнитуры.
 ent-RMCEncryptionKeyERT = ключ шифрования ОБР
+    .desc = Ключ шифрования для радиогарнитуры.
 ent-RMCEncryptionKeyMarineNV = колониальный ключ шифрования морпехов
+    .desc = Ключ шифрования для радиогарнитуры.
