@@ -1,0 +1,1 @@
+ent-SpawnPointPirates = спавнер пират

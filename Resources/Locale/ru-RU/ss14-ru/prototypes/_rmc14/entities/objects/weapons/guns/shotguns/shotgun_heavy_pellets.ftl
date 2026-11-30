@@ -1,0 +1,10 @@
+ent-RMCPelletHeavyShotgunBeanbag = тяжёлая травматическая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
+ent-RMCPelletHeavyShotgunBuckshot = тяжёлая картечь
+    .desc = Если вы это видите, вы, наверное, мертвы!
+ent-RMCPelletHeavyShotgunFlechette = тяжёлый патрон с флешеттами
+    .desc = Если вы это видите, вы, наверное, мертвы!
+ent-RMCPelletHeavyShotgunIncendiaryBuckshot = патрон с картечью «Драконье дыхание»
+    .desc = Если вы это видите, вы, наверное, мертвы!
+ent-RMCPelletHeavyShotgunSlug = тяжёлая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!

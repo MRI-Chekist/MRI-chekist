@@ -1,0 +1,17 @@
+rmc-neuro-tired = Всё тело немеет, вы быстро выбиваетесь из сил!
+rmc-neuro-numb = Тело начинает неметь, вы не чувствуете пальцев!
+rmc-neuro-where = Зачем я здесь?
+rmc-neuro-very-numb = Всё тело онемело!
+rmc-neuro-erratic = Вы замечаете, что движения стали беспорядочными!
+rmc-neuro-panic = Онемение охватывает тело, и вы паникуете!
+rmc-neuro-sting = Глаза жжёт, вы ничего не видите!
+rmc-neuro-what = Что я делаю?
+rmc-neuro-hearing = Слух угасает, вы ничего не слышите!
+rmc-neuro-pain = Живот пронзает острая боль!
+rmc-neuro-agh = ВСЁ БОЛИТ!! А-А-А!!!
+rmc-neuro-so-numb = Всё тело онемело, вы ничего не чувствуете!
+rmc-neuro-limbs = Вы совсем не чувствуете конечностей!
+rmc-neuro-think = В голове пусто, вы ни о чём не можете думать!
+rmc-stumble = Вы спотыкаетесь!
+rmc-stumble-others = { CAPITALIZE($victim) } в замешательстве оступается!
+rmc-bloodcough = Вы кашляете кровью!

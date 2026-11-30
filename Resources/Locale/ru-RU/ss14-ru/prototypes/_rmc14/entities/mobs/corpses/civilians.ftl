@@ -1,0 +1,1 @@
+ent-RMCGuidebookCorpseColonistBurst = мёртвый колонист

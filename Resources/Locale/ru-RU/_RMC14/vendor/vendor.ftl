@@ -1,0 +1,35 @@
+cm-vending-machine-wrong-card = Карта принадлежит другому владельцу.
+cm-vending-machine-access-denied = Доступ запрещён.
+cm-vending-machine-specialist-max = Этот набор уже взят.
+rmc-vending-machine-supply-link-connected = [color=green]Подключена линия снабжения.[/color]
+rmc-vending-machine-can-hack = Похоже, этот можно взломать [color=cyan]тюнером доступа[/color] и снять ограничения доступа.
+rmc-vending-machine-cannot-hack = Вам не удаётся взломать ограничения доступа: { THE($vendor) }.
+rmc-vending-machine-hack-no-skill = Вы не понимаете, как перенастроить доступ: { THE($vendor) }
+rmc-vending-machine-hack-start = Вы начинаете перенастраивать доступ: { THE($vendor) }
+rmc-vending-machine-hack-finish-remove = Вы сняли ограничения доступа: { THE($vendor) }
+rmc-vending-machine-hack-finish-restore = Вы вернули ограничения доступа: { THE($vendor) }
+rmc-vendor-points-token-redeem = Вы вставляете { THE($token) } в { THE($vendor) }. На ваш счёт начислено очков: { $points }.
+rmc-vendor-points-token-wrong-vendor = { CAPITALIZE(THE($token)) } не подходит к { THE($vendor) }.
+rmc-vending-machine-restock-bulk-verb = Пополнить из контейнера
+rmc-vending-machine-restock-single-verb = Сдать предмет
+rmc-vending-machine-restock-empty = { CAPITALIZE(THE($container)) }: пусто.
+rmc-vending-machine-restock-start = Вы начинаете пополнять { THE($vendor) } припасами из { THE($container) }.
+rmc-vending-machine-restock-finish = Вы закончили пополнять { THE($vendor) }.
+rmc-vending-machine-restock-item-finish = Вы сдаёте в { THE($vendor) }: { THE($item) }.
+rmc-vending-machine-restock-item-full = { CAPITALIZE(THE($vendor)) }: { THE($item) } уже полный запас!
+rmc-vending-machine-restock-item-invalid = { CAPITALIZE(THE($item)) }: нельзя сдать обратно.
+rmc-vending-machine-restock-gun-loaded = { CAPITALIZE(THE($gun)) }: оружие заряжено. Разрядите его, прежде чем сдавать.
+rmc-vending-machine-restock-gun-attachments = { CAPITALIZE(THE($gun)) }: стоят нестандартные насадки. Снимите их, прежде чем сдавать.
+rmc-vending-machine-restock-mag-not-full = { CAPITALIZE(THE($mag)) }: магазин не полон. Снарядите его, прежде чем сдавать.
+rmc-vending-machine-restock-storage-not-empty = { CAPITALIZE(THE($item)) }: внутри что-то есть. Опустошите, прежде чем сдавать.
+rmc-vending-machine-restock-machete-holster-empty = { CAPITALIZE(THE($item)) }: пусто. Чтобы сдать, внутри должно быть мачете.
+rmc-vending-machine-restock-box-not-full = { CAPITALIZE(THE($item)) }: не полон. Заполните до конца, прежде чем сдавать.
+rmc-vending-machine-restock-flamer-tank-wrong-fuel = { CAPITALIZE(THE($item)) }: нестандартное топливо. Внутри должен быть только стандартный напалм.
+rmc-vending-machine-restock-flamer-tank-not-full = { CAPITALIZE(THE($item)) }: не полон. Заполните до конца, прежде чем сдавать.
+rmc-vending-machine-restock-flare-pack-not-full = { CAPITALIZE(THE($item)) }: не полон. Заполните сигнальными ракетами, прежде чем сдавать.
+rmc-vending-machine-restock-flare-spent = В { THE($item) } часть ракет уже использована. Сдать можно только с неиспользованными.
+rmc-vending-machine-restock-cassette-player-has-tape = { CAPITALIZE(THE($item)) }: внутри кассета. Выньте её, прежде чем сдавать.
+rmc-vending-machine-restock-blood-pack-not-full = { CAPITALIZE(THE($item)) }: не полон. Заполните до конца, прежде чем сдавать.
+rmc-vending-machine-restock-refillable-not-full = { CAPITALIZE(THE($item)) }: не полон. Заправьте в раздатчике, прежде чем сдавать.
+rmc-vending-machine-restock-power-cell-missing = { CAPITALIZE(THE($item)) }: чтобы сдать, нужна батарея внутри.
+rmc-vending-machine-restock-power-cell-not-charged = { CAPITALIZE(THE($item)) }: батарея должна быть полностью заряжена, прежде чем сдавать.

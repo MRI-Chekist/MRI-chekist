@@ -1,0 +1,12 @@
+ent-RMCStructureLattice = решётчатый каркас
+    .desc = Как арматура, только в космосе.
+ent-RMCStructureLatticeB = решётчатый каркас
+    .desc = Как арматура, только в космосе.
+ent-RMCStructureLatticeC = решётчатый каркас
+    .desc = Как арматура, только в космосе.
+ent-RMCStructureLatticeDouble = решётчатый каркас
+    .desc = Как арматура, только в космосе.
+ent-RMCStructureLatticeDoubleB = решётчатый каркас
+    .desc = Как арматура, только в космосе.
+ent-RMCStructureLatticeDoubleC = решётчатый каркас
+    .desc = Как арматура, только в космосе.

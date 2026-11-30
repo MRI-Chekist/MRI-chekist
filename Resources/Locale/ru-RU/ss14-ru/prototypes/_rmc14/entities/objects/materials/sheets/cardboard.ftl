@@ -1,0 +1,10 @@
+ent-RMCSheetCardboard = картон
+    .desc = Лист материала, на станции годится на многое.
+ent-RMCSheetCardboard1 = картон
+    .desc = Лист материала, на станции годится на многое.
+ent-RMCSheetCardboard10 = картон
+    .desc = Лист материала, на станции годится на многое.
+ent-RMCSheetCardboard25 = картон
+    .desc = Лист материала, на станции годится на многое.
+ent-RMCSheetCardboard30 = картон
+    .desc = Лист материала, на станции годится на многое.

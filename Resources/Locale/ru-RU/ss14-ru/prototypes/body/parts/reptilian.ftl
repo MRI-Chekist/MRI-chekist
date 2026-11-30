@@ -1,0 +1,10 @@
+ent-HeadReptilian = голова унатха
+ent-LeftArmReptilian = левая рука унатха
+ent-LeftFootReptilian = левая ступня унатха
+ent-LeftHandReptilian = левая кисть унатха
+ent-LeftLegReptilian = левая нога унатха
+ent-RightArmReptilian = правая рука унатха
+ent-RightFootReptilian = правая ступня унатха
+ent-RightHandReptilian = правая кисть унатха
+ent-RightLegReptilian = правая нога унатха
+ent-TorsoReptilian = туловище унатха

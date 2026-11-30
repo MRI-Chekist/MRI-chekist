@@ -1,0 +1,10 @@
+ent-LootSpawnerArmory = спавнер лут оружейная
+    .suffix = Оружие, Броня
+ent-LootSpawnerArmoryArmorOnly = спавнер лут оружейная
+    .suffix = Броня
+ent-LootSpawnerArmoryGunsOnly = спавнер лут оружейная
+    .suffix = Оружие
+ent-LootSpawnerSecurity = спавнер лут СБ
+    .suffix = Снаряжение, Лучше
+ent-LootSpawnerSecurityBasic = спавнер лут СБ
+    .suffix = Снаряжение, Простое

@@ -1,0 +1,37 @@
+rmc-ghost-role-information-clf-rules =
+    Вы [color=red][bold]боец ФОК[/bold][/color]. Вы враждебны морпехам, если не сказано иное.
+    Вы не помните прошлую жизнь и ничего из того, что узнали призраком.
+    Общие знания об игре помнить можно: как готовить, как пользоваться предметами и т. п.
+    Вам [color=red]ЗАПРЕЩЕНО[/color] помнить имя, внешность и прочее о своём прошлом персонаже.
+rmc-ghost-role-information-clf-description = Выбейте морпехов из этого пространства — за свободные колонии!
+rmc-ghost-role-information-clf-pve-description = Выполняйте приказы командования как можно лучше. За свободные колонии!
+rmc-ghost-role-clf-cell-commander = Командир ячейки ФОК (враждебен)
+rmc-clf-cell-commander = Командир ячейки
+rmc-job-prefix-clf-cell-commander = CMDR
+rmc-ghost-role-clf-cell-leader = Лидер ячейки ФОК (враждебен)
+rmc-clf-cell-leader = Лидер ячейки
+rmc-job-prefix-clf-cell-leader = CMDR
+rmc-ghost-role-clf-soldier = Боец ФОК (враждебен)
+rmc-clf-soldier = Боец
+rmc-job-prefix-clf-soldier = GRL
+rmc-ghost-role-clf-engineer = Техник ФОК (враждебен)
+rmc-clf-engineer = Техник
+rmc-job-prefix-clf-engineer = TECH
+rmc-ghost-role-clf-medic = Медик ФОК (враждебен)
+rmc-clf-medic = Медик
+rmc-job-prefix-clf-medic = MED
+rmc-ghost-role-clf-specialist = Специалист ФОК (враждебен)
+rmc-clf-specialist = Специалист
+rmc-job-prefix-clf-specialist = SPC
+rmc-ghost-role-clf-pve-commander = Командир ФОК (PVE)
+rmc-job-name-clf-pve-commander = Командир
+rmc-job-prefix-clf-pve-commander = CMDR
+rmc-ghost-role-clf-pve-doctor = Врач ФОК (PVE)
+rmc-job-name-clf-pve-doctor = Врач
+rmc-job-prefix-clf-pve-doctor = Doc
+rmc-ghost-role-clf-pve-heavy-gunner = Тяжёлый пулемётчик ФОК (PVE)
+rmc-job-name-clf-pve-heavy-gunner = Тяжёлый пулемётчик
+rmc-job-prefix-clf-pve-heavy-gunner = Hvy. Gnr.
+rmc-ghost-role-clf-pve-standard = Боец ФОК (PVE)
+rmc-job-name-clf-pve-standard = Боец
+rmc-job-prefix-clf-pve-standard = GRL

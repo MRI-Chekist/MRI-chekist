@@ -1,0 +1,29 @@
+rmc-ghost-role-information-bureau-rules =
+    Вы [color=cyan][bold]сотрудник Бюро колониальных маршалов[/bold][/color]. Враждебны вы морпехам или нет, зависит от указаний администрации.
+    Вы не помните прошлую жизнь и ничего из того, что узнали призраком.
+    Общие знания об игре помнить можно: как готовить, как пользоваться предметами и т. п.
+    Вам [color=red]ЗАПРЕЩЕНО[/color] помнить имя, внешность и прочее о своём прошлом персонаже.
+rmc-ghost-role-information-bureau-marshal-description = Получайте указания от офиса колониальных маршалов и выполняйте приказы. Не применяйте и не отменяйте закон КМП на корабле морпехов, если вас об этом не попросят.
+rmc-ghost-role-information-bureau-observer-description = Наблюдайте и документируйте обращение с межзвёздными существами на корабле ООН. Следите за соблюдением их прав и при необходимости оказывайте медицинскую помощь.
+rmc-ghost-role-information-icb-description = Контролируйте торговые операции, следите за соблюдением правил и расследуйте возможную контрабанду и чёрный рынок. От вас ждут работы вместе с помощниками маршала и соблюдения законов межзвёздной торговли.
+rmc-ghost-name-bureau-marshal = Колониальный маршал (дружелюбен)
+rmc-job-name-bureau-marshal = Колониальный маршал
+rmc-job-prefix-bureau-marshal = CMB MAR
+rmc-ghost-name-bureau-deputy = Помощник маршала (дружелюбен)
+rmc-job-name-bureau-deputy = Помощник маршала
+rmc-job-prefix-bureau-deputy = CMB DEP
+rmc-job-name-bureau-riot-control-team-leader = Командир группы подавления беспорядков маршалов
+rmc-job-prefix-bureau-riot-control-team-leader = CMB RCTL
+rmc-job-name-bureau-riot-control-medical-technician = Медтехник маршалов
+rmc-job-prefix-bureau-riot-control-medical-technician = CMB MT
+rmc-job-name-bureau-riot-control-breaching-technician = Техник-штурмовик маршалов
+rmc-job-prefix-bureau-riot-control-breaching-technician = CMB BT
+rmc-ghost-name-bureau-observer = Наблюдатель по правам межзвёздной жизни (дружелюбен)
+rmc-job-name-bureau-observer = Наблюдатель по правам межзвёздной жизни
+rmc-job-prefix-bureau-observer = ILR
+rmc-ghost-name-icb = Представитель Бюро межзвёздной торговли (дружелюбен)
+rmc-job-name-icb = Представитель Бюро межзвёздной торговли
+rmc-job-prefix-icb = ICB
+rmc-ghost-name-bureau-marksman = Меткий стрелок маршалов (дружелюбен)
+rmc-job-name-bureau-marksman = Меткий стрелок маршалов
+rmc-job-prefix-bureau-marksman = CMB MARK.

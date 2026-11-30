@@ -1,0 +1,13 @@
+cm-xeno-nest-securing-self = Мы выделяем густую мерзкую смолу и закрепляем { $target } в гнезде чужих!
+cm-xeno-nest-securing-target = { $user } выделяет густую мерзкую смолу и закрепляет вас в гнезде чужих!
+cm-xeno-nest-securing-observer = { $user } выделяет густую мерзкую смолу и закрепляет { $target } в гнезде чужих!
+cm-xeno-nest-pin-self = Мы прижимаем { $target } к гнезду чужих и готовим закрепляющую смолу.
+cm-xeno-nest-pin-target = { $user } прижимает вас к гнезду чужих и готовит закрепляющую смолу.
+cm-xeno-nest-pin-observer = { $user } прижимает { $target } к гнезду чужих и готовит закрепляющую смолу.
+cm-xeno-nest-failed = { $target } не поместить в гнездо!
+cm-xeno-nest-failed-target-resisting = { $target } сопротивляется, повалите!
+cm-xeno-nest-failed-cant-there = Здесь гнездо не создать!
+cm-xeno-nest-failed-cant-already-there = Здесь уже кто-то в гнезде!
+rmc-xeno-nest-failed-dead = { $target } умер, в гнездо его уже не поместить.
+rmc-xeno-nest-unnest-verb = Освободить носителя
+rmc-xeno-nest-unnest-start = Мы начинаем высвобождать { $target } из гнезда...

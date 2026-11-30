@@ -1,0 +1,12 @@
+rmc-command-marineannounce-description = Отправить игровое объявление.
+rmc-command-marineannounce-help = <rmcannounce> <sender> <message> или <rmcannounce> <message>, чтобы отправить объявление от верховного командования.
+rmc-command-aresannounce-description = Отправить игровое объявление от ядра ARES. Осторожно: сработает, даже если ядро ARES уничтожено! Сначала убедитесь, что оно цело.
+rmc-command-aresannounce-help = <aresannounce> <message> — объявление от ARES. Осторожно: сработает, даже если ядро ARES уничтожено! Сначала убедитесь, что оно цело.
+cmd-announcepreset-desc = Показывает объявление по шаблону поверх экрана, без сообщения в чат.
+cmd-announcepreset-help = announcepreset <preset> <message> [all|marines|xenos]
+cmd-announcepreset-hint-preset = <preset>
+cmd-announcepreset-hint-message = <message>
+cmd-announcepreset-hint-target = [all|marines|xenos]
+cmd-announcepreset-invalid-preset = Неизвестный шаблон объявления { $preset }.
+cmd-announcepreset-invalid-target = Неизвестная цель { $target }, ожидается all, marines или xenos.
+cmd-announcepreset-sent = Отправлено игрокам: { $count }.

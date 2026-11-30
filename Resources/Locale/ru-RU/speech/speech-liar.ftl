@@ -1,0 +1,12 @@
+liar-word-1 = да
+liar-word-replacement-1 = нет
+liar-word-2 = нет
+liar-word-replacement-2 = да
+liar-word-3 = ага
+liar-word-replacement-3 = неа
+liar-word-4 = неа
+liar-word-replacement-4 = ага
+liar-word-5 = угу
+liar-word-replacement-5 = не угу
+liar-word-6 = не угу
+liar-word-replacement-6 = угу

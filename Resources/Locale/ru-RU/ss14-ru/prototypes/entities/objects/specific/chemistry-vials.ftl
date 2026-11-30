@@ -1,0 +1,13 @@
+ent-BaseChemistryEmptyVial = ампула
+    .desc = Маленькая ампула.
+ent-BorgVial = встроенная ампула
+    .desc = Внутренний отсек киборга. Рассчитан на 30 единиц любой жидкости.
+ent-ChlorineChemistryVial = ампула
+    .desc = Маленькая ампула.
+ent-PlasmaChemistryVial = ампула
+    .desc = Маленькая ампула.
+ent-RadiumChemistryVial = ампула
+    .desc = Маленькая ампула.
+ent-VestineChemistryVial = пробирка
+    .desc = Маленькая пробирка.
+    .suffix = Вестин

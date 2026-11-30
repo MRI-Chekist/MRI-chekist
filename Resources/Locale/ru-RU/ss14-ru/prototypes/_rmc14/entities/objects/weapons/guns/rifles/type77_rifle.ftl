@@ -1,0 +1,10 @@
+ent-RMCMagazineRifleType77 = магазин Type 77 (10x24mm)
+ent-RMCMagazineRifleType77AP = магазин Type 77 AP (10x24mm)
+ent-RMCMagazineRifleType77Empty = магазин Type 77 (10x24mm)
+ent-RMCMagazineRifleType77HEAP = магазин Type 77 HEAP (10x24mm)
+ent-RMCMagazineRifleType77Incendiary = зажигательный магазин Type 77 (10x24mm)
+ent-RMCMagazineRifleType77Rubber = магазин Type 77 с резиновыми пулями (10x24mm)
+ent-RMCWeaponRifleType77 = штурмовая винтовка Type 77
+    .desc = Аналог винтовки M54C в СПН, Type 77 — дешёвая и надёжная замена, поэтому часто попадает к наёмникам и повстанцам. Не так точна, как M54, зато крепче оружия КМП ООН. Type 77 работает, даже если сбросить её со скалы и месяц продержать под водой.
+ent-RMCWeaponRifleType77Tactical = штурмовая винтовка Type 77
+    .desc = Аналог винтовки M54C в СПН, Type 77 — дешёвая и надёжная замена, поэтому часто попадает к наёмникам и повстанцам. Не так точна, как M54, зато крепче оружия КМП ООН. Type 77 работает, даже если сбросить её со скалы и месяц продержать под водой.

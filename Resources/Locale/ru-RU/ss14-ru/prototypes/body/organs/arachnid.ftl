@@ -1,0 +1,14 @@
+ent-OrganArachnidEyes = глаза
+    .desc = И двух было слишком много.
+ent-OrganArachnidHeart = сердце
+    .desc = Омерзительно живучий насосик, созданный для пауков.
+ent-OrganArachnidKidneys = почки
+    .desc = Выводит токсины из крови.
+ent-OrganArachnidLiver = печень
+    .desc = Подавать с кьянти и бобами.
+ent-OrganArachnidLungs = лёгкие
+    .desc = Фильтрует кислород из воздуха... только жаднее.
+ent-OrganArachnidStomach = желудок
+    .desc = Гадость. Такое трудно переварить.
+ent-OrganArachnidTongue = язык
+    .desc = Мясистая мышца, в основном для вранья.

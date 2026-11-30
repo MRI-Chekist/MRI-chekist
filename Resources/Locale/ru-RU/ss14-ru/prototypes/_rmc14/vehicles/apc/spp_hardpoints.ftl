@@ -1,0 +1,12 @@
+ent-VehicleSPPAPCAutocannon = автопушка БТР СПН
+    .desc = Передняя автопушка для узла БТР СПН.
+ent-VehicleSPPAPCFlareLauncher = пусковая установка фальшфейеров БТР СПН
+    .desc = Пусковая установка фальшфейеров для вспомогательных узлов БТР СПН.
+ent-VehicleSPPAPCHJ35Launcher = пусковая установка БТР HJ35
+    .desc = Ракетная установка для второго узла БТР СПН.
+ent-VehicleSPPAPCMinigun = миниган БТР СПН
+    .desc = Миниган для башни БТР СПН.
+ent-VehicleSPPAPCTurret = башня БТР СПН
+    .desc = Вращающаяся башня БТР СПН.
+ent-VehicleSPPAPCWheel = колесо БТР СПН
+    .desc = Усиленное колесо БТР для машин СПН.

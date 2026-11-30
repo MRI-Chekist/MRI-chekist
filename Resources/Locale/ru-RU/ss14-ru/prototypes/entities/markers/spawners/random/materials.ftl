@@ -1,0 +1,9 @@
+ent-LootSpawnerCableCoil = спавнер моток кабеля
+ent-LootSpawnerMaterials = спавнер материалы
+    .suffix = Строительные материалы
+ent-LootSpawnerMaterialsHighValue = спавнер дорогостоящие материалы
+ent-LootSpawnerMaterialsHighValueConstruction = спавнер дорогостоящие материалы
+    .suffix = Строительные материалы
+ent-LootSpawnerMaterialsSupplementary = спавнер материалы
+    .suffix = Вспомогательные материалы
+ent-LootSpawnerMaterialsSurplus = спавнер запас материалов

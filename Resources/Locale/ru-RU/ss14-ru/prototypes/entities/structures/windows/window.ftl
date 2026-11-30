@@ -1,0 +1,11 @@
+ent-TintedWindow = матовое окно
+    .desc = Смотри, не заляпай.
+ent-Window = окно
+    .desc = Смотри, не заляпай.
+ent-WindowDiagonal = окно
+    .desc = Смотри, не заляпай.
+    .suffix = Диагональ
+ent-WindowDirectional = направленное окно
+    .desc = Смотри, не заляпай.
+ent-WindowFrostedDirectional = направленное матовое окно
+    .desc = Смотри не заляпай.

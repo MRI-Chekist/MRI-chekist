@@ -1,0 +1,14 @@
+ent-CMIDCardCommandingOfficer = ID-карта командира корабля
+    .desc = Позолоченный голозначок: власть и сила.
+ent-CMIDCardExecutiveOfficer = ID-карта старшего помощника
+    .desc = Посеребрённый голозначок: честь и преданность.
+ent-CMIDCardHighCommand = ID-карта генерала
+    .desc = Верхушка верхушки. Только для самых преданных.
+ent-CMIDCardProvostSectorMarshal = ID-карта секторального прокурора
+    .desc = Выдаётся сотрудникам прокуратуры.
+ent-CMIDCardStaffOfficer = ID-карта штабного офицера
+    .desc = Посеребрённый голозначок: честь и преданность.
+ent-RMCIDCardCommandingOfficerPlus = ID-карта командира корабля
+    .desc = Верхушка верхушки. Только для самых преданных.
+ent-RMCIDCardPlatoonCommander = ID-карта командира взвода
+    .desc = Посеребрённый голозначок: честь и преданность.

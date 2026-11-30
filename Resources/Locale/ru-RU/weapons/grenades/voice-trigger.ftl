@@ -1,0 +1,10 @@
+examine-trigger-voice = На экране: «{ $keyphrase }»
+trigger-voice-uninitialized = На экране: Не настроено...
+verb-trigger-voice-record = Записать
+verb-trigger-voice-stop = Стоп
+verb-trigger-voice-clear = Стереть запись
+popup-trigger-voice-start-recording = Запись началась
+popup-trigger-voice-stop-recording = Запись остановлена
+popup-trigger-voice-record-failed-too-long = Слишком длинное сообщение, попробуйте ещё
+popup-trigger-voice-record-failed-too-short = Слишком короткое сообщение, попробуйте ещё
+popup-trigger-voice-recorded = Записано

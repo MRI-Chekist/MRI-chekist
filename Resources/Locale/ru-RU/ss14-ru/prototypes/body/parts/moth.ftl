@@ -1,0 +1,10 @@
+ent-HeadMoth = голова ниана
+ent-LeftArmMoth = левая рука ниана
+ent-LeftFootMoth = левая ступня ниана
+ent-LeftHandMoth = левая кисть ниана
+ent-LeftLegMoth = левая нога ниана
+ent-RightArmMoth = правая рука ниана
+ent-RightFootMoth = правая ступня ниана
+ent-RightHandMoth = правая кисть ниана
+ent-RightLegMoth = правая нога ниана
+ent-TorsoMoth = туловище ниана

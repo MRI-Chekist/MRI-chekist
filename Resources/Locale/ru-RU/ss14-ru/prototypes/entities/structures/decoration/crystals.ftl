@@ -1,0 +1,16 @@
+ent-CrystalBlack = кристалл
+    .desc = Кристаллическое твёрдое тело.
+ent-CrystalBlue = кристалл
+    .desc = Кристаллическое твёрдое тело.
+ent-CrystalCyan = кристалл
+    .desc = Кристаллическое твёрдое тело.
+ent-CrystalGreen = кристалл
+    .desc = Кристаллическое твёрдое тело.
+ent-CrystalGrey = кристалл
+    .desc = Кристаллическое твёрдое тело.
+ent-CrystalOrange = кристалл
+    .desc = Кристаллическое твёрдое тело.
+ent-CrystalPink = кристалл
+    .desc = Кристаллическое твёрдое тело.
+ent-CrystalYellow = кристалл
+    .desc = Кристаллическое твёрдое тело.

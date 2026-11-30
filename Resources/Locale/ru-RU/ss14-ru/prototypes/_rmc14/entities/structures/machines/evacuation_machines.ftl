@@ -1,0 +1,16 @@
+ent-RMCCrashLandingBlocker = блокировщик аварийной посадки
+    .desc = Место, куда капсула или шлюпка не может упасть.
+ent-RMCSpawnerEvacuationPodEast = спавнер спасательной капсулы
+    .desc = Место появления спасательной капсулы.
+ent-RMCSpawnerEvacuationPodEastLiaison = спавнер спасательной капсулы
+    .desc = Место появления спасательной капсулы.
+ent-RMCSpawnerEvacuationPodNorth = спавнер спасательной капсулы
+    .desc = Место появления спасательной капсулы.
+ent-RMCSpawnerEvacuationPodSouth = спавнер спасательной капсулы
+    .desc = Место появления спасательной капсулы.
+ent-RMCSpawnerEvacuationPodWest = спавнер спасательной капсулы
+    .desc = Место появления спасательной капсулы.
+ent-RMCSpawnerLifeboat = спавнер спасательной шлюпки
+    .desc = Место появления спасательной шлюпки.
+ent-RMCSpawnerLifeboatAthena = спавнер спасательной шлюпки
+    .desc = Место появления спасательной шлюпки.

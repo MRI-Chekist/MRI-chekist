@@ -1,0 +1,9 @@
+ent-RMCCLFCrewHatch = люк экипажа ФОК
+ent-RMCERTDoorAft = грузовая дверь ОБР
+ent-RMCERTDoorPort = люк экипажа ОБР
+ent-RMCPMCCrewHatch = люк экипажа ЧВК
+ent-RMCPMCDoorAft = грузовая дверь ЧВК
+ent-RMCSPPDoorAft = грузовая дверь СПН
+ent-RMCSPPDoorPort = люк экипажа СПН
+ent-RMCTSECrewHatch = люк экипажа ИТС
+ent-RMCTSEDoorAft = грузовая дверь ИТС

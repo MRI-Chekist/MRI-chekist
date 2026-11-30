@@ -1,0 +1,13 @@
+ent-RMCAreaDeynekaAI = «Дейнека»: ядро ИИ
+ent-RMCAreaDeynekaArmory = «Дейнека»: оружейная
+ent-RMCAreaDeynekaBridge = «Дейнека»: мостик
+ent-RMCAreaDeynekaCargo = «Дейнека»: грузовой отсек
+ent-RMCAreaDeynekaCryo = «Дейнека»: криокамеры
+ent-RMCAreaDeynekaDorm = «Дейнека»: спальни
+ent-RMCAreaDeynekaEngi = «Дейнека»: инженерный отсек
+ent-RMCAreaDeynekaHanger = «Дейнека»: ангар
+ent-RMCAreaDeynekaKitchen = «Дейнека»: кухня
+ent-RMCAreaDeynekaLowerHall = «Дейнека»: нижний коридор
+ent-RMCAreaDeynekaMed = «Дейнека»: медотсек
+ent-RMCAreaDeynekaOOB = «Дейнека»: за границей
+ent-RMCAreaDeynekaUpperHall = «Дейнека»: верхний коридор

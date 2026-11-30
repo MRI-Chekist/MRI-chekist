@@ -1,0 +1,10 @@
+ent-HeadHuman = голова человека
+ent-LeftArmHuman = левая рука человека
+ent-LeftFootHuman = левая ступня человека
+ent-LeftHandHuman = левая кисть человека
+ent-LeftLegHuman = левая нога человека
+ent-RightArmHuman = правая рука человека
+ent-RightFootHuman = правая ступня человека
+ent-RightHandHuman = правая кисть человека
+ent-RightLegHuman = правая нога человека
+ent-TorsoHuman = туловище человека

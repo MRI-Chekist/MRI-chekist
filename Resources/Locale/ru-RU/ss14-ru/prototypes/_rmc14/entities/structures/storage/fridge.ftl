@@ -1,0 +1,14 @@
+ent-CMLockerFridge = холодильник
+    .desc = Неподвижный шкафчик с замком по карте.
+ent-CMLockerFridgeColony = холодильник
+    .desc = Неподвижный шкафчик с замком по карте.
+ent-RMCLockerFridgeDry = бакалея
+    .desc = Неподвижный шкафчик с замком по карте.
+ent-RMCLockerFridgeFish = рыба
+    .desc = Неподвижный шкафчик с замком по карте.
+ent-RMCLockerFridgeGroceries = продукты
+    .desc = Неподвижный шкафчик с замком по карте.
+ent-RMCLockerFridgeMeat = мясо
+    .desc = Неподвижный шкафчик с замком по карте.
+ent-RMCLockerFridgeOrganic = органика
+    .desc = Неподвижный шкафчик с замком по карте.

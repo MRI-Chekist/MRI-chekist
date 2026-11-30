@@ -1,0 +1,14 @@
+ent-RMCEntityDesertWaterShallowCornerEdgeToxic = вода
+    .desc = С этой водой что-то не так. Лучше в неё не лезть.
+ent-RMCEntityDesertWaterShallowCornerToxic = вода
+    .desc = С этой водой что-то не так. Лучше в неё не лезть.
+ent-RMCEntityDesertWaterShallowEdgeToxic = вода
+    .desc = С этой водой что-то не так. Лучше в неё не лезть.
+ent-RMCNonToxicToxicWaterDeep = глубокая вода
+    .desc = С этой водой что-то не так. Лучше в неё не лезть.
+ent-RMCNonToxicToxicWaterShallow = мелководье
+    .desc = С этой водой что-то не так. Лучше в неё не лезть.
+ent-RMCToxicWaterDeep = вода
+    .desc = С этой водой что-то не так. Лучше в неё не лезть.
+ent-RMCToxicWaterShallow = вода
+    .desc = С этой водой что-то не так. Лучше в неё не лезть.

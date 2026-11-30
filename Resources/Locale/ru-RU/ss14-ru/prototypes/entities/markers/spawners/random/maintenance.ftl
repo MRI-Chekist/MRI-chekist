@@ -1,0 +1,10 @@
+ent-MaintenanceFluffSpawner = спавнер добыча тех туннели
+    .suffix = Разное+Одежда
+ent-MaintenanceInsulsSpawner = спавнер добыча тех туннели
+    .suffix = Изольки, безопасный
+ent-MaintenancePlantSpawner = спавнер добыча тех туннели
+    .suffix = Растения
+ent-MaintenanceToolSpawner = спавнер добыча тех туннели
+    .suffix = Инструменты+Батареи+Материалы
+ent-MaintenanceWeaponSpawner = спавнер добыча тех туннели
+    .suffix = Хлам+Оружие

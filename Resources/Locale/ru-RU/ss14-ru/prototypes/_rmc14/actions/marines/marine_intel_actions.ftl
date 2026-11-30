@@ -1,0 +1,1 @@
+ent-RMCActionViewIntelObjectives = Цели разведки

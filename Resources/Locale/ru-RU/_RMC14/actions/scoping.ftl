@@ -1,0 +1,11 @@
+cm-action-popup-scoping-user = Вы подносите { $scope } к глазам.
+cm-action-popup-scoping-stopping-user = Вы отводите { $scope } от глаз.
+cm-action-popup-scoping-user-must-hold = Чтобы смотреть в { $scope }, держите его в активной руке.
+cm-action-popup-scoping-user-must-not-pulled = Нельзя смотреть в оптику { $scope }, пока вас тащат!
+cm-action-popup-scoping-user-must-not-contained = Нельзя смотреть в оптику { $scope }, сидя в контейнере!
+cm-action-popup-scoping-user-must-wield = Чтобы смотреть в прицел, держите { $scope } двумя руками.
+cm-action-popup-scoping-must-attach = { CAPITALIZE($scope) } работает, только если установлен на оружие!
+rmc-action-popup-scoping-user-cannot-view-cameras = Нельзя смотреть в оптику { $scope }, пока смотрите камеры!
+rmc-action-popup-scoping-user-cannot-viewport = Нельзя смотреть в оптику { $scope }, пока смотрите в иллюминатор!
+rmc-action-popup-scoping-user-cannot-vehicle = Нельзя смотреть в оптику { $scope }, управляя машиной!
+rcm-action-popup-scope-cycle-zoom = Кратность увеличения: { $zoom }.

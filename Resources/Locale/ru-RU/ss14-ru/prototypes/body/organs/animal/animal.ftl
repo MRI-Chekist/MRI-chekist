@@ -1,0 +1,11 @@
+ent-OrganAnimalHeart = сердце
+    .suffix = Животное
+ent-OrganAnimalKidneys = почки
+    .suffix = Животное
+ent-OrganAnimalLiver = печень
+    .suffix = Животное
+ent-OrganAnimalLungs = лёгкие
+    .suffix = Животное
+ent-OrganAnimalStomach = желудок
+    .suffix = Животное
+ent-OrganMouseStomach = желудок

@@ -1,0 +1,10 @@
+ent-RMCAnnouncementAlertBlue = Синий уровень
+ent-RMCAnnouncementAlertDelta = Уровень «Дельта»
+ent-RMCAnnouncementAlertGreen = Зелёный уровень
+ent-RMCAnnouncementAlertLevel = Уровни угрозы
+ent-RMCAnnouncementAlertRed = Красный уровень
+ent-RMCAnnouncementFirstDeployment = Первая высадка
+ent-RMCAnnouncementMarineCommand = Командование морской пехоты
+ent-RMCAnnouncementMarineCommandNoPortrait = Командование морской пехоты
+ent-RMCAnnouncementOverwatch = Наблюдение морской пехоты
+ent-RMCAnnouncementXenoQueen = Королева

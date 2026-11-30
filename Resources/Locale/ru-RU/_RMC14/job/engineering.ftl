@@ -1,0 +1,12 @@
+cm-job-name-chief-engineer = Главный инженер
+cm-job-description-chief-engineer = Руководите инженерным отделом. Не дайте отключиться питанию.
+cm-job-prefix-chief-engineer = CE
+CMJobChiefEngineer = Главный инженер
+cm-job-name-ordnance-tech = Техник по боеприпасам
+cm-job-description-ordnance-tech = Делайте для морпехов особые боеприпасы. Обслуживайте орбитальную пушку и десантные корабли.
+cm-job-prefix-ordnance-tech = OT
+CMJobOrdnanceTech = Техник по боеприпасам
+cm-job-name-maint-tech = Ремонтный техник
+cm-job-description-maint-tech = Держите под питанием термоядерные реакторы S-52. Обслуживайте и дорабатывайте «Алмайер» и его десантные корабли.
+cm-job-prefix-maint-tech = MT
+CMJobMaintTech = Ремонтный техник

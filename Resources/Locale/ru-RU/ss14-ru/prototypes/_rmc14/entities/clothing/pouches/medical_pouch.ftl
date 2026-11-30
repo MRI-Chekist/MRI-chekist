@@ -1,0 +1,10 @@
+ent-RMCPouchMedical = медицинский подсумок
+    .desc = Вмещает мелкие медицинские припасы.
+ent-RMCPouchMedicalERT = медицинский подсумок
+    .desc = Вмещает мелкие медицинские припасы.
+ent-RMCPouchMedicalFill = медицинский подсумок
+    .desc = Вмещает мелкие медицинские припасы.
+ent-RMCPouchMedicalPills = медицинский подсумок
+    .desc = Вмещает мелкие медицинские припасы.
+ent-RMCPouchMedicalSPPSynth = медицинский подсумок
+    .desc = Вмещает мелкие медицинские припасы.

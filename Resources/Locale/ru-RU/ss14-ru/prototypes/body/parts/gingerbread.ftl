@@ -1,0 +1,10 @@
+ent-HeadGingerbread = голова пряничного человека
+ent-LeftArmGingerbread = левая рука пряничного человека
+ent-LeftFootGingerbread = левая ступня пряничного человека
+ent-LeftHandGingerbread = левая кисть пряничного человека
+ent-LeftLegGingerbread = левая нога пряничного человека
+ent-RightArmGingerbread = правая рука пряничного человека
+ent-RightFootGingerbread = правая ступня пряничного человека
+ent-RightHandGingerbread = правая кисть пряничного человека
+ent-RightLegGingerbread = правая нога пряничного человека
+ent-TorsoGingerbread = туловище пряничного человека

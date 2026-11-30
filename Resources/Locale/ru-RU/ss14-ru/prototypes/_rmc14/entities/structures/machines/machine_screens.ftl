@@ -1,0 +1,13 @@
+ent-RMCBlueMultiMonitorBig = монитор
+ent-RMCBlueMultiMonitorMedium = монитор
+ent-RMCBlueMultiMonitorSmall = монитор
+ent-RMCMultiMonitorBig = монитор
+ent-RMCMultiMonitorMedium = монитор
+ent-RMCMultiMonitorSmall = монитор
+ent-RMCRedAlarmProp = монитор
+ent-RMCTelescreen = монитор
+ent-RMCTelescreenBroken = монитор
+ent-RMCTelescreenBrokenSparks = монитор
+ent-RMCTelescreenEntertainment = монитор
+ent-RMCWallEggOff = монитор
+ent-RMCWallEggOn = монитор

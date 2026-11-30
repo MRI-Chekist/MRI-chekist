@@ -1,0 +1,15 @@
+ent-BlackBishop = чёрный слон
+ent-BlackKing = чёрный король
+ent-BlackKnight = чёрный конь
+ent-BlackPawn = чёрная пешка
+ent-BlackQueen = чёрный ферзь
+ent-BlackRook = чёрная ладья
+ent-ChessBoard = шахматная доска
+    .desc = Шахматная доска. Фигуры в комплекте!
+ent-ChessBoardTabletop = шахматы
+ent-WhiteBishop = белый слон
+ent-WhiteKing = белый король
+ent-WhiteKnight = белый конь
+ent-WhitePawn = белая пешка
+ent-WhiteQueen = белый ферзь
+ent-WhiteRook = белая ладья

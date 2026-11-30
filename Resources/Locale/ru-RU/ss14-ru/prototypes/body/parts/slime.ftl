@@ -1,0 +1,10 @@
+ent-HeadSlime = голова слаймолюда
+ent-LeftArmSlime = левая рука слаймолюда
+ent-LeftFootSlime = левая ступня слаймолюда
+ent-LeftHandSlime = левая кисть слаймолюда
+ent-LeftLegSlime = левая нога слаймолюда
+ent-RightArmSlime = правая рука слаймолюда
+ent-RightFootSlime = правая ступня слаймолюда
+ent-RightHandSlime = правая кисть слаймолюда
+ent-RightLegSlime = правая нога слаймолюда
+ent-TorsoSlime = туловище слаймолюда

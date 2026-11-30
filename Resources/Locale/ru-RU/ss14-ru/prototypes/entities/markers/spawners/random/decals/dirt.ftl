@@ -1,0 +1,10 @@
+ent-DecalSpawnerBurns = спавнер декаль
+    .suffix = Копоть, 1 радиус
+ent-DecalSpawnerDirtMonospace = спавнер декаль
+    .suffix = Грязь, Monospace, 1 радиус
+ent-DecalSpawnerDirtNear = спавнер декаль
+    .suffix = Грязь, 1.5 радиус
+ent-DecalSpawnerDirtSingle = спавнер декаль
+    .suffix = Грязь, 0 радиус
+ent-DecalSpawnerDirtWide = спавнер декаль
+    .suffix = Грязь, 3 радиус

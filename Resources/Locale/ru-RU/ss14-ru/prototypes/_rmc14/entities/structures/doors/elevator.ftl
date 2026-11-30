@@ -1,0 +1,12 @@
+ent-RMCElevatorDoor = дверь лифта
+    .desc = Похоже, так просто не открыть.
+ent-RMCElevatorDoorEast = дверь лифта
+    .desc = Похоже, так просто не открыть.
+ent-RMCElevatorDoorNorth = дверь лифта
+    .desc = Похоже, так просто не открыть.
+ent-RMCElevatorDoorSouth = дверь лифта
+    .desc = Похоже, так просто не открыть.
+ent-RMCElevatorDoorWest = дверь лифта
+    .desc = Похоже, так просто не открыть.
+ent-RMCElevatorEntranceDoor = входная дверь лифта
+    .desc = Похоже, так просто не открыть.

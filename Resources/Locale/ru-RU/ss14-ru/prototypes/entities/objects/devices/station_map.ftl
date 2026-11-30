@@ -1,0 +1,9 @@
+ent-HandheldStationMap = карта станции
+    .desc = Отображает схему текущей станции.
+    .suffix = Ручной
+ent-HandheldStationMapEmpty = карта станции
+    .desc = Отображает схему текущей станции.
+    .suffix = Ручной, Пустой
+ent-HandheldStationMapUnpowered = карта станции
+    .desc = Отображает схему текущей станции.
+    .suffix = Ручной, Всегда запитан

@@ -1,0 +1,9 @@
+rmc-cloak-activate-self = Вы включаете маскировку плаща.
+rmc-cloak-activate-others = { $user } растворяется в воздухе!
+rmc-cloak-deactivate-self = Маскировка плаща отключилась!
+rmc-cloak-deactivate-others = { $user } проступает из воздуха!
+rmc-cloak-forced-deactivate-self = Плащ шипит и отключается!
+rmc-cloak-forced-deactivate-others = Плащ { $user } шипит и отключается!
+rmc-cloak-attempt-shoot = Плащ не даёт стрелять!
+rmc-cloak-attempt-prime = Плащ не даёт взвести гранату!
+rmc-cloak-attempt-mount-weapon = Плащ не даёт установить оружие!

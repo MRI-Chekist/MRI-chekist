@@ -1,0 +1,16 @@
+ent-SpawnMobXenoBurrower = спавнер ксено
+    .suffix = Бурильщик
+ent-SpawnMobXenoDrone = спавнер ксено
+    .suffix = Дрон
+ent-SpawnMobXenoLonePraetorian = спавнер ксено
+    .suffix = Одинокий Преторианец, Exo Station
+ent-SpawnMobXenoPraetorian = спавнер ксено
+    .suffix = Преторианец
+ent-SpawnMobXenoQueen = спавнер ксено
+    .suffix = Королева
+ent-SpawnMobXenoRavager = спавнер ксено
+    .suffix = Разрушитель
+ent-SpawnMobXenoRunner = спавнер ксено
+    .suffix = Бегун
+ent-SpawnMobXenoSpitter = спавнер ксено
+    .suffix = Плевальщик

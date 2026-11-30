@@ -1,0 +1,12 @@
+ent-BulletRifleMAR40 = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
+ent-RMCCartridgeRifleMAR40 = патрон (7.62x39mm)
+    .desc = Винтовочный патрон 7.62x39mm
+ent-RMCMagazineMar50LMG = барабанный магазин MAR (7.62x39mm)
+    .desc = Барабанный магазин 7.62x39mm для ручного пулемёта MAR-50.
+ent-RMCMagazineRifleMAR40 = магазин MAR (7.62x39mm)
+    .desc = Магазин 7.62x39mm для оружия серии MAR.
+ent-RMCMagazineRifleMAR40Ext = увеличенный магазин MAR (7.62x39mm)
+    .desc = Магазин MAR под 7.62x39mm, вмещает больше патронов, чем обычный.
+ent-WeaponRifleMAR40 = боевая винтовка MAR-40
+    .desc = Дешёвая и надёжная штурмовая винтовка под 7.62x39mm. Обычно встречается у преступников и наёмников, а также у СПН и ФОК.

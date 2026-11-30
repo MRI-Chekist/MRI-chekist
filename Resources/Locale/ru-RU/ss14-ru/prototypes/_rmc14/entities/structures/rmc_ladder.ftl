@@ -1,0 +1,12 @@
+ent-RMCLadder = лестница
+    .desc = Крепкая металлическая лестница.
+ent-RMCLadderHatch = лестница
+    .desc = Крепкая металлическая лестница.
+ent-RMCLadderRope = верёвка
+    .desc = Крепкая верёвка.
+ent-RMCLadderRopeAltDrawdepth = верёвка
+    .desc = Крепкая верёвка.
+ent-RMCLadderThrough = лестница
+    .desc = Крепкая металлическая лестница.
+ent-RMCLadderUp = лестница
+    .desc = Крепкая металлическая лестница.

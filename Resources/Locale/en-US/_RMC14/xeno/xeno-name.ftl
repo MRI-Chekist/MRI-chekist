@@ -16,6 +16,13 @@ rmc-xeno-prime-parasite = Merciless {$baseName}
 
 # Only 1 because getting king multiple times will be rare
 rmc-xeno-mature-king = Ruthless {$baseName}
+# MRI: queen ranks (same English, separate keys for gendered languages)
+rmc-xeno-young-queen = Young {$baseName}
+rmc-xeno-mature-queen = Mature {$baseName}
+rmc-xeno-elder-queen = Elder {$baseName}
+rmc-xeno-ancient-queen = Ancient {$baseName}
+rmc-xeno-prime-queen = Prime {$baseName}
+rmc-xeno-apex-queen = Apex {$baseName}
 
 rmc-xeno-young-larva = Little {$baseName}
 rmc-xeno-mature-larva = Mature {$baseName}

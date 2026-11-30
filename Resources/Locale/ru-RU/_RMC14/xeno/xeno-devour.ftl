@@ -1,0 +1,17 @@
+cm-xeno-devour-self = Мы проглатываем: { $target }!
+cm-xeno-devour-target = { $user } проглатывает вас!
+cm-xeno-devour-observer = { $user } проглатывает: { $target }!
+cm-xeno-devour-start-self = Мы начинаем глотать: { $target }
+cm-xeno-devour-start-target = { $user } пытается вас проглотить!
+cm-xeno-devour-start-observer = { $user } начинает глотать: { $target }!
+cm-xeno-devour-regurgitate = Мы вот-вот отрыгнём: { $target }...
+cm-xeno-devour-hurl-out = Мы извергаем содержимое желудка!
+cm-xeno-devour-fake-host = В этом нет смысла.
+cm-xeno-devour-success = Вряд ли это вкусно.
+cm-xeno-devour-failed = Вам не проглотить: { $target }!
+cm-xeno-devour-failed-cant-now = Сейчас этого не сделать!
+cm-xeno-devour-failed-stomach-full = В животе уже что-то есть, это никак не влезет!
+cm-xeno-devour-failed-target-roting = Фу, { $target } уже начинает гнить.
+cm-xeno-devour-failed-target-buckled = { $target } пристёгнут к: { $strap }.
+cm-xeno-devour-failed-target-resisting = { $target } сопротивляется, повалите!
+cm-xeno-devour-failed-target-not-grabbed = Нужно крепче схватить { $target }!

@@ -1,0 +1,12 @@
+ent-FoodGrass = пучок травы
+    .desc = Давай, потрогай травку.
+ent-FoodMushroomPlump = пухлый шлемовик
+    .desc = Plumus Hellmus: да ЗАМОЛЧИТЕ уже про эти ЧЁРТОВЫ грибы! ШЕВЕЛИСЬ, морпехи!
+ent-FoodPeanut = арахис
+    .desc = Орешки!
+ent-FoodSunflower = подсолнух
+    .desc = Красота! Кое-кто может забить вас до смерти, если их растоптать.
+ent-FoodWhiteBeet = белая свёкла
+    .desc = Белую свёклу ничем не перебьёшь.
+ent-RMCFoodMango = манго
+    .desc = МАНГО МАНГО МАНГО

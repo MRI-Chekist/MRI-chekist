@@ -1,0 +1,15 @@
+food-you-need-to-hold-utensil = Чтобы это съесть, нужно держать в руке { $utensil }!
+food-nom = Ням. { $flavors }
+food-swallow = Вы проглатываете { $food }. { $flavors }
+food-has-used-storage = Нельзя съесть { $food }, пока внутри что-то лежит.
+food-system-remove-mask = Сначала снимите { $entity }.
+food-system-you-cannot-eat-any-more = Больше не лезет!
+food-system-you-cannot-eat-any-more-other = Больше не лезет!
+food-system-try-use-food-is-empty = { CAPITALIZE($entity) } пуст!
+food-system-wrong-utensil = Нельзя есть { $food } этим: { $utensil }.
+food-system-cant-digest = Вы не можете переварить { $entity }!
+food-system-cant-digest-other = Не может переварить { $entity }!
+food-system-verb-eat = Съесть
+food-system-force-feed = { CAPITALIZE($user) } пытается вас чем-то накормить!
+food-system-force-feed-success = { CAPITALIZE($user) } заставил вас что-то съесть! { $flavors }
+food-system-force-feed-success-user = Вы кормите { $target }

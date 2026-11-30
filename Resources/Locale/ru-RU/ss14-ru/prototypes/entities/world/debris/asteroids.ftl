@@ -1,0 +1,8 @@
+ent-AsteroidDebrisLarge = обломок астероида (большой)
+ent-AsteroidDebrisLarger = обломок астероида (очень большой)
+ent-AsteroidDebrisMedium = обломок астероида (средний)
+ent-AsteroidDebrisSmall = обломок астероида (малый)
+ent-AsteroidSalvageHuge = астероид утилизации (огромный)
+ent-AsteroidSalvageLarge = астероид утилизации (большой)
+ent-AsteroidSalvageMedium = астероид утилизации (средний)
+ent-AsteroidSalvageSmall = астероид утилизации (малый)

@@ -1,0 +1,5 @@
+ent-MagazineRifle = магазин (.20 винтовочные)
+ent-MagazineRifleEmpty = магазин (.20 винтовочные любые)
+ent-MagazineRifleIncendiary = магазин (.20 винтовочные зажигательные)
+ent-MagazineRiflePractice = магазин (.20 винтовочные учебные)
+ent-MagazineRifleUranium = магазин (.20 винтовочные урановые)

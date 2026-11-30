@@ -1,0 +1,9 @@
+rmc-bullet-box-amount = Патронов внутри: { $amount }.
+rmc-bullet-box-used-in = Подходит для: { $vehicle }
+rmc-bullet-box-wrong-rounds = Это другие патроны. Лучше не смешивать.
+rmc-bullet-box-box-empty = В коробке не осталось патронов.
+rmc-bullet-box-box-full = В коробке больше нет места.
+rmc-bullet-box-mag-empty = В магазине не осталось патронов.
+rmc-bullet-box-mag-full = В магазине больше нет места.
+rmc-bullet-box-transfer-done = Вы переложили в { $used } патронов: { $amount }
+rmc-bullet-box-transferto = Наполнить коробку

@@ -1,0 +1,16 @@
+ent-CMClosetBombFilled = шкаф сапёра
+    .desc = Шкаф для костюмов от взрыва.
+ent-RMCArmoryLockerBlueFilled = шкаф снаряжения для подавления беспорядков
+    .desc = Неподвижный шкафчик с замком по карте.
+ent-RMCArmoryLockerRedM1984 = оружейный шкаф красной тревоги
+    .desc = Неподвижный шкафчик с замком по карте.
+ent-RMCArmoryLockerRedM4SPRFilled = оружейный шкаф красной тревоги
+    .desc = Неподвижный шкафчик с замком по карте.
+ent-RMCArmoryLockerRedM54CMK1AP = оружейный шкаф красной тревоги
+    .desc = Неподвижный шкафчик с замком по карте.
+ent-RMCArmoryLockerRedM63Filled = оружейный шкаф красной тревоги
+    .desc = Неподвижный шкафчик с замком по карте.
+ent-RMCArmoryLockerRedM890Filled = оружейный шкаф красной тревоги
+    .desc = Неподвижный шкафчик с замком по карте.
+ent-RMCArmoryLockerRedM890FilledSingle = оружейный шкаф красной тревоги
+    .desc = Неподвижный шкафчик с замком по карте.

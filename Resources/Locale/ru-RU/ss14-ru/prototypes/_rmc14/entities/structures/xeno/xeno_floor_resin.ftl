@@ -1,0 +1,10 @@
+ent-XenoFastResin = быстрая смола
+    .desc = Слой мерзкой скользкой слизи.
+ent-XenoResinSpikes = смоляные шипы
+    .desc = Горсть костяных шипов. Ай.
+ent-XenoStickyResin = липкая смола
+    .desc = Слой мерзкой липкой слизи.
+ent-XenoStickyResinWeak = слабая липкая смола
+    .desc = Тонкий слабый слой мерзкой липкой слизи. Похоже, она уже тает...
+ent-XenoStickyResinWeakWeedbound = слабая липкая смола
+    .desc = Тонкий слабый слой мерзкой липкой слизи.

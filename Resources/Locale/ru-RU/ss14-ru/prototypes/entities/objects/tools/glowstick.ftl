@@ -1,0 +1,16 @@
+ent-GlowstickBase = зелёный химсвет
+    .desc = Пригодится на рейвах и в беде.
+ent-GlowstickBlue = синий химсвет
+    .desc = Полезен для неразберихи и экстренных случаев.
+ent-GlowstickPurple = фиолетовый химсвет
+    .desc = Полезен для неразберихи и экстренных случаев.
+ent-GlowstickRed = красный химсвет
+    .desc = Полезен для неразберихи и экстренных случаев.
+ent-GlowstickYellow = жёлтый химсвет
+    .desc = Полезен для неразберихи и экстренных случаев.
+ent-LightBehaviourTest1 = light pulse test
+ent-LightBehaviourTest2 = color cycle test
+ent-LightBehaviourTest3 = multi-behaviour light test
+ent-LightBehaviourTest4 = light fade in test
+ent-LightBehaviourTest5 = light pulse radius test
+ent-LightBehaviourTest6 = light randomize radius test

@@ -11,6 +11,17 @@
   description: A huge, looming alien creature. The biggest and the baddest.
   components:
   - type: CanBuildThickFromConstructNode
+  - type: XenoRankNames # MRI: own keys so translations can use feminine forms
+    rankNames:
+      0: rmc-xeno-young-queen
+      2: rmc-xeno-mature-queen
+      3: rmc-xeno-elder-queen
+      4: rmc-xeno-ancient-queen
+      5: rmc-xeno-prime-queen
+      6: rmc-xeno-apex-queen
+      7: rmc-xeno-apex-queen
+      8: rmc-xeno-apex-queen
+      9: rmc-xeno-apex-queen
   - type: GuideHelp
     guides:
     - RMCGuideRoleQueen

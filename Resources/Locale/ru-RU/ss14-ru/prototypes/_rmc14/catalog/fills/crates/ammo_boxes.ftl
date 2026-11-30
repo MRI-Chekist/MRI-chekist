@@ -1,0 +1,10 @@
+ent-RMCCrateBoxAmmo458 = коробка патронов { "." }458 (.458 x 300)
+    .desc = Ящик боеприпасов.
+ent-RMCCrateBoxShellsShotgunBreaching = коробка патронов (120x пробивные)
+    .desc = Ящик боеприпасов.
+ent-RMCCrateBoxShellsShotgunBuckshot = коробка патронов (100x картечь)
+    .desc = Ящик боеприпасов.
+ent-RMCCrateBoxShellsShotgunFlechette = коробка патронов (100x флешетты)
+    .desc = Ящик боеприпасов.
+ent-RMCCrateBoxShellsShotgunSlugs = коробка патронов (100x пули)
+    .desc = Ящик боеприпасов.

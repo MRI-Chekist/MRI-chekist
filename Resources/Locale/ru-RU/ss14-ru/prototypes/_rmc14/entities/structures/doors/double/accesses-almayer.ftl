@@ -1,0 +1,15 @@
+ent-CMDoubleDoorChemistryGlassLocked = дверь
+ent-CMDoubleDoorChemistrySolidLocked = дверь
+ent-CMDoubleDoorEngineerGlassLocked = дверь
+ent-CMDoubleDoorEngineerSolidLocked = дверь
+ent-CMDoubleDoorMedicalGlassLocked = дверь
+ent-CMDoubleDoorMedicalSolidLocked = дверь
+ent-CMDoubleDoorMorgueSolidLocked = дверь
+ent-CMDoubleDoorPilotsGlassLocked = дверь
+ent-CMDoubleDoorPilotsSolidLocked = дверь
+ent-CMDoubleDoorRequisitionsGlassLocked = дверь
+ent-CMDoubleDoorRequisitionsSolidLocked = дверь
+ent-CMDoubleDoorResearchGlassLocked = шлюз исследовательского отдела
+ent-CMDoubleDoorResearchSolidLocked = дверь
+ent-CMDoubleDoorSecurityGlassLocked = дверь
+ent-CMDoubleDoorSecuritySolidLocked = дверь

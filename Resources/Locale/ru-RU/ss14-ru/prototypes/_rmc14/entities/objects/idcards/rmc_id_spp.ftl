@@ -1,0 +1,14 @@
+ent-RMCIDCardHalcyon = корпоративный голозначок
+    .desc = Корпоративный голозначок. Особого корпоративного чёрно-оранжевого цвета.
+ent-RMCIDCardPCG = опознавательный голозначок PCG
+    .desc = Штатный голозначок народных жандармов СПН. Показывает звание и принадлежность.
+ent-RMCIDSPP = жетон СПН
+    .desc = Солдатский жетон.
+ent-RMCIDSPPCard = ID-карта СПН
+    .desc = ID-карта офицера СПН.
+ent-RMCIDSPPHidden = жетон
+    .desc = Жетон морпеха.
+ent-RMCIDSPPRifleman = жетон СПН
+    .desc = Солдатский жетон.
+ent-RMCIDSPPRiflemanHidden = жетон
+    .desc = Жетон морпеха.

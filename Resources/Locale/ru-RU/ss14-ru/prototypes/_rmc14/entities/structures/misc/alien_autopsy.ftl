@@ -1,0 +1,13 @@
+ent-RMCAlienLabcage = лабораторная клетка
+    .desc = Пусто.
+ent-RMCAlienLabcageBroken = лабораторная клетка
+ent-RMCAlienTank = криобак
+    .desc = Внутри что-то большое...
+ent-RMCAlienTankBroken = криобак
+ent-RMCAlienTankEmpty = криобак
+    .desc = Пусто.
+ent-RMCAlienTankLarva = криобак
+    .desc = Внутри что-то похожее на червя...
+ent-RMCAlienTankParasite = криобак
+    .desc = Внутри что-то похожее на паука...
+ent-RMCResearchThingies = полка с банками
