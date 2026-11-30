@@ -3,3 +3,4 @@ ent-ActionAIViewLaws = Просмотреть законы
 ent-ActionJumpToCore = Перейти к ядру
     .desc = Возвращает ваш обзор к ядру.
 ent-ActionSurvCameraLights = Подсветка камер
+    .desc = Включить подсветку камер наблюдения там, куда вы смотрите.

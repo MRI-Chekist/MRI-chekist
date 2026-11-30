@@ -1,7 +1,11 @@
 ent-RMCBaseProjectileRocket84mm = осколочно-фугасная ракета 84mm
+    .desc = Ой-ой.
 ent-RMCProjectileRocket84mm = осколочно-фугасная ракета 84mm
+    .desc = Ой-ой.
 ent-RMCProjectileRocket84mmAntiArmor = противотанковая ракета 84mm
+    .desc = Ой-ой.
 ent-RMCProjectileRocket84mmWhitePhosphorus = ракета 84mm с белым фосфором
+    .desc = Ой-ой.
 ent-RMCRocket84mm = осколочно-фугасная ракета 84mm
 ent-RMCRocket84mmAntiArmor = противотанковая ракета 84mm
 ent-RMCRocket84mmWhitePhosphorus = ракета 84mm с белым фосфором

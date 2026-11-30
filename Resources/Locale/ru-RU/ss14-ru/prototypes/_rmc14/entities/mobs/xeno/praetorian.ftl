@@ -1,5 +1,10 @@
 ent-CMXenoPraetorian = Преторианец
+    .desc = Огромный, нависающий пришелец.
 ent-RMCXenoPraetorianDancer = Преторианец
+    .desc = Огромный, нависающий пришелец.
 ent-RMCXenoPraetorianOppressor = Преторианец
+    .desc = Огромный, нависающий пришелец.
 ent-RMCXenoPraetorianValkyrie = Преторианец
+    .desc = Огромный, нависающий пришелец.
 ent-RMCXenoPraetorianVanguard = Преторианец
+    .desc = Огромный, нависающий пришелец.

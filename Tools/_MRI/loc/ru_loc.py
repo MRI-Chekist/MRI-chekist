@@ -4,6 +4,8 @@
   python ru_loc.py import-corvax PATH   copy matching Russian strings from a space-syndicate/space-station-14 checkout
   python ru_loc.py todo [--out DIR]     write English strings that still have no Russian, as .ftl batches
   python ru_loc.py apply FILE.ftl...    merge translated .ftl batches into Resources/Locale/ru-RU
+  python ru_loc.py descs [--out TSV]    unique English descriptions of translated entities, to fill in
+  python ru_loc.py apply-descs TSV...   put the filled-in descriptions on every entity with that English text
   python ru_loc.py check                validate ru-RU against en-US
   python ru_loc.py stats                how much is translated
 
@@ -542,6 +544,9 @@ def cmd_stats(args):
     ent_done = sum(1 for eid in ents if "ent-" + eid in store.ru)
     print(f"messages: {msg_done}/{msg_total} ({100 * msg_done // max(msg_total, 1)}%)")
     print(f"entities: {ent_done}/{len(ents)} ({100 * ent_done // max(len(ents), 1)}%)")
+    with_desc = sum(1 for eid in ents if "ent-" + eid in store.ru and english_pair(store.ents, eid)[1])
+    no_desc = sum(1 for _ in missing_descs(store))
+    print(f"descriptions: {with_desc - no_desc}/{with_desc} ({100 * (with_desc - no_desc) // max(with_desc, 1)}%)")
 
 
 def plain_text(entry):
@@ -594,6 +599,50 @@ def cmd_apply_tsv(args):
     print(f"applied {added} messages from {len(table)} texts, wrote {store.write()} files")
 
 
+def missing_descs(store):
+    """(entity id, English description) of translated entities that still show the English description.
+
+    The engine reads .desc only from the entity's own ent-<id> entry, so every entity needs its own line."""
+    for eid, ent in sorted(store.ents.items(), key=lambda x: x[1]["rel"]):
+        e = store.ru.get("ent-" + eid)
+        if ent["abstract"] or e is None or any(a.id.name == "desc" for a in e.attributes):
+            continue
+        desc = english_pair(store.ents, eid)[1]
+        if desc:
+            yield eid, desc
+
+
+def cmd_descs(args):
+    store = Store()
+    rx = re.compile(args.files)
+    seen = OrderedDict()
+    for eid, desc in missing_descs(store):
+        if rx.search(store.ents[eid]["rel"].replace(os.sep, "/")):
+            seen.setdefault(desc, []).append(eid)
+    with open(args.out, "w", encoding="utf-8", newline="\n") as f:
+        for desc, ids in seen.items():
+            rel = store.ents[ids[0]]["rel"].replace(os.sep, "/")
+            f.write("\t".join((desc, "", ids[0], english_pair(store.ents, ids[0])[0], rel)) + "\n")
+    print(f"{sum(map(len, seen.values()))} entities, {len(seen)} unique descriptions -> {args.out}")
+
+
+def cmd_apply_descs(args):
+    store = Store()
+    table = {}
+    for path in args.files:
+        for line in read_text(path).splitlines():
+            cols = line.split("\t")
+            if len(cols) > 1 and cols[0].strip() and cols[1].strip():
+                table[cols[0].strip()] = cols[1].strip()
+    added = 0
+    for eid, desc in list(missing_descs(store)):
+        if desc in table:
+            attr = ast.Attribute(ast.Identifier("desc"), text_pattern(table[desc]))
+            store.ru["ent-" + eid].attributes.insert(0, attr)
+            added += 1
+    print(f"applied {added} descriptions from {len(table)} texts, wrote {store.write()} files")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -618,6 +667,13 @@ def main():
     p.add_argument("files", nargs="+")
     p.add_argument("--keys", default=".")
     p.set_defaults(fn=cmd_apply_tsv)
+    p = sub.add_parser("descs", help="unique English descriptions of translated entities -> TSV to fill in")
+    p.add_argument("--files", default=".", help="regex on prototype paths, e.g. _RMC14/Entities/Objects")
+    p.add_argument("--out", default="descs.tsv")
+    p.set_defaults(fn=cmd_descs)
+    p = sub.add_parser("apply-descs", help="English<TAB>Russian lines -> .desc of every entity with that English text")
+    p.add_argument("files", nargs="+")
+    p.set_defaults(fn=cmd_apply_descs)
     args = ap.parse_args()
     sys.exit(args.fn(args) or 0)
 

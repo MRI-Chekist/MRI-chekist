@@ -1,7 +1,14 @@
 ent-ActionFindParasite = Найти паразита
+    .desc = Найти паразитов, за которых можно сыграть
 ent-ActionJoinXeno = Войти за ксеноса
+    .desc = Найти закопанную личинку, за которую можно зайти.
 ent-ActionStopBeingFriends = Оставить друга
+    .desc = Перестать быть воображаемым другом.
 ent-ActionToggleMarineHud = HUD морпехов
+    .desc = Показать или скрыть значки морпехов.
 ent-ActionToggleVisibility = Видимость
+    .desc = Переключает вашу видимость. Даже невидимого вас друг по-прежнему слышит.
 ent-ActionToggleXenoHud = HUD ксеносов
+    .desc = Показать или скрыть полоски здоровья и плазмы ксенонидов.
 ent-RMCActionToggleDeadChat = Заглушить чат мёртвых
+    .desc = Скрыть сообщения чата мёртвых и их облачка речи.

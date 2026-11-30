@@ -19,4 +19,5 @@ ent-VehicleCartridgeBoyarsDualCannon10x50mm = патрон (10x50mm)
 ent-VehicleCartridgeRERotaryCannon10x50mm = патрон (10x50mm)
 ent-VehicleCartridgeSentry10x50mm = патрон (10x50mm)
 ent-VehicleProjectileRocket84mmAntiArmor = осколочно-фугасная ракета 84mm
+    .desc = Ой-ой.
 ent-VehicleRocket84mmAntiArmor = противотанковая ракета 84mm

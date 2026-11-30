@@ -1,6 +1,7 @@
 ent-CMBulletPistol9mm = пуля (9mm)
 ent-CMCartridgePistol9mm = патрон (9mm)
 ent-CMMagazinePistolM1984 = магазин M1984 (9mm)
+    .desc = Пистолетный магазин.
 ent-CMWeaponPistolM1984 = служебный пистолет M1984
 ent-CMWeaponPistolM1984Custom = именной служебный пистолет M1984
 ent-CMWeaponPistolM1984Empty = служебный пистолет M1984

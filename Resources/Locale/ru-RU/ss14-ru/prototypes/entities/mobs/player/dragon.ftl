@@ -5,6 +5,7 @@ ent-ActionDragonsBreath = [color=orange]Дыхание дракона[/color]
 ent-ActionSpawnRift = Создать карповый разлом
     .desc = Создать карповый разлом, который будет периодически призывать карпов.
 ent-DragonsBreathGun = лёгкое дракона
+    .desc = Для драконьего дыхания.
 ent-MobDragon = космический дракон
     .desc = Летающий левиафан, имеющий мало общего с космическими карпами.
 ent-MobDragonDungeon = космический дракон
