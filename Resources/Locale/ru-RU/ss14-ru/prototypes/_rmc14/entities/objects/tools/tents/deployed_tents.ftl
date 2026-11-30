@@ -1,0 +1,9 @@
+ent-RMCTentUNMCBig = большая палатка КМП ООН
+ent-RMCTentUNMCExtended = увеличенная полевая палатка КМП ООН
+ent-RMCTentUNMCExtendedCorrespondent = полевая палатка корреспондента
+ent-RMCTentUNMCExtendedMP = палатка военной полиции КМП ООН
+ent-RMCTentUNMCExtendedMess = палатка столовой КМП ООН
+ent-RMCTentUNMCExtendedReq = палатка снабжения КМП ООН
+ent-RMCTentUNMCStandard = полевая палатка КМП ООН
+ent-RMCTentUNMCStandardCommand = командная палатка КМП ООН
+ent-RMCTentUNMCStandardMedical = медицинская палатка КМП ООН

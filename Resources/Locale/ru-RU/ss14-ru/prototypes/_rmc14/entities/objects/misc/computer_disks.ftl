@@ -1,0 +1,15 @@
+ent-RMCIntelComputerDisk1 = серая дискета
+ent-RMCIntelComputerDisk10 = красная дискета
+ent-RMCIntelComputerDisk11 = синяя дискета
+ent-RMCIntelComputerDisk12 = синяя дискета
+ent-RMCIntelComputerDisk13 = треснувшая синяя дискета
+ent-RMCIntelComputerDisk14 = треснувшая синяя дискета
+ent-RMCIntelComputerDisk15 = окровавленная синяя дискета
+ent-RMCIntelComputerDisk2 = серая дискета
+ent-RMCIntelComputerDisk3 = белая дискета
+ent-RMCIntelComputerDisk4 = белая дискета
+ent-RMCIntelComputerDisk5 = белая дискета
+ent-RMCIntelComputerDisk6 = зелёная дискета
+ent-RMCIntelComputerDisk7 = зелёная дискета
+ent-RMCIntelComputerDisk8 = красная дискета
+ent-RMCIntelComputerDisk9 = красная дискета

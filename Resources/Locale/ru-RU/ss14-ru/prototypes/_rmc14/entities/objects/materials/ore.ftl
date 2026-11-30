@@ -1,0 +1,16 @@
+ent-RMCCoal = углеродистая порода
+ent-RMCCoal1 = углеродистая порода
+ent-RMCDiamondOre = алмазы
+ent-RMCDiamondOre1 = алмазы
+ent-RMCGoldOre = самородное золото
+ent-RMCGoldOre1 = самородное золото
+ent-RMCIronOre = гематит
+ent-RMCIronOre1 = гематит
+ent-RMCPlasmaOre = кристаллы форона
+ent-RMCPlasmaOre1 = кристаллы форона
+ent-RMCPlatinumOre = необработанная платина
+ent-RMCPlatinumOre1 = необработанная платина
+ent-RMCSilverOre = самородное серебро
+ent-RMCSilverOre1 = самородное серебро
+ent-RMCUraniumOre = урановая смолка
+ent-RMCUraniumOre1 = урановая смолка

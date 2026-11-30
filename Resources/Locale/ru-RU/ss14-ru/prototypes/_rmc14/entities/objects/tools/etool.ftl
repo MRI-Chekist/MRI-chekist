@@ -1,0 +1,1 @@
+ent-CMEntrenchingTool = сапёрная лопатка

@@ -1,0 +1,12 @@
+ent-RMCDropshipAttachmentAmmoGAU = ящик универсальных снарядов 30mm PGU-100
+ent-RMCDropshipAttachmentAmmoGAUAP = ящик противотанковых снарядов 30mm PGU-105
+ent-RMCDropshipAttachmentAmmoLaunchableSentry = сбрасываемая турель A/C-49-P
+ent-RMCDropshipAttachmentAmmoRocketBanshee = AGM-227 «Банши»
+ent-RMCDropshipAttachmentAmmoRocketHarpoon = AGM-184 «Гарпун II»
+ent-RMCDropshipAttachmentAmmoRocketKeeper = GBU-67 «Хранитель II»
+ent-RMCDropshipAttachmentAmmoRocketMiniMike = AGR-59 «Мини-Майк»
+ent-RMCDropshipAttachmentAmmoRocketMiniMikeIncendiary = AGR-59-I «Мини-Майк»
+ent-RMCDropshipAttachmentAmmoRocketNapalm = AGM-99 «Напалм»
+ent-RMCDropshipAttachmentAmmoRocketThermobaric = BLU-200 «Драконье дыхание»
+ent-RMCDropshipAttachmentAmmoRocketWidowmaker = AIM-224B «Вдоводел»
+ent-RMCEffectExplosionParticle = взрыв

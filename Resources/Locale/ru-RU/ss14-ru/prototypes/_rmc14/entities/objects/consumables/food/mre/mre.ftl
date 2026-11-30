@@ -1,0 +1,13 @@
+ent-CMMRE = сухпаёк КМП ООН
+ent-RMCBoxMRE = коробка сухпайков (x12)
+ent-RMCBoxMREEmpty = коробка сухпайков (x12)
+ent-RMCBoxMRETSE = коробка рационов ORP (x12)
+ent-RMCBoxMRETSEEmpty = коробка рационов ORP (x12)
+ent-RMCBoxMREWEYA = коробка рационов Вестон-Ямада (x12)
+ent-RMCBoxMREWEYAEmpty = коробка рационов Вестон-Ямада (x12)
+ent-RMCMRECLF = завёрнутая самодельная еда
+ent-RMCMRESPP = рацион СПН IRP
+ent-RMCMRETSE = рацион ИТС ORP
+ent-RMCMREWeYa = рацион Вестон-Ямада
+ent-RMCMREWeYaPMC = рацион ЧВК CFR
+ent-RMCSurvivalRationSPP = аварийный рацион СПН

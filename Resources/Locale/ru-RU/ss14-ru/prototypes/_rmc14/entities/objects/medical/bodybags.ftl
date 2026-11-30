@@ -1,0 +1,10 @@
+ent-CMBodyBag = мешок для тела
+ent-CMBodyBagFolded = мешок для тела
+ent-CMStasisBag = стазисный мешок
+ent-CMStasisBagFolded = стазисный мешок
+ent-RMCBodyBagOpen = мешок для тела
+ent-RMCStasisBagUsed = использованный стазисный мешок
+ent-RMCThermalTarp = реактивный термотент V3
+ent-RMCThermalTarpFolded = реактивный термотент V3
+ent-RMCThermalTarpV2 = реактивный термотент V2
+ent-RMCThermalTarpV2Folded = реактивный термотент V2

@@ -1,0 +1,16 @@
+ent-RMCPaperCLFRocinante = журнал капитана
+ent-RMCPaperCLFVaradero = SOS!
+ent-RMCPaperExecutionOrder = приказ о казни
+ent-RMCPaperP304 = форма P-304: запрос в оружейную
+ent-RMCPaperP399 = форма P-399: получение снаряжения
+ent-RMCPaperP401 = форма P-401: рапорт о происшествии
+ent-RMCPaperP402 = форма P-402: переписка с прокуратурой
+ent-RMCPaperP403 = форма P-403: рапорт об аресте
+ent-RMCPaperP404 = форма P-404: показания свидетеля
+ent-RMCPaperP415 = форма P-415: протокол о злоупотреблении властью
+ent-RMCPaperP508 = форма P-508: ордер на обыск
+ent-RMCPaperP509 = форма P-509: ордер на арест
+ent-RMCPaperP512 = форма P-512: запрос на высадку
+ent-RMCPaperP605 = форма P-605: рапорт о происшествии
+ent-RMCPaperP701 = форма P-701: список проверки при помещении в бриг
+ent-RMCPaperP702 = форма P-702: список проверки при оформлении

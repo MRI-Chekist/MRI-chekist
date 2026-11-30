@@ -1,0 +1,1 @@
+ent-RMCIntelDetector = детектор данных

@@ -1,0 +1,16 @@
+ent-RMCGuidebookChainOfCommand = «Звания морской пехоты: цепочка командования и звания КМП ООН»
+ent-RMCGuidebookChemistry = «Химические реакции и как они портят вам день»
+ent-RMCGuidebookConstruction = «Строительство и разрушение»
+ent-RMCGuidebookCooking = «Кастрюли и блюда: путеводитель по кухням морской пехоты»
+ent-RMCGuidebookDetective = «Фильм-нуар: правильный порядок расследования»
+ent-RMCGuidebookDrinks = «Рецепты бармена: как мешать напитки и менять жизни под бомбёжкой»
+ent-RMCGuidebookEngineering = «Инструменты, радиоволны и электросети»
+ent-RMCGuidebookHacking = «Взломай крота: как работают электрические компоненты»
+ent-RMCGuidebookLawMarine = «Закон КМП»
+ent-RMCGuidebookLawMarineProvost = «Закон КМП: особое издание прокуратуры»
+ent-RMCGuidebookLiaison = «Что можно и чего нельзя: практическое пособие представителя Вестон-Ямада»
+ent-RMCGuidebookMedical = «Принципы и практика медицины»
+ent-RMCGuidebookReactor = «Как реагировать: обслуживание термоядерного реактора S-52»
+ent-RMCGuidebookSOP = «Стандартный порядок действий»
+ent-RMCGuidebookSurgery = «Хирургический справочник»
+ent-RMCGuidebookTelecomms = «Подпространственная связь и вы»

@@ -1,0 +1,17 @@
+ent-LandingZoneLightFour = посадочный огонь
+ent-LandingZoneLightOne = посадочный огонь
+ent-LandingZoneLightStanding = посадочный огонь
+ent-LandingZoneLightThree = посадочный огонь
+ent-LandingZoneLightTwo = посадочный огонь
+ent-RMCEngineerShipLight = круглый светильник
+ent-RMCFloodlightBroken = высокий сломанный прожектор
+ent-RMCLZFloodlight = посадочный огонь
+ent-RMCSmallFloodlight = малый прожектор
+ent-RMCSmallFloodlightUnanchored = малый прожектор
+ent-RMCStreetlight = уличный фонарь колонии
+ent-RMCStreetlightBroken = сломанный уличный фонарь колонии
+ent-RMCTallFloodlight = высокий прожектор
+ent-RMCTrafficLight = светофор
+ent-RMCTrafficLightAlt = светофор
+ent-RMCTrafficLightBroken = сломанный светофор
+ent-RMCTrafficLightBrokenAlt = сломанный светофор

@@ -1,0 +1,16 @@
+ent-RMCFoodCubanCarp = кубинский карп
+ent-RMCFoodFishFingers = рыбные палочки
+ent-RMCFoodFishSnacks = рыбные снеки
+ent-RMCFoodLegacyBay = рыбный снек «Легаси Бэй»
+ent-RMCFoodMeatFish = рыбное мясо
+ent-RMCFoodMeatFishAndChips = фиш-энд-чипс
+ent-RMCFoodMeatFishBass = мясо окуня
+ent-RMCFoodMeatFishBluegill = мясо синежаберника
+ent-RMCFoodMeatFishCrab = крабовое мясо
+ent-RMCFoodMeatFishCrabShell = крабовое мясо
+ent-RMCFoodMeatFishGrilled = жареное рыбное филе
+ent-RMCFoodMeatFishSalmon = мясо лосося
+ent-RMCFoodMeatFishSockSquid = мясо носочного кальмара
+ent-RMCFoodMeatFishSquid = мясо кальмара
+ent-RMCFoodMeatFishSushi = ролл с рыбой
+ent-RMCFoodMeatFishWhitePerch = мясо белого окуня

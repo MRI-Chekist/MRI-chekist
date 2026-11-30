@@ -1,0 +1,12 @@
+ent-CMBurnKit1 = противоожоговый набор
+ent-CMBurnKit10 = противоожоговый набор
+ent-CMGauze1 = медицинский бинт
+ent-CMGauze10 = медицинский бинт
+ent-CMSurgicalLine = хирургическая нить
+ent-CMSynthGraft = синтетический трансплантат
+ent-CMTraumaKit1 = травматологический набор
+ent-CMTraumaKit10 = травматологический набор
+ent-CMUpgradedBurnKit1 = улучшенный противоожоговый набор
+ent-CMUpgradedBurnKit10 = улучшенный противоожоговый набор
+ent-CMUpgradedTraumaKit1 = улучшенный травматологический набор
+ent-CMUpgradedTraumaKit10 = улучшенный травматологический набор

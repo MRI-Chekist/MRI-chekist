@@ -1,0 +1,9 @@
+ent-RMCPaperWeYaLiaisonBriefingChances = официальный документ Вестон-Ямада
+ent-RMCPaperWeYaLiaisonBriefingFiorina = официальный документ Вестон-Ямада
+ent-RMCPaperWeYaLiaisonBriefingHybrisa = официальный документ Вестон-Ямада
+ent-RMCPaperWeYaLiaisonBriefingKutjevo = официальный документ Вестон-Ямада
+ent-RMCPaperWeYaLiaisonBriefingLV624 = официальный документ Вестон-Ямада
+ent-RMCPaperWeYaLiaisonBriefingShivas = официальный документ Вестон-Ямада
+ent-RMCPaperWeYaLiaisonBriefingSolaris = официальный документ Вестон-Ямада
+ent-RMCPaperWeYaLiaisonBriefingSorokyne = официальный документ Вестон-Ямада
+ent-RMCPaperWeYaLiaisonBriefingVaradero = официальный документ Вестон-Ямада

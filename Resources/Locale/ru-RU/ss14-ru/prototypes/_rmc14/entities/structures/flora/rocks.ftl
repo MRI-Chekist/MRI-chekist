@@ -1,0 +1,12 @@
+ent-RMCRockColourable1 = камни
+ent-RMCRockColourable10 = камни
+ent-RMCRockColourable11 = камни
+ent-RMCRockColourable12 = камни
+ent-RMCRockColourable2 = камни
+ent-RMCRockColourable3 = камни
+ent-RMCRockColourable4 = камни
+ent-RMCRockColourable5 = камни
+ent-RMCRockColourable6 = камни
+ent-RMCRockColourable7 = камни
+ent-RMCRockColourable8 = камни
+ent-RMCRockColourable9 = камни

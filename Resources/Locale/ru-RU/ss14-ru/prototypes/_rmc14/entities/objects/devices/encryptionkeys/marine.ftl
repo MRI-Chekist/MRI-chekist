@@ -1,0 +1,11 @@
+ent-CMEncryptionKeyAlpha = ключ шифрования «Альфы»
+ent-CMEncryptionKeyBravo = ключ шифрования «Браво»
+ent-CMEncryptionKeyCharlie = ключ шифрования «Чарли»
+ent-CMEncryptionKeyDelta = ключ шифрования «Дельты»
+ent-CMEncryptionKeyEcho = ключ шифрования «Эхо»
+ent-CMEncryptionKeyFoxtrot = ключ шифрования «Фокстрота»
+ent-CMEncryptionKeySOF = ключ шифрования ССО
+ent-CMEncryptionKeySquadLeader = ключ шифрования командира отряда
+ent-RMCEncryptionKeyFORECON = ключ шифрования FORECON
+ent-RMCEncryptionKeyFORECONPVE = ключ шифрования FORECON
+ent-RMCEncryptionKeySunRiders = ключ шифрования «Солнечных всадников»

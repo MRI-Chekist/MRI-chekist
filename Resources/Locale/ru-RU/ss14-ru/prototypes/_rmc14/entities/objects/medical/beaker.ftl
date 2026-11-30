@@ -1,0 +1,15 @@
+ent-CMBeaker = мензурка
+ent-CMBeakerLarge = большая мензурка
+ent-CMMiniTank = умный заправочный бак MS-11
+ent-RMCBeakerHighCapacity = мензурка повышенной ёмкости
+ent-RMCPressurizedCanister = баллон под давлением
+ent-RMCPressurizedCanisterBicaridine = баллон под давлением
+ent-RMCPressurizedCanisterKeloDerm = баллон под давлением
+ent-RMCPressurizedCanisterKelotane = баллон под давлением
+ent-RMCPressurizedCanisterMeraBic = баллон под давлением
+ent-RMCPressurizedCanisterTricordrazine = баллон под давлением
+ent-RMCPressurizedCanisterTricordrazineRevival = баллон под давлением
+ent-RMCReagentJug = кувшин для реагентов
+ent-RMCVial = ампула
+ent-RMCVialEpinephrine = ампула эпинефрина
+ent-RMCVialTricordrazine = ампула трикордразина

@@ -1,0 +1,1 @@
+ent-RMCHollowCane = изысканная трость

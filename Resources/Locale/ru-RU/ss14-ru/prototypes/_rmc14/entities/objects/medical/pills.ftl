@@ -1,0 +1,16 @@
+ent-CMPill = таблетка
+ent-CMPillBicaridine = таблетка
+ent-CMPillDexalin = таблетка
+ent-CMPillDylovene = таблетка
+ent-CMPillInaprovaline = таблетка
+ent-CMPillKelotane = таблетка
+ent-CMPillTricordrazine = таблетка
+ent-RMCPillAntiZed = таблетка
+ent-RMCPillCyanide = таблетка
+ent-RMCPillDexalinPlus = таблетка
+ent-RMCPillImidazoline = таблетка
+ent-RMCPillIron = таблетка
+ent-RMCPillKelotaneDermaline = таблетка
+ent-RMCPillMeralyneBicaridine = таблетка
+ent-RMCPillRussianRed = таблетка
+ent-RMCPillUltrazineUnmarked = таблетка без маркировки

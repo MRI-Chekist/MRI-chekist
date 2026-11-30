@@ -1,0 +1,10 @@
+ent-RMCToolboxElectrical = ящик с электроинструментами
+ent-RMCToolboxElectricalFilled = ящик с электроинструментами
+ent-RMCToolboxEmergency = аварийный ящик с инструментами
+ent-RMCToolboxEmergencyFilled = аварийный ящик с инструментами
+ent-RMCToolboxMechanical = ящик с механическими инструментами
+ent-RMCToolboxMechanicalFilled = ящик с механическими инструментами
+ent-RMCToolboxMechanicalGreen = ящик с механическими инструментами
+ent-RMCToolboxMechanicalGreenFilled = ящик с механическими инструментами
+ent-RMCToolboxSyndicate = подозрительный ящик с инструментами
+ent-RMCToolboxSyndicateFilled = подозрительный ящик с инструментами

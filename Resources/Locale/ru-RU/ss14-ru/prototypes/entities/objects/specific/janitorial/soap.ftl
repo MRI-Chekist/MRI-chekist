@@ -1,5 +1,6 @@
 ent-Soap = мыло
     .desc = Дешёвый брусок мыла. Не пахнет.
+ent-SoapBorg = мыло
 ent-SoapDeluxe = мыло
     .desc = Брусок мыла престижного бренда Waffle Co. Пахнет земляникой.
 ent-SoapHomemade = мыло

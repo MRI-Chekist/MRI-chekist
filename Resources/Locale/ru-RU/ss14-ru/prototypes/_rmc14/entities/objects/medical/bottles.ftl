@@ -1,0 +1,14 @@
+ent-CMBottleBicaridine = бутылочка бикаридина
+ent-CMBottleDexalin = бутылочка дексалина
+ent-CMBottleDylovene = бутылочка диловена
+ent-CMBottleEmpty = бутылочка
+ent-CMBottleInaprovaline = бутылочка инапровалина
+ent-CMBottleKelotane = бутылочка келотана
+ent-CMBottleTricordrazine = бутылочка трикордразина
+ent-RMCBottleAntiZed = бутылочка лекарства от «Патогена»
+ent-RMCBottleEpinephrine = бутылочка эпинефрина
+ent-RMCBottleMindbreaker = бутылочка «Разрушителя разума»
+ent-RMCLargeBottleDexalinPlus = большая бутыль дексалина плюс
+ent-RMCLargeBottleEmpty = большая бутыль
+ent-RMCLargeBottleKelotaneDermaline = большая бутыль келотана с дермалином
+ent-RMCLargeBottleMeralyneBicaridine = большая бутыль мералина с бикаридином

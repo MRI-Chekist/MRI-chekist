@@ -1,0 +1,1 @@
+ent-RMCTabletCO = командный планшет

@@ -1,0 +1,12 @@
+ent-RMCCondiment = контейнер для приправ
+ent-RMCCondimentCornOil = кукурузное масло
+ent-RMCCondimentEnzyme = универсальный фермент
+ent-RMCCondimentHotsauceCholula = бутылка «Чолулы»
+ent-RMCCondimentHotsauceFranks = бутылка «Ред Хот»
+ent-RMCCondimentHotsauceSriracha = бутылка шрирачи
+ent-RMCCondimentHotsauceTabasco = бутылка табаско
+ent-RMCCondimentKetchup = кетчуп
+ent-RMCCondimentSmallPepper = перечная мельница
+ent-RMCCondimentSmallSalt = солонка
+ent-RMCCondimentSoysauce = соевый соус
+ent-RMCCondimentSugar = сахар

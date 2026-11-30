@@ -1,0 +1,12 @@
+ent-CMCrowbarRed = аварийный лом
+ent-CMHandLabeler = ручной этикетировщик
+ent-CMMultitool = тюнер доступа охраны
+ent-CMScrewdriver = отвёртка
+ent-CMTRayScanner = терагерцовый сканер
+ent-CMWirecutter = кусачки
+ent-CMWrench = гаечный ключ
+ent-RMCShovel = лопата
+ent-RMCTacticalPrybar = тактическая монтировка
+ent-RMCWireSnappers = ножницы для проволоки
+ent-RMCWireSnappersNoRepeat = ножницы для проволоки
+ent-RMCWireSnappersNormal = ножницы для проволоки

@@ -1,0 +1,9 @@
+ent-RMCSyringeCase = футляр для шприцев
+ent-RMCSyringeCaseFilled = футляр для шприцев
+ent-RMCSyringeCaseFilledBurn = футляр для шприцев
+ent-RMCSyringeCaseFilledOxygen = футляр для шприцев
+ent-RMCSyringeCaseFilledPMC = футляр для шприцев
+ent-RMCSyringeCaseFilledPMCLooted = футляр для шприцев
+ent-RMCSyringeCaseFilledRCM = футляр для шприцев
+ent-RMCSyringeCaseFilledToxin = футляр для шприцев
+ent-RMCSyringeCaseFilledWhiteout = футляр для шприцев

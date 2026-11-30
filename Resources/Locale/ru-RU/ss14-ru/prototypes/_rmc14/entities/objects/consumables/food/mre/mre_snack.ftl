@@ -1,0 +1,12 @@
+ent-CMMREComponentBiscuit = компонент сухпайка (печенье)
+ent-CMMREComponentMeatballs = компонент сухпайка (фрикадельки)
+ent-CMMREComponentPeanuts = компонент сухпайка (арахис)
+ent-CMMREComponentPretzels = компонент сухпайка (крендельки)
+ent-CMMREComponentSushi = компонент сухпайка (суши)
+ent-CMMREFoodBiscuit = печенье
+ent-CMMREFoodMeatballs = фрикадельки
+ent-CMMREFoodPeanuts = арахис
+ent-CMMREFoodPretzels = крендельки
+ent-CMMREFoodSushi = суши
+ent-RMCMREComponentMeatzels = компонент сухпайка (мясные крендельки)
+ent-RMCMREFoodMeatzels = мясные крендельки

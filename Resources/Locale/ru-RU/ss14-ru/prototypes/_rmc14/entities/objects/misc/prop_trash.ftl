@@ -1,0 +1,9 @@
+ent-RMCPropBananaPeel = банановая кожура
+ent-RMCPropCuppaJoeLid = крышка стаканчика «Дейли Грайнд»
+ent-RMCPropCuppaJoeLidStack = стопка крышек стаканчиков «Дейли Грайнд»
+ent-RMCPropCuppaJoeNoLid = пустой стаканчик «Дейли Грайнд»
+ent-RMCPropCuppaJoeNoLidStack = стопка пустых стаканчиков «Дейли Грайнд»
+ent-RMCPropPlate = тарелка
+ent-RMCPropPlateCeramic = керамическая тарелка
+ent-RMCPropTrashFull = полный мусорный мешок
+ent-RMCPropTrashTray = поднос

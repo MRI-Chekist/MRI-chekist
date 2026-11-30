@@ -16,6 +16,7 @@ ent-SheetPlasteel1 = пласталь
 ent-SheetPlasteel10 = пласталь
     .desc = Металлический лист, широко применяемый на станции в различных целях.
     .suffix = 10
+ent-SheetPlasteelLingering0 = пласталь
 ent-SheetSteel = сталь
     .desc = Металлический лист, широко применяемый на станции в различных целях.
     .suffix = Полный

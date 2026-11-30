@@ -1,0 +1,13 @@
+ent-RMCIDCardChefCorpse = опознавательный голобейдж на шнурке
+ent-RMCIDCardColonialDivisionManager = ID-карта руководителя колониального подразделения
+ent-RMCIDCardConstableCorpse = серебряный значок TSEPA
+ent-RMCIDCardFORECONSpotter = жетоны корректировщика FORECON
+ent-RMCIDCardFireProtectionSpecialistCorpse = опознавательный голобейдж на шнурке
+ent-RMCIDCardMinerCorpse = опознавательный голобейдж на шнурке
+ent-RMCIDCardPMCCorpse = голозначок ЧВК
+ent-RMCIDCardPMCGoonCorpse = голозначок ЧВК
+ent-RMCIDCardPMCGoonLeadCorpse = голозначок ЧВК
+ent-RMCIDCardPrisonerCorpse = опознавательный голобейдж на шнурке
+ent-RMCIDCardRiotOfficerCorpse = серебряный опознавательный голозначок
+ent-RMCIDCardTyrargoMedic = жетоны медика
+ent-RMCIDCardTyrargoTrooper = жетоны стрелка

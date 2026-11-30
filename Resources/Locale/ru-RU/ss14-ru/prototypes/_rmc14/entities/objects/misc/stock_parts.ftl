@@ -1,0 +1,17 @@
+ent-CMStockPartCapacitor = конденсатор
+ent-CMStockPartCapacitorAdvanced = улучшенный конденсатор
+ent-CMStockPartCapacitorSuper = суперконденсатор
+ent-CMStockPartManipulatorMicro = микроманипулятор
+ent-CMStockPartManipulatorNano = наноманипулятор
+ent-CMStockPartManipulatorPico = пикоманипулятор
+ent-CMStockPartMatterAdvanced = улучшенный контейнер материи
+ent-CMStockPartMatterBin = контейнер материи
+ent-CMStockPartMatterBinSuper = суперконтейнер материи
+ent-CMStockPartMicroLaser = микролазер
+ent-CMStockPartMicroLaserHigh = мощный микролазер
+ent-CMStockPartMicroLaserUltra = сверхмощный микролазер
+ent-CMStockPartSMESCoil = сверхпроводящая магнитная катушка
+ent-CMStockPartScanningModule = сканирующий модуль
+ent-CMStockPartScanningModuleAdvanced = улучшенный сканирующий модуль
+ent-CMStockPartScanningModulePhasic = фазовый сканирующий модуль
+ent-CMStockPartScreen = экран консоли

@@ -1,0 +1,13 @@
+ent-RMCDrinkAlcoholVodkaChess = водка «Красная звезда»
+ent-RMCDrinkAlcoholVodkaChessBlackBishop = бутылка «Чёрный слон»
+ent-RMCDrinkAlcoholVodkaChessBlackKing = бутылка «Чёрный король»
+ent-RMCDrinkAlcoholVodkaChessBlackKnight = бутылка «Чёрный конь»
+ent-RMCDrinkAlcoholVodkaChessBlackPawn = бутылка «Чёрная пешка»
+ent-RMCDrinkAlcoholVodkaChessBlackQueen = бутылка «Чёрный ферзь»
+ent-RMCDrinkAlcoholVodkaChessBlackRook = бутылка «Чёрная ладья»
+ent-RMCDrinkAlcoholVodkaChessWhiteBishop = бутылка «Белый слон»
+ent-RMCDrinkAlcoholVodkaChessWhiteKing = бутылка «Белый король»
+ent-RMCDrinkAlcoholVodkaChessWhiteKnight = бутылка «Белый конь»
+ent-RMCDrinkAlcoholVodkaChessWhitePawn = бутылка «Белая пешка»
+ent-RMCDrinkAlcoholVodkaChessWhiteQueen = бутылка «Белый ферзь»
+ent-RMCDrinkAlcoholVodkaChessWhiteRook = бутылка «Белая ладья»

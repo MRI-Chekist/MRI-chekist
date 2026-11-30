@@ -1,0 +1,11 @@
+ent-RMCCoinChallenge = памятная монета «Падающих соколов»
+ent-RMCCoinChitin = хитиновая монета
+ent-RMCCoinCopper = медная монета
+ent-RMCCoinDiamond = алмазная монета
+ent-RMCCoinGold = золотая монета
+ent-RMCCoinIron = железная монета
+ent-RMCCoinPhoron = монета из твёрдого форона
+ent-RMCCoinPlatinum = платиновая монета
+ent-RMCCoinSilver = серебряная монета
+ent-RMCCoinUranium = урановая монета
+ent-RMCMoneybag = мешок денег

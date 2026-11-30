@@ -1,0 +1,13 @@
+ent-CMBedsheetBlue = простыня
+ent-CMBedsheetBrown = простыня
+ent-CMBedsheetGray = простыня
+ent-CMBedsheetGrayOrange = простыня
+ent-CMBedsheetGreen = простыня
+ent-CMBedsheetMedical = простыня
+ent-CMBedsheetOrange = простыня
+ent-CMBedsheetOrangeFull = простыня
+ent-CMBedsheetPurple = простыня
+ent-CMBedsheetRed = простыня
+ent-CMBedsheetWhite = простыня
+ent-CMBedsheetYellow = простыня
+ent-RMCBedsheetSoro = простыня

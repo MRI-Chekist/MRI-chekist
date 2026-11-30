@@ -1,0 +1,5 @@
+ent-RMCResearchUpgradeAutodocBrokenBone = исследовательское улучшение (автодок — переломы)
+ent-RMCResearchUpgradeAutodocInternalBleeding = исследовательское улучшение (автодок — внутреннее кровотечение)
+ent-RMCResearchUpgradeAutodocLarvaExtraction = исследовательское улучшение (автодок — извлечение паразита)
+ent-RMCResearchUpgradeAutodocOrganDamage = исследовательское улучшение (автодок — повреждения органов)
+ent-RMCResearchUpgradeSleeper = исследовательское улучшение (слипер)

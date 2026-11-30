@@ -1,0 +1,14 @@
+ent-RMCVirtualCrateLeft = левый гидравлический захват погрузчика
+ent-RMCVirtualCrateRight = правый гидравлический захват погрузчика
+ent-RMCVirtualDropshipAmmoLeft = левый гидравлический захват погрузчика
+ent-RMCVirtualDropshipAmmoRight = правый гидравлический захват погрузчика
+ent-RMCVirtualDropshipGearLeft = левый гидравлический захват погрузчика
+ent-RMCVirtualDropshipGearRight = правый гидравлический захват погрузчика
+ent-RMCVirtualFuelLeft = левый гидравлический захват погрузчика
+ent-RMCVirtualFuelRight = правый гидравлический захват погрузчика
+ent-RMCVirtualPowerLoaderLeft = левый гидравлический захват погрузчика
+ent-RMCVirtualPowerLoaderRight = правый гидравлический захват погрузчика
+ent-RMCVirtualWarheadLeft = левый гидравлический захват погрузчика
+ent-RMCVirtualWarheadLeftAegis = левый гидравлический захват погрузчика
+ent-RMCVirtualWarheadRight = правый гидравлический захват погрузчика
+ent-RMCVirtualWarheadRightAegis = правый гидравлический захват погрузчика

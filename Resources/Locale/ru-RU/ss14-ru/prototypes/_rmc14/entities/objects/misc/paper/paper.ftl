@@ -1,0 +1,9 @@
+ent-CMPaper = бумага
+ent-CMPaperAlmayerStorage = записка из аварийного хранилища «Алмайера»
+ent-CMPaperJudgement = приговор
+ent-RMCPaperAegisInfoFax = передача верховного командования
+ent-RMCPaperAegisLobbyInfoFax = передача верховного командования
+ent-RMCPaperBodyguardInstructions = инструкция телохранителя руководства (читать обязательно)
+ent-RMCPaperRequisitionInvoice = накладная снабжения
+ent-RMCPaperWeYa = официальный документ Вестон-Ямада
+ent-RMCPaperWeYaLiaison = документ Вестон-Ямада

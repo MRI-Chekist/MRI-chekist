@@ -1,0 +1,9 @@
+ent-RMCTentUNMCBigFolded = сложенная большая палатка КМП ООН
+ent-RMCTentUNMCExtendedCorrespondentFolded = сложенная полевая палатка корреспондента
+ent-RMCTentUNMCExtendedFolded = сложенная увеличенная полевая палатка КМП ООН
+ent-RMCTentUNMCExtendedMPFolded = сложенная палатка военной полиции КМП ООН
+ent-RMCTentUNMCExtendedMessFolded = сложенная палатка столовой КМП ООН
+ent-RMCTentUNMCExtendedReqFolded = сложенная палатка снабжения КМП ООН
+ent-RMCTentUNMCStandardCommandFolded = сложенная командная палатка КМП ООН
+ent-RMCTentUNMCStandardFolded = сложенная полевая палатка КМП ООН
+ent-RMCTentUNMCStandardMedicalFolded = сложенная медицинская палатка КМП ООН

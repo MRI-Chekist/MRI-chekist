@@ -1,0 +1,9 @@
+ent-CMIDCardBase = опознавательный голозначок
+ent-CMIDCardGold = золотой опознавательный голозначок
+ent-CMIDCardLanyard = опознавательный голобейдж на шнурке
+ent-CMIDCardSilver = серебряный опознавательный голозначок
+ent-CMIDCardStandardDogtag = жетон
+ent-RMCDogtagProp = жетон
+ent-RMCIDCardStandardDogtagHidden = жетон
+ent-RMCInformationDogtag = информационная бирка
+ent-RMCInformationDogtagProp = потускневшая информационная бирка

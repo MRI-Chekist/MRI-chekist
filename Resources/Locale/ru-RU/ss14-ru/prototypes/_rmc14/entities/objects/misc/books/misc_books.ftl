@@ -1,0 +1,15 @@
+ent-RMCBookAnodicMusic = «Будущее ФАНКА! Анодные синусы и ВЫ!»
+ent-RMCBookBrokenArrow = «Отчёт № 55 по итогам операции: операция "Правосудие"»
+ent-RMCBookCyrusAutobiography = «Будущее, ради которого стоит жить: восхождение Сайруса Солары»
+ent-RMCBookDarkLight = «Тёмный свет: день боли»
+ent-RMCBookIllandalBridge = «Воин Илландала: Мост ужаса»
+ent-RMCBookIllandalNecromancer = «Воин Илландала: Некромант Тетара»
+ent-RMCBookInterstellarLogistics = «Межзвёздная логистика и планирование в XXII веке»
+ent-RMCBookManga = «Я внезапно переродился лучшим учеником проклятой сверхъестественной школы меха-волшебниц с силами великого мага?! № 1308»
+ent-RMCBookPaperwork = «Бюрократия и бумажная работа: всё, что нужно знать»
+ent-RMCBookPrendergastMoor = «Иэн Прендергаст и убийство на пустоши»
+ent-RMCBookPrendergastShuttle = «Иэн Прендергаст и пропавший шаттл»
+ent-RMCBookSPP = «Подъём и становление Социалистических Прогрессивных Народов», Роберт Мендес
+ent-RMCBookStarHunter = «ЗВЁЗДНЫЙ ОХОТНИК»
+ent-RMCBookWEYA = «Вестон и Ямада: будущее уже наступило»
+ent-RMCBookXenobiology = «Живая вселенная: ксенобиология для начинающих!»

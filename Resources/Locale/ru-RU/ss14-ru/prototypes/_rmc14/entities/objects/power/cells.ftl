@@ -1,0 +1,15 @@
+ent-RMCPowerCell = батарея
+ent-RMCPowerCellAPC = усиленная батарея
+ent-RMCPowerCellAPCEmpty = усиленная батарея
+ent-RMCPowerCellAPCNoPower = усиленная батарея
+ent-RMCPowerCellCrap = перезаряжаемая мини-батарея Вестон-Ямада
+ent-RMCPowerCellCrapEmpty = перезаряжаемая мини-батарея Вестон-Ямада
+ent-RMCPowerCellHigh = батарея высокой ёмкости
+ent-RMCPowerCellHighEmpty = батарея высокой ёмкости
+ent-RMCPowerCellHyper = гиперёмкая батарея
+ent-RMCPowerCellHyperEmpty = гиперёмкая батарея
+ent-RMCPowerCellInfinite = бесконечная батарея
+ent-RMCPowerCellPotato = картофельная батарея
+ent-RMCPowerCellSmartgun = батарея смартгана ML66A
+ent-RMCPowerCellSuper = батарея сверхвысокой ёмкости
+ent-RMCPowerCellSuperEmpty = батарея сверхвысокой ёмкости

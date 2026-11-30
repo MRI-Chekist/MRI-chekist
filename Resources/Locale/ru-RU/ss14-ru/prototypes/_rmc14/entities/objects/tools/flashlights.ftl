@@ -1,0 +1,11 @@
+ent-RMCBoxFlashlights = коробка фонариков (x8)
+ent-RMCBoxFlashlightsEmpty = коробка фонариков (x8)
+ent-RMCFlashlight = фонарик
+ent-RMCFlashlightLantern = фонарь
+ent-RMCFlashlightPen = фонарик-ручка
+ent-RMCLamp = настольная лампа
+ent-RMCLampCandelabra = канделябр
+ent-RMCLampGreen = настольная лампа
+ent-RMCLampMenorah = менора
+ent-RMCLampTripod = лампа на треноге
+ent-RMCLampTripodGrey = лампа на треноге

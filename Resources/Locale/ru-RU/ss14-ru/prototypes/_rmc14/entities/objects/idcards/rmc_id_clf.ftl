@@ -1,0 +1,10 @@
+ent-RMCIDCardCLFCellCommander = ID-карта командира ячейки ФОК
+ent-RMCIDCardCLFCellLeader = ID-карта лидера ячейки ФОК
+ent-RMCIDCardCLFCommanderPVE = ID-карта командира ФОК
+ent-RMCIDCardCLFDoctorPVE = ID-карта врача ФОК
+ent-RMCIDCardCLFEngineer = ID-карта инженера ФОК
+ent-RMCIDCardCLFHeavyGunnerPVE = ID-карта тяжёлого пулемётчика ФОК
+ent-RMCIDCardCLFMedic = ID-карта медика ФОК
+ent-RMCIDCardCLFSoldier = ID-карта бойца ФОК
+ent-RMCIDCardCLFSpecialist = ID-карта специалиста ФОК
+ent-RMCIDCardCLFStandardPVE = ID-карта рядового ФОК

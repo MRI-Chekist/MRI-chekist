@@ -1,0 +1,9 @@
+ent-RMCASRSinterfaceGuideBook = интерфейс ASRS
+ent-RMCCargotechGuideBook = символ техников снабжения
+ent-RMCGuidebookPaperRequisitionsStamped = накладная снабжения
+ent-RMCGuidebookPaperRequisitionsWritten = накладная снабжения
+ent-RMCLogisticsofficerGuideBook = символ офицеров логистики
+ent-RMCPitLowerdGuideBook = pitlowerd
+ent-RMCPitRasedGuideBook = pitrased
+ent-RMCSupplyDropPadsGuideBook = площадки сброса снабжения
+ent-RMCTheLineGuideBook = «Линия»

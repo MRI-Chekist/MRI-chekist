@@ -1,0 +1,16 @@
+ent-CMSheetMetal = листы металла
+ent-CMSheetMetal1 = листы металла
+ent-CMSheetMetal10 = листы металла
+ent-CMSheetMetal2 = листы металла
+ent-CMSheetMetal20 = листы металла
+ent-CMSheetMetal30 = листы металла
+ent-CMSheetMetal40 = листы металла
+ent-CMSheetMetal50 = листы металла
+ent-CMSheetPlasteel = лист пластали
+ent-CMSheetPlasteel1 = пласталь
+ent-CMSheetPlasteel10 = пласталь
+ent-CMSheetPlasteel15 = пласталь
+ent-CMSheetPlasteel20 = лист пластали
+ent-CMSheetPlasteel30 = пласталь
+ent-CMSheetPlasteel40 = пласталь
+ent-CMSheetPlasteel50 = пласталь

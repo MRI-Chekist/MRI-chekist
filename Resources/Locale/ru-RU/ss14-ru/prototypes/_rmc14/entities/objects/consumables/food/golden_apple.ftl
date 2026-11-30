@@ -1,0 +1,1 @@
+ent-RMCFoodGoldenApple = золотое яблоко

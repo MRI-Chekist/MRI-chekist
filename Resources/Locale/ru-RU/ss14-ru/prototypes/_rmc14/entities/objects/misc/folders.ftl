@@ -1,0 +1,11 @@
+ent-CMFolderBase = папка
+ent-CMFolderBlack = папка
+ent-CMFolderBlackEmpty = папка
+ent-CMFolderBlue = папка
+ent-CMFolderBlueEmpty = папка
+ent-CMFolderRed = папка
+ent-CMFolderRedEmpty = папка
+ent-CMFolderWhite = папка
+ent-CMFolderWhiteEmpty = папка
+ent-CMFolderYellow = папка
+ent-CMFolderYellowEmpty = папка

@@ -1,3 +1,7 @@
+ent-RMCBeakerMetalFoamAluminum = мензурка
+ent-RMCBeakerMetalFoamingAgent = мензурка
+ent-RMCBeakerWeedkillerPhosphorus = мензурка
+ent-RMCBeakerWeedkillerPlantBGone = мензурка
 ent-RMCChemicalPayloadMetalFoam = заряд металлопены
 ent-RMCChemicalPayloadWeedkiller = заряд гербицида
 ent-RMCCustomGrenade = самодельная граната

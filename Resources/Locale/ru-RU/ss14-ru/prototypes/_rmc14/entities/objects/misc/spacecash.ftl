@@ -1,0 +1,9 @@
+ent-RMCSpaceCash = доллары
+ent-RMCSpaceCash1 = купюра в 1 доллар
+ent-RMCSpaceCash10 = купюра в 1 доллар
+ent-RMCSpaceCash100 = купюра в 1 доллар
+ent-RMCSpaceCash1000 = купюра в 1 доллар
+ent-RMCSpaceCash20 = купюра в 1 доллар
+ent-RMCSpaceCash200 = купюра в 1 доллар
+ent-RMCSpaceCash50 = купюра в 1 доллар
+ent-RMCSpaceCash500 = купюра в 1 доллар

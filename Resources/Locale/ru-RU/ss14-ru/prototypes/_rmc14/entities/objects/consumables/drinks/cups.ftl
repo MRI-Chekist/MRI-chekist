@@ -1,0 +1,9 @@
+ent-RMCCoffeeCup = кружка
+ent-RMCCoffeeCupFilled = кружка
+ent-RMCColonyLiberationFrontCup = кружка ФОК
+ent-RMCMarineCorpsCup = кружка КМП ООН
+ent-RMCPaperCup = бумажный стаканчик
+ent-RMCSocialistPPCup = кружка СПН
+ent-RMCThreeSunEmpireCup = кружка ИТС
+ent-RMCUnitedNationsCup = кружка ООН
+ent-RMCWestonYamadaCup = кружка Вестон-Ямада

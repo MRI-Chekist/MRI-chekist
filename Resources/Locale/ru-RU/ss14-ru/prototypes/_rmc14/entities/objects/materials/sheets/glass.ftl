@@ -1,0 +1,17 @@
+ent-CMSheetGlass = стекло
+ent-CMSheetGlass1 = стекло
+ent-CMSheetGlass10 = стекло
+ent-CMSheetGlass25 = стекло
+ent-CMSheetGlass30 = стекло
+ent-CMSheetGlassPhoron = форонное стекло
+ent-CMSheetGlassPhoron1 = форонное стекло
+ent-CMSheetGlassPhoron10 = форонное стекло
+ent-CMSheetGlassPhoron30 = форонное стекло
+ent-CMSheetGlassPhoronReinforced = укреплённое форонное стекло
+ent-CMSheetGlassPhoronReinforced1 = укреплённое форонное стекло
+ent-CMSheetGlassPhoronReinforced10 = укреплённое форонное стекло
+ent-CMSheetGlassPhoronReinforced30 = укреплённое форонное стекло
+ent-CMSheetGlassReinforced = укреплённое стекло
+ent-CMSheetGlassReinforced1 = укреплённое стекло
+ent-CMSheetGlassReinforced10 = укреплённое стекло
+ent-CMSheetGlassReinforced30 = укреплённое стекло

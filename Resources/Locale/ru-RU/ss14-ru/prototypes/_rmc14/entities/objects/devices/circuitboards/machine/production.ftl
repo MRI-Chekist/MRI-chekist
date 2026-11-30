@@ -1,0 +1,12 @@
+ent-CMAutolatheMachineCircuitboard = плата автолата
+ent-CMCircuitboardChemMaster = плата ХимМастера
+ent-CMCircuitboardDispenserBooze = плата раздатчика алкоголя
+ent-CMCircuitboardDispenserChem = плата химического раздатчика
+ent-CMCircuitboardDispenserSoda = плата раздатчика газировки
+ent-CMCircuitboardMicrowave = плата микроволновки
+ent-CMSMESMachineCircuitboard = плата SMES
+ent-RMCArmylatheMachineCircuitboard = плата армейского лата
+ent-RMCCircuitboardIndustrialChemMaster = плата ХимМастера
+ent-RMCPortableGeneratorPacmanMachineCircuitBoard = плата переносного генератора P.A.C.M.A.N.
+ent-RMCPortableGeneratorSuperPacmanMachineCircuitboard = плата переносного генератора S.U.P.E.R.P.A.C.M.A.N.
+ent-RMCRechargerCircuitboard = плата зарядника

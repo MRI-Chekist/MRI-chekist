@@ -1,0 +1,12 @@
+ent-CMMREComponentChocolateBrownie = компонент сухпайка (шоколадный брауни)
+ent-CMMREComponentCocoBar = компонент сухпайка (кокосовый батончик)
+ent-CMMREComponentFlan = компонент сухпайка (флан)
+ent-CMMREComponentHoneyFlan = компонент сухпайка (медовый флан)
+ent-CMMREComponentSpicedApples = компонент сухпайка (пряные яблоки)
+ent-CMMREComponentSugarCookie = компонент сухпайка (сахарное печенье)
+ent-CMMREFoodChocolateBrownie = шоколадный брауни
+ent-CMMREFoodCocoBar = кокосовый батончик
+ent-CMMREFoodFlan = флан
+ent-CMMREFoodHoneyFlan = медовый флан
+ent-CMMREFoodSpicedApples = пряные яблоки
+ent-CMMREFoodSugarCookie = сахарное печенье

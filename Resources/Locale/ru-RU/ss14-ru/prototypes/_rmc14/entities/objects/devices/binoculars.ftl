@@ -1,0 +1,12 @@
+ent-RMCBinoculars = бинокль
+ent-RMCBinocularsCiv = бинокль
+ent-RMCBinocularsCivPVE = бинокль
+ent-RMCBinocularsPVE = тактический монокуляр
+ent-RMCLaserDesignator = лазерный целеуказатель
+ent-RMCLaserDesignatorPVE = тактический монокуляр-целеуказатель
+ent-RMCLaserDesignatorScout = лазерный целеуказатель разведчика
+ent-RMCLaserDesignatorSpotter = лазерный целеуказатель корректировщика
+ent-RMCLaserDesignatorTarget = лазер
+ent-RMCLaserDropshipTarget = мигающий лазер
+ent-RMCRangefinder = дальномер
+ent-RMCRangefinderTarget = лазер

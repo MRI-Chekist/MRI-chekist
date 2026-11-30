@@ -1,0 +1,15 @@
+ent-RMCComputerIntel = компьютер разведки
+ent-RMCComputerIntelDatabase = компьютер базы разведданных
+ent-RMCIntelDataTerminal = терминал данных
+ent-RMCIntelDebug = клочок бумаги
+ent-RMCIntelFolder = папка с разведданными
+ent-RMCIntelPaperScrap = клочок бумаги
+ent-RMCIntelProgressReport = отчёт о ходе работ
+ent-RMCIntelRetrieveAutopsyScanner = сканер вскрытия
+ent-RMCIntelRetrieveHealthAnalyzer = анализатор здоровья HF2
+ent-RMCIntelRetrieveMassSpectrometer = улучшенный масс-спектрометр
+ent-RMCIntelRetrieveReagentScanner = улучшенный сканер реагентов
+ent-RMCIntelTechTree = древо технологий разведки
+ent-RMCIntelTechnicalManual = техническое руководство
+ent-RMCSigintTerminal = терминал радиоразведки
+ent-RMCTechTreeConsole = консоль древа технологий

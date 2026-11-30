@@ -1,0 +1,10 @@
+ent-RMC80mmMortarCameraWarhead = боеголовка с камерой для мины 80mm
+ent-RMC80mmMortarShell = корпус миномётной мины 80mm
+ent-RMC80mmMortarWarhead = боеголовка миномётной мины 80mm
+ent-RMC84mmRocketTube = труба ракеты 84mm
+ent-RMC84mmRocketWarhead = боеголовка ракеты 84mm
+ent-RMCC4PlasticCasing = корпус заряда C4
+ent-RMCCustomM34A1SmokeTankCase = особый дымовой бак M34
+ent-RMCM15GrenadeCasing = корпус гранаты M15
+ent-RMCM20MineCasing = корпус мины M20
+ent-RMCM40GrenadeCasing = корпус гранаты 30mm
