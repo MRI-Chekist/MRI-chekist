@@ -65,6 +65,28 @@ public static class MRICulture
         return result;
     }
 
+    /// <summary>
+    /// Returns a message in the given culture no matter what the current language is.
+    /// Uses the current language if that culture is not loaded.
+    /// </summary>
+    public static string GetStringIn(string culture, string messageId, ILocalizationManager loc)
+    {
+        var current = loc.DefaultCulture;
+        var wanted = new CultureInfo(culture);
+        if (current == null || current.Name == wanted.Name || !loc.HasCulture(wanted))
+            return loc.GetString(messageId);
+
+        loc.DefaultCulture = wanted;
+        try
+        {
+            return loc.GetString(messageId);
+        }
+        finally
+        {
+            loc.DefaultCulture = current;
+        }
+    }
+
     private static string Label(CultureInfo culture)
     {
         var name = culture.NativeName;

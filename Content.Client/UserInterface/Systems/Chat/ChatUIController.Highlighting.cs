@@ -6,6 +6,7 @@ using Content.Shared.CCVar;
 using Content.Client.CharacterInfo;
 using static Content.Client.CharacterInfo.CharacterInfoSystem;
 using Content.Client._RMC14.UserInterface.Systems.Chat;
+using Content.Shared._MRI.Localizations; // MRI
 
 namespace Content.Client.UserInterface.Systems.Chat;
 
@@ -148,6 +149,10 @@ public sealed partial class ChatUIController : IOnSystemChanged<CharacterInfoSys
         // last name eg. "Eats-The-Food" -> "@Eats" "@Food"
         if (newHighlights.Count(c => c == '-') > 1)
             newHighlights = newHighlights.Split('-')[0] + "\n@" + newHighlights.Split('-')[^1];
+
+        // MRI: the keys are made from English titles, so a translated title would never match.
+        if (_prototypeManager.TryIndex(data.JobId, out var jobProto))
+            job = MRICulture.GetStringIn("en-US", jobProto.Name, _loc);
 
         // Convert the job title to kebab-case and use it as a key for the loc file.
         var jobKey = job.Replace(' ', '-').ToLower();

@@ -5,6 +5,8 @@ using Content.Shared.CharacterInfo;
 using Content.Shared.Objectives;
 using Content.Shared.Objectives.Components;
 using Content.Shared.Objectives.Systems;
+using Content.Shared.Roles; // MRI
+using Robust.Shared.Prototypes; // MRI
 
 namespace Content.Server.CharacterInfo;
 
@@ -33,6 +35,7 @@ public sealed class CharacterInfoSystem : EntitySystem
         var objectives = new Dictionary<string, List<ObjectiveInfo>>();
         var jobTitle = Loc.GetString("character-info-no-profession");
         string? briefing = null;
+        ProtoId<JobPrototype>? jobId = null; // MRI
         if (_minds.TryGetMind(entity, out var mindId, out var mind))
         {
             // Get objectives
@@ -52,10 +55,13 @@ public sealed class CharacterInfoSystem : EntitySystem
             if (_jobs.MindTryGetJobName(mindId, out var jobName))
                 jobTitle = jobName;
 
+            _jobs.MindTryGetJobId(mindId, out jobId); // MRI
+
             // Get briefing
             briefing = _roles.MindGetBriefing(mindId);
         }
 
-        RaiseNetworkEvent(new CharacterInfoEvent(GetNetEntity(entity), jobTitle, objectives, briefing), args.SenderSession);
+        var ev = new CharacterInfoEvent(GetNetEntity(entity), jobTitle, objectives, briefing) { JobId = jobId }; // MRI
+        RaiseNetworkEvent(ev, args.SenderSession);
     }
 }
