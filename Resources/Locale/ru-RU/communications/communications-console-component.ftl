@@ -1,11 +1,11 @@
 # User interface
 comms-console-menu-title = Консоль связи
 comms-console-menu-announcement-placeholder = Текст объявления...
-comms-console-menu-announcement-button = Сделать объявление по связи
+comms-console-menu-announcement-button = Объявить
 comms-console-menu-announcement-button-tooltip = Отправьте своё сообщение в качестве радиообъявления на всю станцию.
-comms-console-menu-broadcast-button = Отобразить на экранах
+comms-console-menu-broadcast-button = Вывести на экраны
 comms-console-menu-broadcast-button-tooltip = Транслируйте своё сообщение на настенные экраны по всей станции. Примечание: помещается всего десять символов!
-comms-console-menu-alert-level-button-tooltip = Изменить уровень угрозы станции.
+comms-console-menu-alert-level-button-tooltip = Изменить уровень угрозы. Применяется сразу после выбора.
 comms-console-menu-call-shuttle = Вызвать эвакуационный шаттл
 comms-console-menu-recall-shuttle = Отозвать эвакуационный шаттл
 comms-console-menu-emergency-shuttle-button-tooltip = Вызывает или отзывает эвакуационный шаттл. Отозвать можно, только если осталось достаточно времени.

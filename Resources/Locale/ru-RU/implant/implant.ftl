@@ -1,9 +1,9 @@
-implanter-component-implanting-target = { CAPITALIZE(THE({ $user })) } пытается что-то в вас имплантировать!
+implanter-component-implanting-target = { CAPITALIZE($user) } пытается что-то вам имплантировать!
 implanter-component-implant-failed = { $implant } нельзя имплантировать в { $target }!
 implanter-draw-failed-permanent = { $implant } вросся в { $target } и не может быть удалён!
 implanter-draw-failed = Вы пытаетесь удалить имплант, но ничего не находите.
 implanter-draw-failed-catastrophically = Имплантер ничего не находит и катастрофически выходит из строя, впивая генетический материал в руку { $user }!
-implanter-component-implant-already = { CAPITALIZE(THE({ $target })) } уже имеет { $implant }!
+implanter-component-implant-already = { CAPITALIZE($target) } уже имеет { $implant }!
 implanter-set-draw-verb = Установить извлечение импланта
 implanter-set-draw-window = Установить извлечение импланта
 implanter-set-draw-info = Выберите тип импланта, который должен быть извлечён.

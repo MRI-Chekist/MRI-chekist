@@ -239,6 +239,6 @@ ghost-role-information-gingerbread-description =
     Существо чистого праздничного духа.
     Распространяйте паточную вкуснятину и хорошее настроение.
 ghost-role-information-wizard-name = Волшебник
-ghost-role-information-wizard-desc = Вы член Федерации космических волшебников, отправленный сюда, чтобы заставить станцию ​​содрогнуться перед вашей магической мощью.
+ghost-role-information-wizard-desc = ТЫ ВОЛШЕБНИК! Покажите станции, на что способна ваша магия.
 ghost-role-information-emotional-support-scurret-name = Слизенёк эмоциональной поддержки
 ghost-role-information-emotional-support-scurret-description = Поддерживайте экипаж, будьте очаровательными, часто говорите "ва".

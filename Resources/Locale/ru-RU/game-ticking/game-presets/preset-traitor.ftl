@@ -1,7 +1,7 @@
 traitor-round-end-codewords = Кодовыми словами были: [color=White]{ $codewords }[/color].
 traitor-round-end-agent-name = предатель
 objective-issuer-syndicate = [color=crimson]Синдикат[/color]
-objective-issuer-unknown = [color=white]Неизвестно[/color]
+objective-issuer-unknown = Неизвестно
 traitor-title = Предатели
 traitor-description = Среди нас есть предатели...
 traitor-not-enough-ready-players = Недостаточно игроков готовы к игре! Из { $minimumPlayers } необходимых игроков готовы { $readyPlayersCount }. Нельзя запустить пресет Предатели.
@@ -12,8 +12,9 @@ traitor-death-match-station-is-too-unsafe-announcement = На станции с�
 traitor-death-match-end-round-description-first-line = КПК были восстановлены...
 traitor-death-match-end-round-description-entry = КПК { $originalName }, с { $tcBalance } ТК
 traitor-role-greeting =
-    Вы — агент организации { $corporation } на задании [color = darkred]Синдиката.[/color].
-    Ваши цели и кодовые слова перечислены в меню персонажа. Воспользуйтесь своим аплинком, чтобы приобрести всё необходимое для выполнения работы.
+    Вы — агент организации { $corporation }, действующий от имени [color = darkred]Синдиката.[/color]
+    Ваши цели и кодовые слова перечислены в меню персонажа.
+    Купите через аплинк всё нужное для задания.
     Смерть Nanotrasen!
 traitor-role-codewords =
     Кодовые слова следующие: [color = lightgray]

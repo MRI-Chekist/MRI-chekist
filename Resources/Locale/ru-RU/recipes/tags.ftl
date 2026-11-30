@@ -44,7 +44,7 @@ construction-graph-tag-modular-receiver = модульная ствольная 
 construction-graph-tag-power-cell-small = маленькая батарея
 construction-graph-tag-power-cell = батарея
 construction-graph-tag-potato-battery = картофельная батарея
-construction-graph-tag-super-compact-ai-chip = сверхкомпактный чип
+construction-graph-tag-super-compact-ai-chip = сверхкомпактный чип ИИ
 # other
 construction-graph-tag-light-bulb = лампочка
 construction-graph-tag-radio = радио

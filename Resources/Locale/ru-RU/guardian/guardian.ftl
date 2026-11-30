@@ -3,7 +3,7 @@ guardian-already-present-invalid-creation = Вы НЕ переживёте за�
 guardian-no-actions-invalid-creation = У вас нет возможности содержать в себе стража!
 guardian-activator-empty-invalid-creation = Инъектор израсходован.
 guardian-activator-empty-examine = [color=#ba1919]Инъектор израсходован.[/color]
-guardian-activator-invalid-target = { CAPITALIZE($entity) } не способен содержать стража!
+guardian-activator-invalid-target = { CAPITALIZE($entity) } нельзя сделать инъекцию!
 guardian-no-soul = У вашего стража нет души.
 guardian-available = У вашего стража теперь есть душа.
 guardian-inside-container = Здесь не хватает места, чтобы высвободить стража!
