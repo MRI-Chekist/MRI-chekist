@@ -1,4 +1,5 @@
 ent-RMCBulletRevolver38 = пуля (.38)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgeRevolver38 = патрон (.38)
 ent-RMCSpeedLoader38 = скорозарядник (.38)
     .desc = Скорозарядник для револьвера.

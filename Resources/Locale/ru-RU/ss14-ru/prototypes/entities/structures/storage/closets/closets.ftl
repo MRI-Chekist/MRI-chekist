@@ -31,3 +31,4 @@ ent-ClosetRadiationSuit = шкаф радиационных костюмов
 ent-ClosetTool = шкаф с инструментами
     .desc = Это хранилище для инструментов.
 ent-LockerSyndicate = шкаф оружейной
+    .desc = Шкаф для хранения.

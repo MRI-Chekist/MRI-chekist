@@ -1,6 +1,9 @@
 ent-Bullet10x20mmRubber = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-BulletRifle10x24mmRubber = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCBulletPistol9mmRubber = резиновая пуля (9mm)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridge10x20mmRubber = резиновый патрон (10x20mm)
 ent-RMCCartridgePistol9mmRubber = резиновый патрон (9mm)
 ent-RMCCartridgeRifle10x24mmRubber = резиновый патрон (10x24mm)

@@ -1,5 +1,7 @@
 ent-CMBulletRevolver44 = пуля (.44)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCBulletRevolver44Marksman = пуля (.44 марксман.)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgeRevolver44 = патрон (.44)
 ent-RMCCartridgeRevolver44Marksman = патрон (.44)
 ent-RMCSpeedLoader44Marksman = марксманский скорозарядник M44 (.44)

@@ -1,5 +1,7 @@
 ent-BulletRifle556x45mmHEAP = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-BulletRifle556x45mmIncendiary = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgeRifleL83AHEAP = патрон HEAP (5.56x45)
     .desc = Винтовочный патрон 5.56x45 HEAP
 ent-RMCCartridgeRifleL83AIncendiary = зажигательный патрон (5.56x45)

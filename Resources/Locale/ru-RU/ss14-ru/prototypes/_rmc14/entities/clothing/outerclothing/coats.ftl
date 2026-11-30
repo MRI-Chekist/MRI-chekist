@@ -109,6 +109,7 @@ ent-RMCCoatTanker = танкистская куртка
 ent-RMCCoatWaistcoat = жилет
     .desc = Для изысканных смертоубийственных забав.
 ent-RMCJacketWindbreaker = зелёная ветровка
+    .desc = Зелёная ветровка.
 ent-RMCJacketWindbreakerBrown = коричневая ветровка
     .desc = Коричневая ветровка.
 ent-RMCJacketWindbreakerExpedition = экспедиционная ветровка

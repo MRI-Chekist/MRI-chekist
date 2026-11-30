@@ -64,6 +64,7 @@ ent-SignDanger = предупреждающий знак "опасно"
 ent-SignDangerMed = знак "опасно"
     .desc = Знак, предупреждающий о какой-то опасности.
 ent-SignDetective = знак "детектив"
+    .desc = Знак: кабинет детектива.
 ent-SignDirectionalAtmos = знак "атмос"
     .desc = Указатель в сторону атмосферного отсека.
 ent-SignDirectionalBar = знак "бар"

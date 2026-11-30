@@ -15,6 +15,7 @@ ent-ClothingShoesBootsLaceup = шнурованные туфли
 ent-ClothingShoesBootsMerc = ботинки наёмника
     .desc = Ботинки, прошедшие через множество конфликтов и доказавшие свою боевую надёжность.
 ent-ClothingShoesBootsPerformer = сапоги артиста
+    .desc = Отлично держат на сцене.
 ent-ClothingShoesBootsSalvage = ботинки утилизаторов
     .desc = Специализированные ботинки со стальными носками для работ по утилизации в опасных условиях.
 ent-ClothingShoesBootsWinter = зимние ботинки

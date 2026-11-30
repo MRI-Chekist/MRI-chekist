@@ -1,7 +1,14 @@
 ent-RMCCrateFieldDoctor = ящик полевого врача (запасное снаряжение)
+    .desc = Хирургический ящик.
 ent-RMCCrateMedicalBodyBag = ящик мешков для тел (x28)
+    .desc = Медицинский ящик.
 ent-RMCCrateMedicalFilled = медицинский ящик
+    .desc = Медицинский ящик.
 ent-RMCCrateMedicalFirstAid = ящик аптечек первой помощи (по x2)
+    .desc = Медицинский ящик.
 ent-RMCCrateMedicalPill = ящик баночек для таблеток (по x2)
+    .desc = Медицинский ящик.
 ent-RMCCrateMedicalStasisBag = ящик стазисных мешков (x3)
+    .desc = Медицинский ящик.
 ent-RMCCrateMedicalSurgery = хирургический ящик (лоток, анестетики, снаряжение хирурга)
+    .desc = Хирургический ящик.

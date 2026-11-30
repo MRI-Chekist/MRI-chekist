@@ -1,5 +1,7 @@
 ent-RMCBulletRevolver357 = пуля (.357)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCBulletRevolver357Hollowpoint = пуля (.357) экспансивная
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgeRevolver357 = патрон (.357)
 ent-RMCCartridgeRevolver357Hollowpoint = патрон (.357) экспансивный
 ent-RMCSpeedLoader357 = скорозарядник (.357)

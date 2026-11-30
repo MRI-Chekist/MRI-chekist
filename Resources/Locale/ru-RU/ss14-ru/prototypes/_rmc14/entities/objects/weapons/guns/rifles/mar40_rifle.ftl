@@ -1,4 +1,5 @@
 ent-BulletRifleMAR40 = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgeRifleMAR40 = патрон (7.62x39mm)
     .desc = Винтовочный патрон 7.62x39mm
 ent-RMCMagazineMar50LMG = барабанный магазин MAR (7.62x39mm)

@@ -1,7 +1,11 @@
 ent-BulletRifle888x51mm = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-BulletRifle888x51mmAP = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-BulletRifle888x51mmHEAP = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-BulletRifle888x51mmIncendiary = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgeRifleL24 = патрон (8.88x51mm)
     .desc = Винтовочный патрон 8.88x51mm
 ent-RMCCartridgeRifleL24AP = бронебойный патрон AP (8.88x51mm)

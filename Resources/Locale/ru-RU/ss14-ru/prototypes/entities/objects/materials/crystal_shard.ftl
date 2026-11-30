@@ -11,6 +11,7 @@ ent-ShardCrystalOrange = оранжевый осколок кристалла
 ent-ShardCrystalPink = розовый осколок кристалла
     .desc = Небольшой кусочек кристалла.
 ent-ShardCrystalRandom = случайный осколок кристалла
+    .desc = Маленький осколок кристалла.
 ent-ShardCrystalRed = красный осколок кристалла
     .desc = Небольшой кусочек кристалла.
 ent-ShardCrystalYellow = жёлтый осколок кристалла

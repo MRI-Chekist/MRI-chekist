@@ -5,6 +5,7 @@ ent-ClothingHeadHelmetCosmonaut = шлем космонавта
 ent-ClothingHeadHelmetEVA = шлем ВКД
     .desc = Старый добрый шлем, предназначенный для внекорабельной деятельности. Известен тем, что вызывает паранойю у сотрудников службы безопасности.
 ent-ClothingHeadHelmetEVALarge = шлем ВКД
+    .desc = Старый, но золотой шлем для выхода в космос.
 ent-ClothingHeadHelmetSyndicate = шлем ВКД синдиката
     .desc = Простой, стильный ВКД шлем. Предназначен для максимально скромной космо-крутости.
 ent-ClothingHeadHelmetVoidParamed = пустотный шлем парамедика

@@ -1,4 +1,5 @@
 ent-RMCPouchAutoinjector = подсумок для автоинъекторов
+    .desc = Подсумок специально под автоинъекторы.
 ent-RMCPouchChem = подсумок химика
     .desc = Подсумок под мензурки.
 ent-RMCPouchChemFill = подсумок химика

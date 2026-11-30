@@ -1,6 +1,7 @@
 ent-CMGuidebookXenoBombardAcidProjectile = сгусток кислоты
 ent-CMGuidebookXenoBombardNeurotoxinProjectile = сгусток нейротоксина
 ent-XenoAcidBallProjectile = шар кислоты
+    .desc = Маленький пульсирующий шар газа.
 ent-XenoAcidBallSpitProjectile = плевок
 ent-XenoAcidShotgunProjectile = плевок дробью
 ent-XenoBombardAcidProjectile = сгусток кислотного газа

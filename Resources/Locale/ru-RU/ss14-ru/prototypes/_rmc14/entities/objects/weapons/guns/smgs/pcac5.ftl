@@ -1,4 +1,5 @@
 ent-CMBullet9mmSMG = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-CMCartridge9mmSMG = патрон (9mm ПП)
     .desc = Патрон 9mm для пистолета-пулемёта PCAC5.
 ent-RMCCartridge9mmSMGAP = бронебойный патрон AP (9mm ПП)

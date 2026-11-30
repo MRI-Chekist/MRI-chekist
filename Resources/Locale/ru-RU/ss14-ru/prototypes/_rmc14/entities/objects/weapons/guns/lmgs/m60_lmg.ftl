@@ -1,4 +1,5 @@
 ent-RMCBulletLMGM60 = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgeLMGM60 = патрон (7.62x51)
     .desc = Патрон 7.62x51 NATO
 ent-RMCMagazineLMGM60 = ящик боеприпасов M60 (7.62x51 NATO)

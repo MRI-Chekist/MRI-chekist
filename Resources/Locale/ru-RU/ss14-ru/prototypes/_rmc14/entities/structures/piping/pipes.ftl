@@ -1,5 +1,10 @@
 ent-RMCGasPipeBend = газовая труба
+    .desc = Держит газ.
 ent-RMCGasPipeFourway = газовая труба
+    .desc = Держит газ.
 ent-RMCGasPipeHalf = газовая труба
+    .desc = Держит газ.
 ent-RMCGasPipeStraight = газовая труба
+    .desc = Держит газ.
 ent-RMCGasPipeTJunction = газовая труба
+    .desc = Держит газ.

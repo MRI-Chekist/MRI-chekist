@@ -27,6 +27,7 @@ ent-ClothingEyesGlassesOutlawGlasses = очки негодяя
 ent-ClothingEyesGlassesSecurity = очки охраны
     .desc = Модернизированные солнцезащитные очки с функцией защиты от вспышек и визором СБ.
 ent-ClothingEyesGlassesSunglasses = солнцезащитные очки
+    .desc = Чёрные солнцезащитные очки.
 ent-ClothingEyesGlassesThermal = оптический термальный сканер
     .desc = Термалы в форме очков.
 ent-ClothingEyesVisorNinja = очки ниндзя

@@ -1,4 +1,5 @@
 ent-DebugAPC = БТР
+    .desc = Терминал управления электросетью зоны.
 ent-DebugBatteryDischarger = battery discharger
     .suffix = DEBUG
 ent-DebugBatteryStorage = battery storage
@@ -11,4 +12,6 @@ ent-DebugGenerator = генератор
 ent-DebugPowerReceiver = power receiver
     .suffix = DEBUG
 ent-DebugSMES = СМЭС
+    .desc = Накопитель энергии на сверхпроводящих магнитах большой ёмкости (СМЭС).
 ent-DebugSubstation = подстанция
+    .desc = Понижает напряжение поданного тока.

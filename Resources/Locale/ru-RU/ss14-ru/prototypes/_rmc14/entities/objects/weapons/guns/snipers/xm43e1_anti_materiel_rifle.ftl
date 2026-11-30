@@ -1,4 +1,5 @@
 ent-RMCBulletSniper10x99mmAntiMateriel = пуля (10x99mm)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgeSniper10x99mmAntiMateriel = патрон (10x99mm) (AntiMateriel)
 ent-RMCMagazineSniperXM43E1AntiMateriel = марксманский магазин XM43E1 (10x99mm)
     .desc = Магазин безгильзовых противотехнических патронов 10x99mm, пробивающих почти любое пехотное снаряжение. Если повезёт, энергии хватит ранить и того, кто за целью.

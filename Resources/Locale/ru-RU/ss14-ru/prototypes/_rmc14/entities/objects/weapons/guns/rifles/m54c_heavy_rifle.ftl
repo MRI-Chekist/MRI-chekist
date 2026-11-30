@@ -1,4 +1,5 @@
 ent-BulletRifle10x24mmHT = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-CMCartridgeRifle10x24mmHT = патрон (10x24mm)
     .desc = Патрон 10x24mm HT. Подходит к наводящим магазинам 10x24mm.
 ent-CMMagazineRifleM54CE2 = магазин M54CE2 (10x24mm)

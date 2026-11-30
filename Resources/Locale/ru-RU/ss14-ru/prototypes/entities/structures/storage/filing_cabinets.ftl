@@ -1,6 +1,12 @@
 ent-filingCabinet = картотечный шкаф
+    .desc = Шкаф для любых бумаг.
 ent-filingCabinetDrawer = комод
+    .desc = Маленький комод для любых бумаг, теперь на колёсиках!
 ent-filingCabinetDrawerRandom = комод
+    .desc = Маленький комод для любых бумаг, теперь на колёсиках!
 ent-filingCabinetRandom = картотечный шкаф
+    .desc = Шкаф для любых бумаг.
 ent-filingCabinetTall = высокий шкаф
+    .desc = Шкаф для любых бумаг.
 ent-filingCabinetTallRandom = высокий шкаф
+    .desc = Шкаф для любых бумаг.

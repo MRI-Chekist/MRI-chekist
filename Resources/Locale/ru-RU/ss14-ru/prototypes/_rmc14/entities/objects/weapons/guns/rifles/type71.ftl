@@ -1,7 +1,11 @@
 ent-RMCBulletRifle545x39mm = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCBulletRifle545x39mmAP = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCBulletRifle545x39mmHEAP = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCBulletRifle545x39mmRubber = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgeRifle545x39mm = патрон (5.45x39mm)
     .desc = Патрон 5.45x39mm. Подходит к магазинам 5.45x39mm.
 ent-RMCCartridgeRifle545x39mmAP = патрон (5.45x39mm)

@@ -1,4 +1,5 @@
 ent-RMCBulletLMGQYJ72 = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgeLMGQYJ72 = патрон (7.62x54mmR)
     .desc = Патрон 7.62x54mmR
 ent-RMCMagazineLMGQYJ72 = ящик боеприпасов QYJ-72 (7.62x54mmR)

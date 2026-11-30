@@ -2,6 +2,7 @@ ent-ShellShotgun = ружейный патрон (.50 дробь)
 ent-ShellShotgunBeanbag = ружейный патрон (.50 травматический)
 ent-ShellShotgunFlare = ружейный патрон (.50 фальшфейер)
 ent-ShellShotgunImprovised = самодельный ружейный патрон (.50)
+    .desc = Самодельный дробовой патрон, стреляет больно жалящим битым стеклом. Разброс такой, что в сарай с дороги не попадёшь.
 ent-ShellShotgunIncendiary = ружейный патрон (.50 зажигательный)
 ent-ShellShotgunPractice = ружейный патрон (.50 учебный)
 ent-ShellShotgunSlug = ружейный патрон (.50 пуля)

@@ -1,4 +1,5 @@
 ent-BulletRifle556x45mm = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgeRifleCR16 = патрон (5.56x45)
     .desc = Винтовочный патрон 5.56x45
 ent-RMCMagazineRifleCR16 = магазин CR16 (5.56x45mm)

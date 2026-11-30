@@ -19,6 +19,7 @@ ent-ClothingUniformJumpskirtColorMaroon = бордовая юбка-комбин
 ent-ClothingUniformJumpskirtColorOrange = оранжевая юбка-комбинезон
     .desc = Не носите её рядом с параноидальными сотрудниками службы безопасности.
 ent-ClothingUniformJumpskirtColorPink = розовая юбка-комбинезон
+    .desc = От одного взгляда чувствуешь себя <i>восхитительно</i>.
 ent-ClothingUniformJumpskirtColorPurple = фиолетовая юбка-комбинезон
     .desc = Обычная фиолетовая юбка-комбинезон без знаков различия.
 ent-ClothingUniformJumpskirtColorRainbow = радужная юбка-комбинезон

@@ -1,4 +1,5 @@
 ent-RMCBulletRevolverZHNK72 = пуля (7.62mm)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgeRevolverZHNK72 = патрон (7.62mm)
 ent-RMCSpeedLoaderZHNK72 = скорозарядник ZHNK-72 (7.62mm)
     .desc = Скорозарядник для револьвера.

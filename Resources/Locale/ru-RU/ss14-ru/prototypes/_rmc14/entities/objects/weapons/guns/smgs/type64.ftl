@@ -1,5 +1,7 @@
 ent-RMCBulletType64 = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCBulletType64Rubber = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgeType64 = патрон (7.62x19mm)
 ent-RMCCartridgeType64Rubber = патрон (7.62x19mm)
 ent-RMCMagazineSMGType64 = магазин Type 64 (7.62x19mm)

@@ -5,4 +5,6 @@ ent-AirSensorVox = сенсор воздуха
     .desc = Воздушный сенсор. Чувствует воздух.
     .suffix = Атмосфера воксов
 ent-GasVentPumpVox = вентиляция
+    .desc = С клапаном и насосом.
 ent-GasVentScrubberVox = скруббер
+    .desc = С клапаном и насосом.

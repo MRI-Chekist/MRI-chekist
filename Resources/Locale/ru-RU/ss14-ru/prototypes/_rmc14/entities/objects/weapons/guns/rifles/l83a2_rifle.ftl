@@ -1,4 +1,5 @@
 ent-BulletRifle556x45mmAP = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgeRifleL83A = патрон (5.56x45)
     .desc = Винтовочный патрон 5.56x45
 ent-RMCCartridgeRifleL83AAP = бронебойный патрон AP (5.56x45)

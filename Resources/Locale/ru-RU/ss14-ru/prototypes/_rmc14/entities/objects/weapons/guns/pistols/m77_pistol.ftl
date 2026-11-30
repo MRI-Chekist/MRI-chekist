@@ -1,4 +1,5 @@
 ent-CMBulletPistolM77AP = пуля (9mm AP)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-CMCartridgePistolM77AP = патрон (9mm AP)
 ent-CMMagazinePistolM77AP = бронебойный магазин M77 (9mm)
     .desc = Пистолетный магазин.

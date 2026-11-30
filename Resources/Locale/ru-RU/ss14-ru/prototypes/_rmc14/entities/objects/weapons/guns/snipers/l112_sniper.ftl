@@ -1,5 +1,7 @@
 ent-RMCBulletSniper77x56mmR = пуля (7.7x56mmR)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCBulletSniper77x56mmRSH = пуля HESH (7.7x56mmR)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgeSniper77x56mmR = патрон (7.7x56mmR)
 ent-RMCCartridgeSniper77x56mmRSH = патрон HESH (7.7x56mmR)
 ent-RMCL112SniperRifle = марксманская винтовка L112A2

@@ -1,5 +1,7 @@
 ent-RMCBulletPistolT73 = пуля (7.62x25mm)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCBulletPistolT74Impact = пуля (7.62x25mm impact)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgePistolT73 = патрон (7.62x25mm)
 ent-RMCCartridgePistolT74Impact = патрон (7.62x25mm impact)
 ent-RMCMagazinePistolT73 = магазин Type 73 (7.62x25mm)

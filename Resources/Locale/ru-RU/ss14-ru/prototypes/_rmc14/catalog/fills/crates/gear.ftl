@@ -1,6 +1,12 @@
 ent-RMCCrateGearBinoculars = ящик биноклей (по 2x, всего 6x)
+    .desc = Ящик боеприпасов.
 ent-RMCCrateGearFulton = ящик устройств эвакуации «Фултон» (x4)
+    .desc = Ящик боеприпасов.
 ent-RMCCrateGearMotionDetector = ящик датчиков движения (x2)
+    .desc = Ящик боеприпасов.
 ent-RMCCrateGearPackFlare = ящик упаковок фальшфейеров (x20)
+    .desc = Ящик боеприпасов.
 ent-RMCCrateGearPackFlareCAS = ящик упаковок сигнальных фальшфейеров (x4)
+    .desc = Ящик боеприпасов.
 ent-RMCCrateGearParachute = ящик парашютов (x20)
+    .desc = Ящик снабжения.

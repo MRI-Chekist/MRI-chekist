@@ -1,4 +1,5 @@
 ent-RMCBulletHMG10x28mm = пуля (10x28mm)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgeHMG10x28mm = патрон (10x28mm)
 ent-RMCCartridgeHMG10x28mmOffset = патрон (10x28mm)
 ent-RMCMagazineML66D = барабанный магазин ML66D (10x28mm)

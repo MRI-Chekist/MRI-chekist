@@ -1,4 +1,5 @@
 ent-RMCBullet57x28mmFP9000 = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridge57x28mmFP9000 = патрон (57×28mm ПП)
     .desc = Магазин 5.7×28mm для ПП FN FP9000.
 ent-RMCMagazineSMGFP9000 = магазин FN FP9000 (5.7x28mm)

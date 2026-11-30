@@ -1,7 +1,9 @@
 ent-ClothingUniformJumpsuitChiefEngineerNT = комбинезон старшего инженера
+    .desc = Часто шутят, что в старшие инженеры боевого сектора повышают настоящих инженеров, думающих о снабжении. Удачи.
 ent-ClothingUniformJumpsuitChiefEngineerSyndie = комбинезон старшего инженера Синдиката
     .desc = Злодейского вида комбинезон со светоотражающим жилетом и красной рубашкой.
 ent-ClothingUniformJumpsuitParamedicNT = комбинезон парамедика
+    .desc = Простой бело-синий комбинезон парамедиков Nanotrasen в боевых секторах.
 ent-ClothingUniformJumpsuitParamedicSyndie = комбинезон парамедика Синдиката
     .desc = По какой-то причине, надевая его, вы чувствуете, что очень близки к нарушению Женевской конвенции.
 ent-ClothingUniformJumpsuitRecruitNT = комбинезон рекрута

@@ -1,5 +1,7 @@
 ent-RMCBullet57x28mm = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCBullet57x28mmAP = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridge57x28mm = патрон (57×28mm ПП)
     .desc = Патрон 5.7×28mm для FN PDW90.
 ent-RMCCartridge57x28mmAP = патрон (57×28mm ПП)

@@ -72,6 +72,7 @@ ent-SolarControlComputerCircuitboard = консоль контроля солн�
 ent-SpaceVillainArcadeComputerCircuitboard = аркада Космический злодей (консольная плата)
     .desc = Консольная плата для аркады Космический злодей.
 ent-StationAiUploadCircuitboard = консоль загрузки ИИ (консольная плата)
+    .desc = Печатная плата компьютера: консоль загрузки ИИ.
 ent-StationRecordsComputerCircuitboard = консоль станционного учёта (консольная плата)
     .desc = Консольная плата для консоли станционного учёта.
 ent-SurveillanceCameraMonitorCircuitboard = монитор камер наблюдения (консольная плата)

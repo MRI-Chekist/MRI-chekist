@@ -1,10 +1,15 @@
 ent-MagazineMagnum = пистолетный магазин (.45 магнум)
+    .desc = Однорядный пистолетный магазин на 7 патронов. Под обычные кинетические.
 ent-MagazineMagnumAP = пистолетный магазин (.45 магнум бронебойные)
+    .desc = Однорядный пистолетный магазин на 7 патронов. Под редкие бронебойные.
 ent-MagazineMagnumEmpty = пистолетный магазин (.45 магнум любые)
+    .desc = Однорядный пистолетный магазин на 7 патронов.
 ent-MagazineMagnumPractice = пистолетный магазин (.45 магнум учебные)
+    .desc = Однорядный пистолетный магазин на 7 патронов. Под безвредные учебные (меловые).
 ent-MagazineMagnumSubMachineGun = магазин ПП (.45 магнум)
 ent-MagazineMagnumSubMachineGunEmpty = магазин ПП (.45 магнум, любые)
 ent-MagazineMagnumSubMachineGunPiercing = магазин ПП (.45 магнум, бронебойные)
 ent-MagazineMagnumSubMachineGunPractice = магазин ПП (.45 магнум, учебные)
 ent-MagazineMagnumSubMachineGunUranium = магазин ПП (.45 магнум, урановые)
 ent-MagazineMagnumUranium = пистолетный магазин (.45 магнум урановые)
+    .desc = Однорядный пистолетный магазин на 7 патронов. Под редкие с урановым сердечником.

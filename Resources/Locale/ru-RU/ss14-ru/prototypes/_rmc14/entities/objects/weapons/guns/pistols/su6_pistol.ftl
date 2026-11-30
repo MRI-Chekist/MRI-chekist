@@ -1,4 +1,5 @@
 ent-RMCBulletPistol45ACP = пуля (.45 ACP)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgePistol45ACP = патрон (.45 ACP)
 ent-RMCMagazinePistolSU6 = магазин SU-6 (.45 ACP)
     .desc = Пистолетный магазин.

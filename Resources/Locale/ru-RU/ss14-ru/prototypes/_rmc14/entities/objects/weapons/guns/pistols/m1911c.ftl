@@ -1,5 +1,7 @@
 ent-RMCBulletPistol45ACPHI = пуля (.45 ACP HI)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCBulletPistol45ACPHIAP = пуля (.45 ACP HIAP)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgePistol45ACPHI = патрон (.45 ACP HI)
 ent-RMCCartridgePistol45ACPHIAP = патрон (.45 ACP HIAP)
 ent-RMCMagazinePistolM1911HI = ударный магазин M1911 (.45)

@@ -1,4 +1,5 @@
 ent-CMBulletPistolMK45 = мощная пистолетная пуля (.45)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-CMCartridgePistolMK45 = патрон (.45 Automagnum)
 ent-RMCMagazinePistolMK45 = магазин автомагнума MK-45 (.45)
     .desc = Пистолетный магазин.

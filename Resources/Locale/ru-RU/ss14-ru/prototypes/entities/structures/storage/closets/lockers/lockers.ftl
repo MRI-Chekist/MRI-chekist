@@ -91,6 +91,7 @@ ent-LockerSecurity = шкаф офицера службы безопасност
 ent-LockerSteel = защищённый шкаф
     .desc = Стандартное хранилище Nanotrasen.
 ent-LockerSyndicatePersonal = шкаф оружейной
+    .desc = Личный шкаф для снаряжения оперативников.
 ent-LockerWarden = шкаф смотрителя
     .desc = Стандартное хранилище Nanotrasen.
 ent-LockerWeldingSupplies = шкаф сварочного оборудования

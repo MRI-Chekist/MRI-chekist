@@ -1,8 +1,16 @@
 ent-RMCBoxBeaker = коробка мензурок
+    .desc = Обычная коробка.
 ent-RMCBoxBodyBag = коробка мешков для тел
+    .desc = Внутри мешки для тел.
 ent-RMCBoxLatexGloves = коробка латексных перчаток
+    .desc = Внутри стерильные латексные перчатки.
 ent-RMCBoxPillCanister = коробка баночек для таблеток
+    .desc = Спереди нарисованы баночки для таблеток.
 ent-RMCBoxSterileMask = коробка стерильных масок
+    .desc = Внутри стерильные медицинские маски.
 ent-RMCBoxSyringe = коробка шприцев
+    .desc = На коробке знак биологической угрозы
 ent-RMCBoxSyringeCBRN = коробка шприцев
+    .desc = На коробке знак биологической угрозы
 ent-RMCBoxVialCardboard = коробка ампул
+    .desc = Обычная коробка.

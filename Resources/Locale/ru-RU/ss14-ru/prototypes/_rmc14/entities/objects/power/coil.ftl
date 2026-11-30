@@ -1,5 +1,10 @@
 ent-RMCCableCoil = моток кабеля
+    .desc = Моток силового кабеля.
 ent-RMCCableCoil1 = моток кабеля
+    .desc = Моток силового кабеля.
 ent-RMCCableCoil10 = моток кабеля
+    .desc = Моток силового кабеля.
 ent-RMCCableCoil20 = моток кабеля
+    .desc = Моток силового кабеля.
 ent-RMCCableCoil30 = моток кабеля
+    .desc = Моток силового кабеля.

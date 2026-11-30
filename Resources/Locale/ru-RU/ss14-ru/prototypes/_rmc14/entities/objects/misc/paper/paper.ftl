@@ -11,6 +11,7 @@ ent-RMCPaperAegisLobbyInfoFax = передача верховного коман
 ent-RMCPaperBodyguardInstructions = инструкция телохранителя руководства (читать обязательно)
     .desc = Лист белой бумаги.
 ent-RMCPaperRequisitionInvoice = накладная снабжения
+    .desc = Единица бюрократии, ждущая одобрения.
 ent-RMCPaperWeYa = официальный документ Вестон-Ямада
     .desc = Лист белой бумаги.
 ent-RMCPaperWeYaLiaison = документ Вестон-Ямада

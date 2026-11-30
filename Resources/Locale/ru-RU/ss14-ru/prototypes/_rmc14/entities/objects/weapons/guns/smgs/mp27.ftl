@@ -1,4 +1,5 @@
 ent-RMCBullet46x30mm = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridge46x30mm = патрон (46x30mm ПП)
     .desc = Патрон 4.6mm для пистолета-пулемёта MP27
 ent-RMCMagazineSMGMP27 = магазин MP27 (4.6x30mm)

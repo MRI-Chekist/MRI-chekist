@@ -1,4 +1,5 @@
 ent-RMCBulletPistolNP92 = пуля (9mm)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgePistolNP92 = патрон (9mm)
 ent-RMCMagazinePistolNP92 = магазин NP92 (9mm)
     .desc = Пистолетный магазин.

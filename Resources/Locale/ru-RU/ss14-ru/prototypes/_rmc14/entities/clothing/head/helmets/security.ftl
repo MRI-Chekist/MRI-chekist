@@ -3,3 +3,4 @@ ent-ArmorHelmetRiot = противоударный шлем
 ent-ArmorHelmetRiotOld = противоударный шлем
     .desc = Исцарапанный противоударный шлем в паутине. Уши всё ещё бережёт.
 ent-RMCArmorHelmetSecurity = шлем
+    .desc = Обычное снаряжение охраны. Бережёт голову от ударов.

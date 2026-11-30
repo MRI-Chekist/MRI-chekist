@@ -1,6 +1,9 @@
 ent-RMCBulletPistolHandcannon = пуля (.50)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCBulletPistolHandcannonHI = пуля (ударная .50)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCBulletPistolHandcannonHIAP = пуля (ударная Armor Piercing .50)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgePistolHandcannon = патрон (.50)
 ent-RMCCartridgePistolHandcannonHI = патрон (ударная .50)
 ent-RMCCartridgePistolHandcannonHIAP = патрон (ударная Armor Piercing .50)

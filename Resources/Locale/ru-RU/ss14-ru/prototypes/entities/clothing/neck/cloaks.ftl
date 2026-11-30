@@ -35,6 +35,7 @@ ent-ClothingNeckCloakIntersex = плащ циклопа
 ent-ClothingNeckCloakLesbian = плащ поэта
     .desc = Этот плащ принадлежал древнему поэту, вы забыли, какому именно.
 ent-ClothingNeckCloakMoth = плащ моли
+    .desc = Плащ в виде крыльев моли — необычная и оригинальная вещь, которая привлечёт взгляды. Из тонкой ткани под крылья моли, с мягкими пушистыми краями. Застёгивается на шее липучкой, есть капюшон в виде головы моли.
 ent-ClothingNeckCloakNanotrasen = плащ Nanotrasen
     .desc = Величественный синий плащ, представляющий Nanotrasen.
 ent-ClothingNeckCloakPan = поварской плащ

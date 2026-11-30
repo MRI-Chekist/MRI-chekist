@@ -5,4 +5,6 @@ ent-AirSensorFreezer = сенсор воздуха
     .desc = Воздушный сенсор. Чувствует воздух.
     .suffix = Атмосфера холодильника
 ent-GasVentPumpFreezer = вентиляция
+    .desc = С клапаном и насосом.
 ent-GasVentScrubberFreezer = скруббер
+    .desc = С клапаном и насосом.

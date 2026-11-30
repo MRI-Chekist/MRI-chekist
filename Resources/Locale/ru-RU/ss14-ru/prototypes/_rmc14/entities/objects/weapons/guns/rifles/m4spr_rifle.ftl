@@ -1,5 +1,7 @@
 ent-BulletRifleM5SPRHVHIP = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-BulletRifleM5SPRHVP = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-CMMagazineRifleM4SPR = магазин M4SPR (10x24mm)
     .desc = Магазин обычных патронов 10x24mm для боевой винтовки M4SPR.
 ent-CMMagazineRifleM4SPRAP = бронебойный магазин M4SPR (10x24mm)

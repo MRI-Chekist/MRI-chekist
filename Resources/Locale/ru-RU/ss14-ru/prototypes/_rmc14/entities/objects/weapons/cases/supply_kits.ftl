@@ -1,5 +1,10 @@
 ent-RMCSupplyKitHeavySupport = набор переднего щита HAR
+    .desc = Обычная коробка.
 ent-RMCSupplyKitMOU53 = набор полевых испытаний MOU53
+    .desc = Обычная коробка.
 ent-RMCSupplyKitMiniMedic = набор медицинской поддержки первой помощи
+    .desc = Обычная коробка.
 ent-RMCSupplyKitPursuit = набор головного дозорного M63
+    .desc = Обычная коробка.
 ent-RMCSupplyKitSelfDefense = набор личной самообороны
+    .desc = Обычная коробка.

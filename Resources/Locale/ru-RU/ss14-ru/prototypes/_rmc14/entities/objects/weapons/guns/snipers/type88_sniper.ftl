@@ -1,4 +1,5 @@
 ent-RMCBulletSniperType88 = пуля (7.62x54mmR)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgeSniperType88 = патрон (7.62x54mmR)
 ent-RMCMagazineSniperType88 = марксманский магазин Type 88 (7.62x54mmR)
     .desc = Магазин марксманских патронов Type 88.

@@ -1,4 +1,5 @@
 ent-ClothingBeltAssault = штурмовой пояс
+    .desc = Тактический штурмовой пояс.
 ent-ClothingBeltBandolier = патронташ
     .desc = Патронташ для хранения ружейных патронов.
 ent-ClothingBeltChampion = пояс чемпиона

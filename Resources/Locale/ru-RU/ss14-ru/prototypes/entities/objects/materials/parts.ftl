@@ -1,6 +1,9 @@
 ent-FloorTileItemDarkLingering0 = тёмная плитка
+    .desc = Ими неплохо кидаться.
 ent-FloorTileItemSteelLingering0 = стальная плитка
+    .desc = Ими неплохо кидаться.
 ent-FloorTileItemWhiteLingering0 = белая плитка
+    .desc = Ими неплохо кидаться.
 ent-PartRodMetal = металлический стержень
 ent-PartRodMetal1 = металлический стержень
 ent-PartRodMetal10 = металлический стержень

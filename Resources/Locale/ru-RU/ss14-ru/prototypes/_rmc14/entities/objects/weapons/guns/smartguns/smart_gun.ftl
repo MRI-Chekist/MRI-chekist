@@ -1,7 +1,10 @@
 ent-CMBulletSmartGun10x30mm = пуля (10x30mm)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-CMCartridgeSmartGun10x30mm = патрон (10x30mm)
 ent-RMCBulletSmartGun10x30mmHT = пуля HT (10x30mm)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCBulletSmartGun10x30mmirradiated = облучённая пуля (10x30mm)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgeSmartGun10x30mmHT = патрон HT (10x30mm)
 ent-RMCCartridgeSmartGun10x30mmirradiated = облучённый патрон (10x30mm)
 ent-RMCMagazineSmartGun = барабанный магазин ML66A (10x30mm)

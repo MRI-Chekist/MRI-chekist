@@ -1,6 +1,9 @@
 ent-CMBulletSniper10x28mm = пуля (10x28mm)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-CMBulletSniper10x28mmFlak = пуля (10x28mm)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-CMBulletSniper10x28mmIncendiary = пуля (10x28mm)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-CMCartridgeSniper10x28mmFlak = патрон (10x28mm) (Flak)
 ent-CMCartridgeSniper10x28mmIncendiary = патрон (10x28mm) (incendiary)
 ent-CMM96SSniperRifle = винтовка с прицелом M96S

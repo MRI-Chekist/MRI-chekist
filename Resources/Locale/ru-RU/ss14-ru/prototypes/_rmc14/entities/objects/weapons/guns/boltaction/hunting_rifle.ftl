@@ -1,4 +1,5 @@
 ent-RMCBulletRifleHunting = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgeBoltActionRifle = патрон (5.56x45)
     .desc = Патрон для охотничьей винтовки Basira-Armstrong. Укладывается в предел 15 патронов для гражданских охотничьих винтовок.
 ent-RMCMagazineRifleHunting = магазин Basira-Armstrong (6.5mm)

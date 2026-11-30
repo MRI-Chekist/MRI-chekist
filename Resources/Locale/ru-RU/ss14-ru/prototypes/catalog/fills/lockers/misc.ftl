@@ -23,3 +23,4 @@ ent-ClosetWallMaintenanceFilledRandom = технический настенны�
     .desc = Это хранилище.
     .suffix = Заполненный, Случайный
 ent-LockerSyndicatePersonalFilled = шкаф оружейной
+    .desc = Личный шкаф для снаряжения оперативников.

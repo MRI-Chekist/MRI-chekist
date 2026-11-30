@@ -1,5 +1,7 @@
 ent-RMCBulletAutoPistol = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCBulletAutoPistolAP = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgeAutoPistol = патрон (10x20mm-APC)
 ent-RMCCartridgeAutoPistolAP = бронебойный патрон (10x20mm-APC)
 ent-RMCMagazinePistolM13 = магазин M13 HV (10x20mm-APC)

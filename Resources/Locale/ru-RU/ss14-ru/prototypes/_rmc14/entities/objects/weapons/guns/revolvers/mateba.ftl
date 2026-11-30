@@ -1,7 +1,11 @@
 ent-RMCBulletMateba = пуля (.454)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCBulletMatebaHighExplosive = пуля (.454) HIAP
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCBulletMatebaHighImpact = пуля (.454) ударная
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCBulletMatebaHighImpactArmorPiercing = пуля (.454) HIAP
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgeRevolverMateba = патрон (.454)
 ent-RMCCartridgeRevolverMatebaHE = патрон (.454) HE
 ent-RMCCartridgeRevolverMatebaHIAP = патрон (.454) HIAP

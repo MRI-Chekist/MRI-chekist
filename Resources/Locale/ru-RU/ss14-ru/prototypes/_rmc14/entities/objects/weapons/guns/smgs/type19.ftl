@@ -1,4 +1,5 @@
 ent-RMCBullet762x25mm = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridge762x25mm = патрон (7.62x25mm ПП)
     .desc = Магазин 7.62x25mm для Type19.
 ent-RMCMagazineSMGType19 = коробчатый магазин Type-19 (7.62x25mm)

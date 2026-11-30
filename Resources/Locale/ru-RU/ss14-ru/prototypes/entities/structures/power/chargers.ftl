@@ -3,5 +3,6 @@ ent-BorgCharger = станция зарядки киборгов
 ent-PowerCageRecharger = зарядник энергоячеек
 ent-PowerCellRecharger = зарядник батарей
 ent-TurboItemRecharger = турбозарядник
+    .desc = Разогнанный зарядник с универсальным гнездом.
 ent-WallWeaponCapacitorRecharger = настенный зарядник энергооружия
 ent-WeaponCapacitorRecharger = зарядник энергооружия

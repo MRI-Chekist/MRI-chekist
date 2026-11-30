@@ -1,5 +1,10 @@
 ent-RMCPouchGeneralLarge = большой универсальный подсумок
+    .desc = Универсальный подсумок под множество вещей разного размера.
 ent-RMCPouchGeneralLargeFilledParaCO = большой универсальный подсумок
+    .desc = Универсальный подсумок под множество вещей разного размера.
 ent-RMCPouchGeneralLargeFilledRCM = большой универсальный подсумок
+    .desc = Универсальный подсумок под множество вещей разного размера.
 ent-RMCPouchGeneralLargeFilledSPPCommand = большой универсальный подсумок
+    .desc = Универсальный подсумок под множество вещей разного размера.
 ent-RMCPouchGeneralLargeFilledSmartGunDrums = большой универсальный подсумок
+    .desc = Универсальный подсумок под множество вещей разного размера.

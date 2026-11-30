@@ -26,5 +26,6 @@ ent-CrateMaterialSilver = ящик серебра
 ent-CrateMaterialSteel = ящик стали
     .desc = 90 единиц стали.
 ent-CrateMaterialTextiles = ящик тканей
+    .desc = 60 отрезов ткани и 30 дюраткани.
 ent-CrateMaterialWood = ящик дерева
     .desc = Куча деревянных досок.

@@ -1,6 +1,9 @@
 ent-BulletRifleM4SPRA19 = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-BulletRifleM4SPRA19Impact = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-BulletRifleM4SPRA19Incendiary = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgeRifleM4SPRA19 = патрон (A19 high-velocity)
     .desc = Высокоскоростной патрон A19. Подходит к магазинам именной M4SPR.
 ent-RMCCartridgeRifleM4SPRA19Impact = патрон (A19 high-velocity high impact)

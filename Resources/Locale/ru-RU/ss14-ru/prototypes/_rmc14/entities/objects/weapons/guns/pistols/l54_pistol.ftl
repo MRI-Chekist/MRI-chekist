@@ -1,4 +1,5 @@
 ent-RMCBullet9x20mm = пуля (9mm)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridge9x20mm = патрон (9×20mm)
     .desc = Патрон 9×20mm для именного L54.
 ent-RMCMagazinePistolL54 = магазин L54 (9mm)

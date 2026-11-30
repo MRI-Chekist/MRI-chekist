@@ -1,4 +1,5 @@
 ent-CMBulletPistol9mm = пуля (9mm)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-CMCartridgePistol9mm = патрон (9mm)
 ent-CMMagazinePistolM1984 = магазин M1984 (9mm)
     .desc = Пистолетный магазин.
@@ -9,6 +10,7 @@ ent-CMWeaponPistolM1984Custom = именной служебный пистоле
 ent-CMWeaponPistolM1984Empty = служебный пистолет M1984
     .desc = Служебный пистолет M1984, когда-то штатный в КМП ООН, но недавно заменённый боевым пистолетом M77. Стреляет патронами 9mm.
 ent-RMCBulletPistol9mmHP = пуля (9mm HP)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgePistol9mmHP = патрон (9mm HP)
 ent-RMCMagazinePistolM1984AP = бронебойный магазин M1984 (9mm)
     .desc = Пистолетный магазин. В этом бронебойные пули: заметно сильнее бьют по хорошо защищённым целям и заметно слабее — по незащищённым или легко защищённым.

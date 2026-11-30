@@ -1,5 +1,10 @@
 ent-RMCLightTube = лампа-трубка
+    .desc = Запасная лампа-трубка.
 ent-RMCLightTubeBlue = лампа-трубка
+    .desc = Запасная лампа-трубка.
 ent-RMCLightTubeBroken = лампа-трубка
+    .desc = Запасная лампа-трубка.
 ent-RMCLightTubeRed = лампа-трубка
+    .desc = Запасная лампа-трубка.
 ent-RMCLightTubeWarm = лампа-трубка
+    .desc = Запасная лампа-трубка.

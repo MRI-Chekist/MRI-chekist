@@ -1,7 +1,11 @@
 ent-BulletRifle7x43mm = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-BulletRifle7x43mmAP = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-BulletRifle7x43mmHEAP = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-BulletRifle7x43mmIncendiary = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridgeRifleL90 = патрон (7x43mm)
     .desc = Винтовочный патрон 7x43mm для винтовок L90.
 ent-RMCCartridgeRifleL90AP = бронебойный патрон AP (7x43mm)

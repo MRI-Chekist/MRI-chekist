@@ -1,6 +1,12 @@
 ent-CMClosetRadiationFilled = шкаф противорадиационных костюмов
+    .desc = Шкаф для противорадиационных костюмов.
 ent-CMClosetRadiationFilledTycho = шкаф противорадиационных костюмов
+    .desc = Шкаф для противорадиационных костюмов.
 ent-CMClosetToolFilled = шкаф инструментов
+    .desc = Шкаф для инструментов.
 ent-RMCLockerEngineerAtmosFilled = шкафчик техника
+    .desc = Неподвижный шкафчик с замком по карте.
 ent-RMCLockerEngineerFilled = шкафчик инженера
+    .desc = Неподвижный шкафчик с замком по карте.
 ent-RMCLockerEngineerWelderFilled = сварочные материалы
+    .desc = Неподвижный шкафчик с замком по карте.

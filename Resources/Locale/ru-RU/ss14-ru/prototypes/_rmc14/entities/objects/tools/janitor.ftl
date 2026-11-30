@@ -9,3 +9,4 @@ ent-RMCLightReplacer = заменитель ламп
 ent-RMCLightReplacerEmpty = заменитель ламп
     .desc = Сам меняет лампы. Пополняется рабочими лампочками.
 ent-RMCSprayBottleSpaceCleaner = космический очиститель
+    .desc = Непенящийся космический очиститель «БЛАМ!»!

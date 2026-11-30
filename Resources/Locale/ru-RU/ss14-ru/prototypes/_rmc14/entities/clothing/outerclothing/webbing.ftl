@@ -1,5 +1,10 @@
 ent-RMCOuterClothingExternalWebbing = внешняя разгрузка
+    .desc = Носится поверх комбинезона, а не пристёгивается к нему.
 ent-RMCOuterClothingExternalWebbingBlack = внешняя разгрузка
+    .desc = Носится поверх комбинезона, а не пристёгивается к нему.
 ent-RMCOuterClothingExternalWebbingBrown = внешняя разгрузка
+    .desc = Носится поверх комбинезона, а не пристёгивается к нему.
 ent-RMCOuterClothingExternalWebbingNV = внешняя разгрузка
+    .desc = Носится поверх комбинезона, а не пристёгивается к нему.
 ent-RMCOuterClothingExternalWebbingSPPSurvivor = внешняя разгрузка
+    .desc = Носится поверх комбинезона, а не пристёгивается к нему.

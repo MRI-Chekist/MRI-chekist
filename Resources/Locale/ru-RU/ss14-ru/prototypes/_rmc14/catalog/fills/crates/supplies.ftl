@@ -1,6 +1,12 @@
 ent-RMCCrateAegisLobby = ящик следящего оборудования AEGIS (x3 пинпоинтера, x1 брошюра)
+    .desc = Ящик со следящим оборудованием AEGIS и документами к нему.
 ent-RMCCrateSuppliesBoxes = листы картона (x50)
+    .desc = Ящик снабжения.
 ent-RMCCrateSuppliesCrayons = коробки мелков
+    .desc = Ящик снабжения.
 ent-RMCCrateSupplyEvacuation = аварийное оборудование (x2 ящика с инструментами, x2 сигнальных жилета, x5 баллонов кислорода, x5 масок)
+    .desc = Ящик снабжения.
 ent-RMCCrateSupplyInternals = ящик дыхательного оборудования (x3 маски, x3 баллона)
+    .desc = Ящик снабжения.
 ent-RMCCrateSupplyJanitor = набор уборочных принадлежностей
+    .desc = Ящик снабжения.

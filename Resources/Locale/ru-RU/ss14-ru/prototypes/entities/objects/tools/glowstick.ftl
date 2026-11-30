@@ -1,4 +1,5 @@
 ent-GlowstickBase = зелёный химсвет
+    .desc = Пригодится на рейвах и в беде.
 ent-GlowstickBlue = синий химсвет
     .desc = Полезен для неразберихи и экстренных случаев.
 ent-GlowstickPurple = фиолетовый химсвет

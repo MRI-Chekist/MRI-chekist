@@ -1,8 +1,16 @@
 ent-CMPelletShotgunBeanbag = травматическая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-CMPelletShotgunBuckshot = картечь
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-CMPelletShotgunFlechette = патрон с флешеттами
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-CMPelletShotgunIncendiary = зажигательная пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-CMPelletShotgunIncendiaryBuckshot = патрон с зажигательной картечью
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-CMPelletShotgunSlug = пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCPelletShotgunBreaching = лёгкий пробивной патрон
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCPelletShotgunL49B = дробь L49B
+    .desc = Если вы это видите, вы, наверное, мертвы!

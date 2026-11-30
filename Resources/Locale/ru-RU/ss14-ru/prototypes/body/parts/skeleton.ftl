@@ -1,4 +1,5 @@
 ent-HeadSkeleton = череп
+    .desc = Увы, бедный Йорик...
 ent-LeftArmSkeleton = левая рука скелета
 ent-LeftFootSkeleton = левая ступня скелета
 ent-LeftHandSkeleton = левая кисть скелета

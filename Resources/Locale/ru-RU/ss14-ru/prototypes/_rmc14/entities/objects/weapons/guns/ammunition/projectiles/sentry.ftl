@@ -1,7 +1,9 @@
 ent-CMBulletSentry10x50mm = пуля (10x50mm)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCBaseBulletSentryFireProjectile = огненный шар
     .desc = А? Вы не должны этого видеть...
 ent-RMCBulletSentry = пуля (10x28mm)
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCBulletSentryFireProjectile = огненный шар
     .desc = А? Вы не должны этого видеть...
 ent-RMCBulletSentryFireProjectileBlue = синий огненный шар

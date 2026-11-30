@@ -1,5 +1,10 @@
 ent-AirlockGlassShuttle = внешний шлюз
+    .desc = Нужен, чтобы соединить два космических судна.
 ent-AirlockGlassShuttleSyndicate = внешний шлюз
+    .desc = Нужен, чтобы соединить два космических судна.
 ent-AirlockShuttle = внешний шлюз
+    .desc = Нужен, чтобы соединить два космических судна.
 ent-AirlockShuttleAssembly = каркас внешнего шлюза
+    .desc = Недостроенная штука, нужная, чтобы соединить два космических судна.
 ent-AirlockShuttleSyndicate = внешний шлюз
+    .desc = Нужен, чтобы соединить два космических судна.

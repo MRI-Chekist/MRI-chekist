@@ -1,4 +1,5 @@
 ent-Bullet9x21mmUZI = базовая пуля
+    .desc = Если вы это видите, вы, наверное, мертвы!
 ent-RMCCartridge9x21mmSMGUZI = патрон (9mm ПП)
     .desc = Патрон 9x21mm для пистолета-пулемёта UZI.
 ent-RMCMagazineSMGUZI = магазин UZI (9x21mm)
