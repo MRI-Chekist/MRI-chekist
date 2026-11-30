@@ -1,5 +1,10 @@
 ent-RMCWindowFrameKutjevo = оконная рама
+    .desc = Большая дыра в стене, где было большое окно. Можно перепрыгнуть.
 ent-RMCWindowFrameKutjevoReinforced = оконная рама
+    .desc = Большая дыра в стене, где было большое окно. Можно перепрыгнуть.
 ent-RMCWindowKutjevo = окно
+    .desc = Окно в раме.
 ent-RMCWindowKutjevoHull = окно обшивки
+    .desc = Окно. Что-то подсказывает, что его никак не разбить.
 ent-RMCWindowKutjevoReinforced = укреплённое окно
+    .desc = Окно. Видны перекрестия. Разобьётся с нескольких хороших ударов.

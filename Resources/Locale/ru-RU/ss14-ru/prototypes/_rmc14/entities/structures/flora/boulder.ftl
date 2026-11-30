@@ -1,8 +1,16 @@
 ent-RMCBoulderLarge = валун
+    .desc = Большой камень. Ничего не готовит.
 ent-RMCBoulderLarge1 = валун
+    .desc = Большой камень. Ничего не готовит.
 ent-RMCBoulderLargeDark1 = валун
+    .desc = Большой камень. Ничего не готовит.
 ent-RMCBoulderLargeDark2 = валун
+    .desc = Большой камень. Ничего не готовит.
 ent-RMCBoulderLargeDark3 = валун
+    .desc = Большой камень. Ничего не готовит.
 ent-RMCBoulderWide = валун
+    .desc = Большой камень. Ничего не готовит.
 ent-RMCBoulderWideDark1 = валун
+    .desc = Большой камень. Ничего не готовит.
 ent-RMCBoulderWideDark2 = валун
+    .desc = Большой камень. Ничего не готовит.

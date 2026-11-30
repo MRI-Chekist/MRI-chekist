@@ -9,6 +9,7 @@ ent-VehicleHumveeBloodVendorOff = деталь интерьера «Хамви»
 ent-VehicleHumveeBloodVendorPanel = деталь интерьера «Хамви»
     .desc = Декоративная деталь салона «Хамви».
 ent-VehicleHumveeBloodVendorVend = автомат крови
+    .desc = Раздатчик крови Avant Biomedical — лучший из лучших! Закажите свой уже сегодня! Производство Avant Biomedical.
 ent-VehicleHumveeCarrierBackDoor1 = деталь интерьера «Хамви»
     .desc = Декоративная деталь салона «Хамви».
 ent-VehicleHumveeCarrierBackDoor2 = деталь интерьера «Хамви»

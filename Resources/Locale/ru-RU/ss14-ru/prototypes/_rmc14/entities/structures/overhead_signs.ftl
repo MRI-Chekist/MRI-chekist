@@ -1,4 +1,5 @@
 ent-RMCOverheadSignBarCrow = лом «Тонущая ворона»
+    .desc = Вывеска бара «Тонущая ворона». Старая и обветшалая.
 ent-RMCOverheadSignNeonArcade = знак
 ent-RMCOverheadSignNeonBar = знак
 ent-RMCOverheadSignNeonCafe = знак

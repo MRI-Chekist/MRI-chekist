@@ -1,8 +1,16 @@
 ent-RMCTankReagentDermaline = бак реагентов
+    .desc = Бак реагентов, обычно для большого запаса химикатов.
 ent-RMCTankReagentEmpty = бак реагентов
+    .desc = Бак реагентов, обычно для большого запаса химикатов.
 ent-RMCTankReagentFuel = топливный бак
+    .desc = Бак, обычно с топливом для сварки. Красный, с предупреждениями о взрыве.
 ent-RMCTankReagentMeralyne = бак реагентов
+    .desc = Бак реагентов, обычно для большого запаса химикатов.
 ent-RMCTankReagentPhoron = бак реагентов
+    .desc = Бак реагентов, обычно для большого запаса химикатов.
 ent-RMCTankReagentSulphuricAcid = бак реагентов
+    .desc = Бак реагентов, обычно для большого запаса химикатов.
 ent-RMCTankReagentWater = бак реагентов
+    .desc = Бак реагентов, обычно для большого запаса химикатов.
 ent-RMCTankReagentWaterLocked = бак реагентов
+    .desc = Бак реагентов, обычно для большого запаса химикатов.

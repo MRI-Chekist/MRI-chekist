@@ -1,6 +1,12 @@
 ent-RMCBaseRockStalagmite = сталагмит
+    .desc = Пещерный сталагмит.
 ent-RMCBaseRockStalagmite1 = сталагмит
+    .desc = Пещерный сталагмит.
 ent-RMCBaseRockStalagmite2 = сталагмит
+    .desc = Пещерный сталагмит.
 ent-RMCBaseRockStalagmite3 = сталагмит
+    .desc = Пещерный сталагмит.
 ent-RMCBaseRockStalagmite4 = сталагмит
+    .desc = Пещерный сталагмит.
 ent-RMCBaseRockStalagmite5 = сталагмит
+    .desc = Пещерный сталагмит.

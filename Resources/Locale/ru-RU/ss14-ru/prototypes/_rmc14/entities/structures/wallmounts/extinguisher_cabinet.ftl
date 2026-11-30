@@ -1,8 +1,16 @@
 ent-RMCExtinguisherCabinet = шкафчик огнетушителя
+    .desc = Маленький настенный шкафчик для огнетушителя.
 ent-RMCExtinguisherCabinetAlt = шкафчик огнетушителя
+    .desc = Маленький настенный шкафчик для огнетушителя.
 ent-RMCExtinguisherCabinetAltFilled = шкафчик огнетушителя
+    .desc = Маленький настенный шкафчик для огнетушителя.
 ent-RMCExtinguisherCabinetAltFilledOpen = шкафчик огнетушителя
+    .desc = Маленький настенный шкафчик для огнетушителя.
 ent-RMCExtinguisherCabinetAltOpen = шкафчик огнетушителя
+    .desc = Маленький настенный шкафчик для огнетушителя.
 ent-RMCExtinguisherCabinetFilled = шкафчик огнетушителя
+    .desc = Маленький настенный шкафчик для огнетушителя.
 ent-RMCExtinguisherCabinetFilledOpen = шкафчик огнетушителя
+    .desc = Маленький настенный шкафчик для огнетушителя.
 ent-RMCExtinguisherCabinetOpen = шкафчик огнетушителя
+    .desc = Маленький настенный шкафчик для огнетушителя.

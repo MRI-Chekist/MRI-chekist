@@ -1,8 +1,16 @@
 ent-RMCCanisterBase = баллон
+    .desc = Газовый баллон.
 ent-RMCCanisterBlack = баллон (CO2)
+    .desc = Газовый баллон.
 ent-RMCCanisterBlue = баллон (O2)
+    .desc = Газовый баллон.
 ent-RMCCanisterBrokenBase = сломанный баллон
+    .desc = Сломанный газовый баллон. Совершенно бесполезен.
 ent-RMCCanisterGrey = баллон (воздух)
+    .desc = Газовый баллон.
 ent-RMCCanisterOrange = баллон (форон)
+    .desc = Газовый баллон.
 ent-RMCCanisterRed = баллон (N2)
+    .desc = Газовый баллон.
 ent-RMCCanisterRedWhite = баллон (N2O)
+    .desc = Газовый баллон.

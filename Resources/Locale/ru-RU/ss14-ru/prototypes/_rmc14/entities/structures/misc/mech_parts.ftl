@@ -1,9 +1,14 @@
 ent-RMCMechEnergyRelay = энергетическое реле
+    .desc = Без проводов тянет энергию из любого доступного канала питания в зоне. Довольно слабое.
 ent-RMCMechMAXArmor = бронепластины MAX
 ent-RMCMechMAXChassis = шасси MAX
 ent-RMCMechMAXTorso = торс MAX
+    .desc = Торс MAX. С блоком питания, процессором и жизнеобеспечением. Дополнительное место под снаряжение.
 ent-RMCMechPropArmorBooster = модуль усиления брони (ближний бой)
+    .desc = Усиливает броню экзокостюма против ударов оружием. Требует энергии.
 ent-RMCMechPropClamp = гидравлический зажим
 ent-RMCMechPropDrill = бур
+    .desc = Этот бур пронзит небеса!
 ent-RMCMechRepairDroid = ремонтный дроид
+    .desc = Автоматический ремонтный дроид. Проверяет экзокостюм и чинит почти любые внешние и внутренние повреждения.
 ent-RMCMechRipleyBroken = обломки погрузчика MkIV

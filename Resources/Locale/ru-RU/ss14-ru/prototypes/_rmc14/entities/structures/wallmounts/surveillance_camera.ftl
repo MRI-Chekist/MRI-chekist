@@ -1,5 +1,9 @@
 ent-RMCMonitorCameraAlamo = корабельная камера
+    .desc = Следит за десантным кораблём.
 ent-RMCMonitorCameraAlmayer = камеры охраны корабля
+    .desc = Доступ к камерам станции.
 ent-RMCMonitorCameraLandingZone = камера зоны высадки
 ent-RMCMonitorCameraNormandy = корабельная камера
+    .desc = Следит за десантным кораблём.
 ent-RMCSurveillanceCameraAlmayer = корабельная камера
+    .desc = Следит за помещениями.

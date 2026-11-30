@@ -1,7 +1,11 @@
 ent-CMASRSConsole = консоль ASRS
+    .desc = Консоль автоматической системы хранения и выдачи.
 ent-CMASRSConsolePowered = консоль ASRS
+    .desc = Консоль автоматической системы хранения и выдачи.
 ent-CMCargoElevator = грузовой лифт
 ent-CMGear = шестерня
 ent-CMRailing = выдвижное ограждение
+    .desc = Похоже, так просто не открыть.
 ent-RMCASRSAccount = счёт ASRS
 ent-RMCCryoRecoveryConsole = консоль возврата из гиперсна
+    .desc = Консоль снабжения: возвращает снаряжение морпехов, ушедших в долгий гиперсон.
