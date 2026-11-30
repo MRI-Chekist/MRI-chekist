@@ -1,5 +1,10 @@
 ent-RMCShellShotgunHeavyBeanbag = горсть тяжёлых травматических патронов
+    .desc = Горсть патронов, чтобы перезаряжаться на ходу.
 ent-RMCShellShotgunHeavyBuckshot = горсть тяжёлой картечи
+    .desc = Горсть патронов, чтобы перезаряжаться на ходу.
 ent-RMCShellShotgunHeavyFlechette = горсть тяжёлых патронов с флешеттами
+    .desc = Горсть патронов, чтобы перезаряжаться на ходу.
 ent-RMCShellShotgunHeavySlugs = горсть тяжёлых пулевых патронов
+    .desc = Горсть патронов, чтобы перезаряжаться на ходу.
 ent-RMCShellShotgunIncendiaryHeavyBuckshot = горсть тяжёлой картечи «Драконье дыхание»
+    .desc = Горсть патронов, чтобы перезаряжаться на ходу.

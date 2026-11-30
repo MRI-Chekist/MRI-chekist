@@ -1,6 +1,11 @@
 ent-BulletRifle556x45mm = базовая пуля
 ent-RMCCartridgeRifleCR16 = патрон (5.56x45)
+    .desc = Винтовочный патрон 5.56x45
 ent-RMCMagazineRifleCR16 = магазин CR16 (5.56x45mm)
+    .desc = Магазин на двадцать патронов 5.56x45mm для винтовок CR16.
 ent-RMCMagazineRifleCR16Ext = увеличенный магазин CR16 (5.56x45mm)
+    .desc = Увеличенный магазин на тридцать патронов 5.56x45mm для винтовок CR16.
 ent-RMCWeaponRifleCR16 = винтовка CR16
+    .desc = Combat Rifle, Model 16 — старая, но надёжная конструкция, которой в колониях по-прежнему пользуются и охрана, и повстанцы. Под 5.56x45mm.
 ent-RMCWeaponRifleCR16A5 = винтовка CR16A5
+    .desc = Современный вариант Combat Rifle, Model 16. Под 5.56x45mm.
